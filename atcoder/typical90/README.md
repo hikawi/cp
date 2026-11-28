@@ -21,7 +21,7 @@
 | 005 | Restricted Digits               |                |            |  7⭐️   |
 | 006 | Smallest Subsequence            | 貪欲法・セグ木 |     AC     |  5⭐️   |
 | 007 | CP Classes                      | 二分探索       |     AC     |  3⭐️   |
-| 008 | AtCounter                       | 2DDP           |     AC     |  3⭐️   |
+| 008 | AtCounter                       | 2DDP           |     AC     |  4⭐️   |
 | 009 | Three Point Angle               | 尺取り法       |     AC     |  6⭐️   |
 | 010 | Score Sum Queries               | 累積和         |     AC     |  2⭐️   |
 | 011 | Gravy Jobs                      |                |            |  6⭐️   |
@@ -31,6 +31,10 @@
 | 015 | Don't be too close              |                |            |  6⭐️   |
 | 016 | Minimum Coins                   | 全探索         |     AC     |  3⭐️   |
 | 017 | Crossing Segments               | グラフ・セグ木 |     AC     |  7⭐️   |
+| 018 | Statue of Chokudai              | 数学           |     AC     |  3⭐️   |
+| 019 | Pick Two                        |                |            |  6⭐️   |
+| 020 | Log Inequality                  | 数学           |     AC     |  3⭐️   |
+| 021 | Come Back in One Piece          | グラフ・SCC    |     AC     |  5⭐️   |
 
 - `NS`(あるいは何もない): まだ解けない
 - `UP`: 解説によって解けた
