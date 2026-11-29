@@ -35,6 +35,15 @@
 | 019 | Pick Two                        |                |            |  6⭐️   |
 | 020 | Log Inequality                  | 数学           |     AC     |  3⭐️   |
 | 021 | Come Back in One Piece          | グラフ・SCC    |     AC     |  5⭐️   |
+| 022 | Cubic Cake                      | 数学・考察     |     AC     |  2⭐️   |
+| 023 | Avoid War                       |                |            |  7⭐️   |
+| 024 | Select +/- One                  | 考察           |     AC     |  2⭐️   |
+| 025 | Digit Product Equation          |                |            |  7⭐️   |
+| 026 | Independent Set on a Tree       | 木             |     UP     |  4⭐️   |
+| 027 | Sign Up Requests                | 実装           |     AC     |  2⭐️   |
+| 028 | Cluttered Paper                 | 累積和         |     AC     |  4⭐️   |
+| 029 | Long Bricks                     | セグ木         |     AC     |  5⭐️   |
+| 030 | K Factors                       | 数学           |     AC     |  5⭐️   |
 
 - `NS`(あるいは何もない): まだ解けない
 - `UP`: 解説によって解けた

@@ -62,7 +62,6 @@ template <class K, class V> using umap = unordered_map<K, V>;
 #define len(x)                     ll(x.size())
 #define elif                       else if
 
-#define eb                         emplace_back
 #define mp                         make_pair
 #define mt                         make_tuple
 #define el                         '\n'

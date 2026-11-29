@@ -141,6 +141,7 @@ return {
 			args = {
 				"-std=c++23",
 				"-I/usr/local/include",
+				"-I/home/luna/projects/cp/lib",
 				"-O2",
 				"-Wall",
 				"-Wextra",
