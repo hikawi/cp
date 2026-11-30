@@ -16,6 +16,8 @@ pair<vi, vi> dijkstra(ll s, vc<vc<pi>> &adj) {
 
   while (!PQ.empty()) {
     auto [c, u] = POP(PQ);
+    if (D[u] < c)
+      continue;
     for (auto &[v, e] : adj[u])
       if (chmin(D[v], c + e)) {
         P[v] = u;

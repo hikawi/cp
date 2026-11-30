@@ -14,6 +14,8 @@ pair<vi, vi> bfs(ll s, vc<vi> &adj) {
   Q.emplace_back(0, s);
   while (!Q.empty()) {
     auto [c, u] = POP(Q);
+    if (D[u] < c)
+      continue;
     for (auto v : adj[u])
       if (chmin(D[v], c + 1)) {
         Q.emplace_back(c + 1, v);
