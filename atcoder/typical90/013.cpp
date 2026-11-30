@@ -2,6 +2,7 @@
 // 主なきMaspyよ、夢の杖のもと、我の力になれ。
 // いづれにか、かのおのづからの小さき分のやうにならまほしかる。
 #include "base.hpp"
+#include "graph/basegraph.hpp"
 #include "graph/dijkstra.hpp"
 
 ll n, m;
@@ -13,18 +14,14 @@ int main() {
   cout << setprecision(13);
 
   cin >> n >> m;
-  adj = vvc<pi>(n + 1);
-  FOR(m) {
-    ll u, v, w;
-    cin >> u >> v >> w;
-    adj[u].emplace_back(v, w);
-    adj[v].emplace_back(u, w);
-  }
+  skr::graph<ll, false> G(n);
+  G.readweighted(m);
+  G.build();
 
-  auto [D1, P1] = skr::dijkstra(1, adj);
-  auto [DN, PN] = skr::dijkstra(n, adj);
+  auto [D1, P1] = skr::dijkstra(G, 0);
+  auto [DN, PN] = skr::dijkstra(G, n - 1);
 
-  FOR(i, 1, n + 1) {
+  FOR(i, n) {
     cout << D1[i] + DN[i] << el;
   }
 

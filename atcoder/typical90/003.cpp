@@ -1,6 +1,7 @@
 // 主なきMaspyよ、夢の杖のもと、我の力になれ。
 // いづれにか、かのおのづからの小さき分のやうにならまほしかる。
 #include "base.hpp"
+#include "graph/basegraph.hpp"
 #include "graph/bfs.hpp"
 #include "misc/utils.hpp"
 
@@ -13,19 +14,14 @@ int main() {
   cout << setprecision(13);
 
   cin >> n;
-  adj = vc<vi>(n);
-  FOR(n) {
-    ll u, v;
-    cin >> u >> v;
-    u--, v--;
-    adj[u].push_back(v);
-    adj[v].push_back(u);
-  }
+  skr::graph<ll, false> G(n);
+  G.readunweighted(n - 1);
+  G.build();
 
-  auto [d, p] = skr::bfs(0, adj);
+  auto [d, p] = skr::bfs(G, 0);
   ll fp = 0, fd = 0;
   FOR(i, n) if (chmax(fd, d[i])) fp = i;
-  auto [d2, _] = skr::bfs(fp, adj);
+  auto [d2, _] = skr::bfs(G, fp);
 
   cout << MAX(d2) + 1 << el;
 

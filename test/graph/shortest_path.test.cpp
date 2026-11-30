@@ -4,6 +4,7 @@
 // いづれにか、かのおのづからの小さき分のやうにならまほしかる。
 
 #include "base.hpp"
+#include "graph/basegraph.hpp"
 #include "graph/dijkstra.hpp"
 
 int main() {
@@ -13,14 +14,11 @@ int main() {
 
   ll n, m, s, t;
   cin >> n >> m >> s >> t;
-  vc<vc<pi>> adj(n);
-  FOR(m) {
-    ll u, v, w;
-    cin >> u >> v >> w;
-    adj[u].emplace_back(v, w);
-  }
+  skr::graph<ll, true> G(n);
+  G.readweighted(m, 0);
+  G.build();
 
-  auto [d, p] = skr::dijkstra(s, adj);
+  auto [d, p] = skr::dijkstra(G, s);
   if (d[t] == infty<ll>) {
     cout << -1 << el;
     return 0;
