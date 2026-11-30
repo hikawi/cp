@@ -93,6 +93,7 @@
 | abc243d | Moves on Binary Tree                 | データ構造             | AC         | 758    |
 | abc244b | Go Straight and Turn Right           | 実装                   | AC         | 30     |
 | abc244c | Yamanote Line Game                   | 実装                   | AC         | 165    |
+| abc247a | Move Right                           | 実装                   | AC         | 14     |
 | abc248b | Slimes                               | 実装                   | AC         | 41     |
 | abc248c | Dice Sum                             | 2DDP                   | AC         | 787    |
 | abc249a | Jogging                              | 実装                   | AC         | 103    |
@@ -168,6 +169,7 @@
 | abc302b | Find snuke                           | 実装                   | AC         | 352    |
 | abc303a | Similar String                       | 実装                   | AC         | 22     |
 | abc304a | First Player                         | 配列                   | AC         | -      |
+| abc305c | Snuke the Cookie Picker              | 実装                   | AC         | 159    |
 | abc306a | Echo                                 | 実装                   | AC         | 0      |
 | abc306c | Centers                              | 実装・配列             | AC         | 159    |
 | abc307b | racecar                              | 全探索・文字列         | AC         | 70     |
@@ -238,12 +240,14 @@
 | abc361c | Make Them Narrow                     | 全探索                 | UP         | 342    |
 | abc363a | Piling Up                            | 実装                   | AC         | 11     |
 | abc364b | Grid Walk                            | 実装                   | AC         | 79     |
+| abc365a | Leap Year                            | 実装                   | AC         | 10     |
 | abc365b | Second Best                          | 実装                   | AC         | 22     |
 | abc365c | Transportation Expenses              | 二分探索               | UP         | 269    |
 | abc366a | Election 2                           | 実装                   | UP         | 20     |
 | abc366c | Balls and Bag Query                  | 連想配列               | UP         | 180    |
 | abc366d | Cuboid Sum Query                     | 累積和                 | UP         | 586    |
 | abc367a | Shout Everyday                       | 全探索                 | AC         | 43     |
+| abc367b | Cut .0                               | 実装                   | AC         | 43     |
 | abc368a | Cut                                  | 配列                   | AC         | 20     |
 | abc369b | Piano 3                              | 実装                   | AC         | 62     |
 | abc369d | Bonus EXP                            | 2DDP                   |            | 621    |
@@ -311,6 +315,7 @@
 | abc416c | Concat (X-th)                        | 全探索                 | AC         | 298    |
 | abc417a | A Substring                          | 実装                   | AC         | 15     |
 | abc419a | AtCoder Language                     | 実装                   | AC         | 16     |
+| abc420c | Sum of Min Query                     | 実装                   | AC         | 169    |
 | abc421a | Misdelivery                          | 連想配列               | AC         | 14     |
 | abc423a | Scary Fee                            | 数学                   | AC         | 22     |
 | abc423c | Lock All Doors                       | 考察                   | UP         | 377    |
@@ -333,6 +338,7 @@
 | abc435d | Reachability Query 2                 | 深さ優先探索           | UP         | 568    |
 | abc435e | Cover query                          | 考察                   |            | 982    |
 | abc436c | 2x2 Placing                          | 実装                   | AC         | 248    |
+| abc437f | Manhattan Christmas Tree 2           | セグ木                 | UP         | 1332   |
 | abc438c | 1D puyopuyo                          | 配列                   | AC         | 368    |
 | abc438d | Tail of Snake                        |                        |            | 652    |
 | abc440b | Trifecta                             | 配列                   | AC         | 27     |
@@ -362,6 +368,7 @@
 | abc459b | 459                                  | 実装                   | AC         | 32     |
 | abc460d | Repeatedly Repainting                |                        |            | 1216   |
 | abc463c | Tallest at the Moment                | 二分探索               | UP         | 274    |
+| abc463d | Maximize the Gap                     | 二分探索・貪欲法       | UP         | 838    |
 | abc463e | Roads and Gates                      | 最短経路               | UP         | 1055   |
 | abc464a | Decisive Battle                      | 実装                   | AC         | 13     |
 | abc465b | Parking 2                            | 実装                   | AC         | 56     |
@@ -428,11 +435,11 @@
 | abc485d | ABC\|ABC\|ABC                        | 尺取り法               | AC         | 762    |
 | abc485e | Colorful Route                       | 幅優先探索             | UP         | 1240   |
 | abc485f | Big Bridge                           | 2DDP                   |            | 2004   |
-| abc486a | Phonetic Alphabet                    | 実装                   | AC         |        |
-| abc486b | Player Substitution                  | 実装                   | AC         |        |
-| abc486c | Skip Lighting                        | 実装                   | AC         |        |
-| abc486d | Monsters                             | 2DDP                   | AC         |        |
-| abc486e | Increasing Walk                      | グラフDP               | UP         |        |
+| abc486a | Phonetic Alphabet                    | 実装                   | AC         | 21     |
+| abc486b | Player Substitution                  | 実装                   | AC         | 51     |
+| abc486c | Skip Lighting                        | 実装                   | AC         | 214    |
+| abc486d | Monsters                             | 2DDP                   | AC         | 676    |
+| abc486e | Increasing Walk                      | グラフDP               | UP         | 1208   |
 
 ## ARC
 
