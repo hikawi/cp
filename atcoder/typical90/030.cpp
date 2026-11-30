@@ -4,23 +4,6 @@
 #include "base.hpp"
 #include "nt/spf.hpp"
 
-#define mp    make_pair
-#define mt    make_tuple
-#define el    '\n'
-#define Yes   cout << "Yes" << el
-#define No    cout << "No" << el
-#define YES   cout << "YES" << el
-#define NO    cout << "NO" << el
-#define MAYBE cout << "MAYBE" << el
-
-// clang-format off
-#define INT(name)  ll name; cin >> name;
-#define VEC(type, name, length) vc<type> name(length); FOR(i, length) cin >> name[i];
-#define MIN(v) *min_element(all(v))
-#define MAX(v) *max_element(all(v))
-#define UNIQUE(x) sort(all(x)), x.erase(unique(all(x)), x.end())
-// clang-format on
-
 int main() {
   ios_base::sync_with_stdio(0);
   cin.tie(0);

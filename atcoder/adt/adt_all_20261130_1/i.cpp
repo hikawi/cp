@@ -7,16 +7,16 @@
 #include <atcoder/all>
 using namespace atcoder;
 
-struct S {
+struct F {
   ll min_u, max_u;
   ll min_v, max_v;
 };
 
-S op(S a, S b) {
+F op(F a, F b) {
   return {min(a.min_u, b.min_u), max(a.max_u, b.max_u), min(a.min_v, b.min_v), max(a.max_v, b.max_v)};
 }
 
-S e() {
+F e() {
   return {infty<ll>, -infty<ll>, infty<ll>, -infty<ll>};
 }
 
@@ -28,14 +28,14 @@ int main() {
   ll n, q;
   cin >> n >> q;
 
-  vc<S> seed(n); // u = x-y, v = x+y;
+  vc<F> seed(n); // u = x-y, v = x+y;
   FOR(i, n) {
     ll x, y;
     cin >> x >> y;
     seed[i] = {x - y, x - y, x + y, x + y};
   }
 
-  segtree<S, op, e> seg(seed);
+  segtree<F, op, e> seg(seed);
 
   FOR(q) {
     ll t;

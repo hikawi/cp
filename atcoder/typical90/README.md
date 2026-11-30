@@ -41,7 +41,7 @@
 | 025 | Digit Product Equation          |                |            |  7⭐️   |
 | 026 | Independent Set on a Tree       | 木             |     UP     |  4⭐️   |
 | 027 | Sign Up Requests                | 実装           |     AC     |  2⭐️   |
-| 028 | Cluttered Paper                 | 累積和         |     AC     |  4⭐️   |
+| 028 | Cluttered Paper                 | いもす         |     AC     |  4⭐️   |
 | 029 | Long Bricks                     | セグ木         |     AC     |  5⭐️   |
 | 030 | K Factors                       | 数学           |     AC     |  5⭐️   |
 

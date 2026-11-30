@@ -66,6 +66,16 @@ constexpr i128 gcd(i128 a, i128 b) {
   }
   return abs(a);
 }
+ll extgcd(ll a, ll b, ll &x, ll &y) {
+  if (!b) {
+    x = 1;
+    y = 0;
+    return a;
+  }
+  ll g = extgcd(b, a % b, y, x);
+  y -= (a / b) * x;
+  return g;
+}
 vc<int> s_to_vi(const string &S, char first_char) {
   vc<int> A(S.size());
   FOR(i, S.size()) {
