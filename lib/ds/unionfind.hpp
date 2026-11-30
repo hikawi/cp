@@ -6,11 +6,12 @@ namespace skr {
 // DSU
 struct unionfind {
   unionfind(ll n) : n(n) {
-    leaders.resize(n, -1);
+    leaders.resize(n);
+    iota(all(leaders), 0);
   }
   ll leader(ll v) {
     assert(v >= 0 && v < n);
-    if (leaders[v] == -1)
+    if (leaders[v] == v)
       return v;
     leaders[v] = leader(leaders[v]);
     return leaders[v];
@@ -27,6 +28,14 @@ struct unionfind {
     assert(v >= 0 && v < n);
     assert(u >= 0 && u < n);
     return leader(u) == leader(v);
+  }
+  vc<vi> groups() {
+    umap<ll, vi> mp;
+    FOR(i, n) mp[leader(i)].push_back(i);
+    vc<vi> groups;
+    for (auto &[root, mems] : mp)
+      groups.push_back(std::move(mems));
+    return groups;
   }
 
 private:
