@@ -58,6 +58,7 @@
 | abc214b | How Many                             | 全探索                 | AC         | 53     |
 | abc215b | log2(N)                              | 数学                   | AC         | 68     |
 | abc215d | Coprime 2                            | 数学                   |            | 736    |
+| abc216b | Same Name                            | 実装                   | AC         | 38     |
 | abc216c | Many Balls                           | 貪欲法                 | AC         | 145    |
 | abc217a | Lexicographic Order                  | 実装                   | AC         | 21     |
 | abc217b | AtCoder Quiz                         | 実装                   | AC         | 22     |
@@ -187,6 +188,7 @@
 | abc318e | Sandwiches                           |                        |            | 1004   |
 | abc319c | False Hope                           | 全探索                 | UP         | 1111   |
 | abc321b | Cutoff                               | 配列                   | AC         | 220    |
+| abc321c | 321-like Searcher                    | 全探索                 | AC         | 591    |
 | abc322a | First ABC 2                          | 実装                   | AC         | 12     |
 | abc322c | Festival                             | 実装・配列             | AC         | 57     |
 | abc323a | Weak Beats                           | 実装                   | AC         | 15     |
@@ -240,6 +242,7 @@
 | abc361c | Make Them Narrow                     | 全探索                 | UP         | 342    |
 | abc363a | Piling Up                            | 実装                   | AC         | 11     |
 | abc364b | Grid Walk                            | 実装                   | AC         | 79     |
+| abc364c | Minimum Glutton                      | 貪欲法                 | AC         | 189    |
 | abc365a | Leap Year                            | 実装                   | AC         | 10     |
 | abc365b | Second Best                          | 実装                   | AC         | 22     |
 | abc365c | Transportation Expenses              | 二分探索               | UP         | 269    |
@@ -307,6 +310,7 @@
 | abc410d | XOR Shortest Walk                    | グラフ                 | UP         | 1048   |
 | abc411a | Required Length                      | 実装                   | AC         | 11     |
 | abc411b | Distance Table                       | 累積和                 | AC         | 32     |
+| abc411d | Conflict 2                           | Trie                   | AC         | 1018   |
 | abc412b | Precondition                         | 文字列・実装           | AC         | 41     |
 | abc413c | Large Queue                          | データ構造             | AC         | 229    |
 | abc414c | Palindromic in Both Bases            | 全探索                 |            | 709    |
@@ -327,6 +331,7 @@
 | abc426b | The Odd One Out                      | 実装                   | AC         | 25     |
 | abc426f | Clearance                            | セグメント木           |            | 1776   |
 | abc428b | Most Frequent Substrings             | 全探索                 | AC         | 118    |
+| abc429a | Too Many Requests                    | 実装                   | AC         | 10     |
 | abc430d | Neighbor Distance                    | 二分探索               | UP         | 982    |
 | abc431a | Robot Balance                        | 実装                   | AC         | 10     |
 | abc432b | Permute to Minimize                  | 全探索                 | AC         | 48     |
@@ -372,6 +377,7 @@
 | abc463e | Roads and Gates                      | 最短経路               | UP         | 1055   |
 | abc464a | Decisive Battle                      | 実装                   | AC         | 13     |
 | abc465b | Parking 2                            | 実装                   | AC         | 56     |
+| abc466a | Compromise                           | 実装                   | AC         | 16     |
 | abc467a | Obesity                              | 実装                   | AC         | 76     |
 | abc467b | Keep the Change                      | 実装                   | AC         | 39     |
 | abc467c | Adjacent Sums (easy)                 | 考察                   | UP         | 608    |

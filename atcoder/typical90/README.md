@@ -44,6 +44,7 @@
 | 028 | Cluttered Paper                 | いもす         |     AC     |  4⭐️   |
 | 029 | Long Bricks                     | セグ木         |     AC     |  5⭐️   |
 | 030 | K Factors                       | 数学           |     AC     |  5⭐️   |
+| 031 | VS AtCoder                      |                |            |  6⭐️   |
 
 - `NS`(あるいは何もない): まだ解けない
 - `UP`: 解説によって解けた
