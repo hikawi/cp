@@ -2,28 +2,23 @@
 // いづれにか、かのおのづからの小さき分のやうにならまほしかる。
 #include "base.hpp"
 #include "graph/basegraph.hpp"
-#include "graph/bfs.hpp"
-#include "misc/utils.hpp"
-
-ll n;
-vc<vi> adj;
+#include "tree/diameter.hpp"
+#include "tree/tree.hpp"
 
 int main() {
   ios_base::sync_with_stdio(0);
   cin.tie(0);
   cout << setprecision(13);
 
+  ll n;
   cin >> n;
   skr::graph<ll, false> G(n);
   G.readunweighted(n - 1);
   G.build();
 
-  auto [d, p] = skr::bfs(G, 0);
-  ll fp = 0, fd = 0;
-  FOR(i, n) if (chmax(fd, d[i])) fp = i;
-  auto [d2, _] = skr::bfs(G, fp);
-
-  cout << MAX(d2) + 1 << el;
+  skr::tree T(G);
+  auto [d, u, v] = skr::diameter(T);
+  cout << d + 1 << el;
 
   return 0;
 }

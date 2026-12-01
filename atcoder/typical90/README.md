@@ -45,6 +45,10 @@
 | 029 | Long Bricks                     | セグ木         |     AC     |  5⭐️   |
 | 030 | K Factors                       | 数学           |     AC     |  5⭐️   |
 | 031 | VS AtCoder                      |                |            |  6⭐️   |
+| 032 | AtCoder Ekiden                  | 全探索         |     AC     |  3⭐️   |
+| 033 | Not Too Bright                  | 考察           |     UP     |  2⭐️   |
+| 034 | There are few types of elements | 尺取り法       |     AC     |  4⭐️   |
+| 035 | Preserve Connectivity           |                |            |  7⭐️   |
 
 - `NS`(あるいは何もない): まだ解けない
 - `UP`: 解説によって解けた

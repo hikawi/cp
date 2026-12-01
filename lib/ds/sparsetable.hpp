@@ -4,6 +4,7 @@
 
 namespace skr {
 
+// 静的なスパーステーブル
 template <typename S, auto Merge>
   requires requires(S a, S b) {
     { Merge(a, b) } -> convertible_to<S>;
