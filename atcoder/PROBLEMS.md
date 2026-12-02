@@ -175,6 +175,7 @@
 | abc306c | Centers                              | 実装・配列             | AC         | 159    |
 | abc307b | racecar                              | 全探索・文字列         | AC         | 70     |
 | abc309a | Nine                                 | 実装                   | AC         | 22     |
+| abc309b | Rotate                               | 実装                   | AC         | 124    |
 | abc309c | Medicine                             | 連想配列               | AC         | 348    |
 | abc309d | Add One Edge                         | グラフ・最短経路       | UP         | 621    |
 | abc310c | Reversible                           | 実装・連想配列         | AC         | 272    |
@@ -206,6 +207,7 @@
 | abc329c | Count xxx                            | 文字列・尺取り法       | AC         | 205    |
 | abc329d | Election Quick Report                | 連想配列               | AC         | 263    |
 | abc330c | Minimize Abs 2                       | 数学                   | UP         | 519    |
+| abc330e | Mex and Update                       | 考察                   | UP         | 1004   |
 | abc331a | Tomorrow                             | 実装                   | AC         | 25     |
 | abc331f | Palindrome Query                     | セグメント木           |            | 1666   |
 | abc332a | Online Shopping                      | 実装                   | AC         | 9      |
@@ -274,6 +276,7 @@
 | abc382c | Kaiten Sushi                         | 二分探索               | UP         | 476    |
 | abc383c | Humidifier 3                         | 幅優先探索             | UP         | 750    |
 | abc384c | Perfect Standings                    | 実装                   | AC         | 187    |
+| abc384d | Repeated Sequence                    | 考察                   | AC         | 666    |
 | abc385a | Equally                              | 実装                   | AC         | 14     |
 | abc386a | Full House 2                         | 実装・連想配列         | AC         | 25     |
 | abc387a | Happy New Year 2025                  | 実装                   | AC         | 6      |
@@ -318,6 +321,7 @@
 | abc416b | 1D Akari                             | 考察                   | AC         | 56     |
 | abc416c | Concat (X-th)                        | 全探索                 | AC         | 298    |
 | abc417a | A Substring                          | 実装                   | AC         | 15     |
+| abc417c | Distance Indicators                  | 考察                   | AC         | 246    |
 | abc419a | AtCoder Language                     | 実装                   | AC         | 16     |
 | abc420c | Sum of Min Query                     | 実装                   | AC         | 169    |
 | abc421a | Misdelivery                          | 連想配列               | AC         | 14     |
@@ -332,6 +336,7 @@
 | abc426f | Clearance                            | セグメント木           |            | 1776   |
 | abc428b | Most Frequent Substrings             | 全探索                 | AC         | 118    |
 | abc429a | Too Many Requests                    | 実装                   | AC         | 10     |
+| abc429c | Odd One Subsequence                  | 考察                   | UP         | 201    |
 | abc430d | Neighbor Distance                    | 二分探索               | UP         | 982    |
 | abc431a | Robot Balance                        | 実装                   | AC         | 10     |
 | abc432b | Permute to Minimize                  | 全探索                 | AC         | 48     |
@@ -367,8 +372,10 @@
 | abc452c | Fishbones                            | 連想配列               | UP         | 435    |
 | abc452d | No-Subsequence Substring             | 尺取り法               | UP         | 903    |
 | abc453d | Go Straight                          | 最短経路               | AC         | 1011   |
+| abc455d | Spiral Galaxy                        | 全探索                 | AC         | 187    |
 | abc456b | 456                                  | 全探索                 | AC         | 96     |
 | abc457c | Long Sequence                        | データ構造             | AC         | 230    |
+| abc458a | Chompers                             | 実装                   | AC         | 15     |
 | abc459a | Hell, World!                         | 文字列                 | AC         | 15     |
 | abc459b | 459                                  | 実装                   | AC         | 32     |
 | abc460d | Repeatedly Repainting                |                        |            | 1216   |

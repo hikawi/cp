@@ -8,4 +8,7 @@
 docs/_site
 *.json
 scripts
+verify.sh
+.competitive-verifier
+verify
 
