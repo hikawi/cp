@@ -14,42 +14,50 @@
 
 | ID  | 名前                            | 種類           | ステータス | 難易度 |
 | --- | ------------------------------- | -------------- | :--------: | :----: |
-| 001 | Yokan Party                     | 二分探索       |     UP     |  4⭐️   |
-| 002 | Encyclopedia of Parentheses     | 構造           |     AC     |  2⭐️   |
-| 003 | Longest Circular Road           | 木構造         |     UP     |  4⭐️   |
-| 004 | Cross Sum                       | 考察           |     AC     |  2⭐️   |
+| 001 | Yokan Party                     | 二分探索       |     +      |  4⭐️   |
+| 002 | Encyclopedia of Parentheses     | 構造           |    ++++    |  2⭐️   |
+| 003 | Longest Circular Road           | 木構造         |     ++     |  4⭐️   |
+| 004 | Cross Sum                       | 考察           |    ++++    |  2⭐️   |
 | 005 | Restricted Digits               |                |            |  7⭐️   |
-| 006 | Smallest Subsequence            | 貪欲法・セグ木 |     AC     |  5⭐️   |
-| 007 | CP Classes                      | 二分探索       |     AC     |  3⭐️   |
-| 008 | AtCounter                       | 2DDP           |     AC     |  4⭐️   |
-| 009 | Three Point Angle               | 尺取り法       |     AC     |  6⭐️   |
-| 010 | Score Sum Queries               | 累積和         |     AC     |  2⭐️   |
+| 006 | Smallest Subsequence            | 貪欲法・セグ木 |    ++++    |  5⭐️   |
+| 007 | CP Classes                      | 二分探索       |    ++++    |  3⭐️   |
+| 008 | AtCounter                       | 2DDP           |    ++++    |  4⭐️   |
+| 009 | Three Point Angle               | 尺取り法       |    ++++    |  6⭐️   |
+| 010 | Score Sum Queries               | 累積和         |    ++++    |  2⭐️   |
 | 011 | Gravy Jobs                      |                |            |  6⭐️   |
-| 012 | Red Painting                    | UnionFind      |     AC     |  4⭐️   |
-| 013 | Passing                         | 最短経路       |     AC     |  5⭐️   |
-| 014 | We Used to Sing a Song Together | 考察           |     AC     |  3⭐️   |
+| 012 | Red Painting                    | UnionFind      |    ++++    |  4⭐️   |
+| 013 | Passing                         | 最短経路       |    ++++    |  5⭐️   |
+| 014 | We Used to Sing a Song Together | 考察           |    ++++    |  3⭐️   |
 | 015 | Don't be too close              |                |            |  6⭐️   |
-| 016 | Minimum Coins                   | 全探索         |     AC     |  3⭐️   |
-| 017 | Crossing Segments               | グラフ・セグ木 |     AC     |  7⭐️   |
-| 018 | Statue of Chokudai              | 数学           |     AC     |  3⭐️   |
+| 016 | Minimum Coins                   | 全探索         |    ++++    |  3⭐️   |
+| 017 | Crossing Segments               | グラフ・セグ木 |    ++++    |  7⭐️   |
+| 018 | Statue of Chokudai              | 数学           |    ++++    |  3⭐️   |
 | 019 | Pick Two                        |                |            |  6⭐️   |
-| 020 | Log Inequality                  | 数学           |     AC     |  3⭐️   |
-| 021 | Come Back in One Piece          | グラフ・SCC    |     AC     |  5⭐️   |
-| 022 | Cubic Cake                      | 数学・考察     |     AC     |  2⭐️   |
+| 020 | Log Inequality                  | 数学           |    ++++    |  3⭐️   |
+| 021 | Come Back in One Piece          | グラフ・SCC    |    ++++    |  5⭐️   |
+| 022 | Cubic Cake                      | 数学・考察     |    ++++    |  2⭐️   |
 | 023 | Avoid War                       |                |            |  7⭐️   |
-| 024 | Select +/- One                  | 考察           |     AC     |  2⭐️   |
+| 024 | Select +/- One                  | 考察           |    ++++    |  2⭐️   |
 | 025 | Digit Product Equation          |                |            |  7⭐️   |
-| 026 | Independent Set on a Tree       | 木             |     UP     |  4⭐️   |
-| 027 | Sign Up Requests                | 実装           |     AC     |  2⭐️   |
-| 028 | Cluttered Paper                 | いもす         |     AC     |  4⭐️   |
-| 029 | Long Bricks                     | セグ木         |     AC     |  5⭐️   |
-| 030 | K Factors                       | 数学           |     AC     |  5⭐️   |
+| 026 | Independent Set on a Tree       | 木             |     ++     |  4⭐️   |
+| 027 | Sign Up Requests                | 実装           |    ++++    |  2⭐️   |
+| 028 | Cluttered Paper                 | いもす         |    ++++    |  4⭐️   |
+| 029 | Long Bricks                     | セグ木         |    ++++    |  5⭐️   |
+| 030 | K Factors                       | 数学           |    ++++    |  5⭐️   |
 | 031 | VS AtCoder                      |                |            |  6⭐️   |
-| 032 | AtCoder Ekiden                  | 全探索         |     AC     |  3⭐️   |
-| 033 | Not Too Bright                  | 考察           |     UP     |  2⭐️   |
-| 034 | There are few types of elements | 尺取り法       |     AC     |  4⭐️   |
+| 032 | AtCoder Ekiden                  | 全探索         |    ++++    |  3⭐️   |
+| 033 | Not Too Bright                  | 考察           |     ++     |  2⭐️   |
+| 034 | There are few types of elements | 尺取り法       |    ++++    |  4⭐️   |
 | 035 | Preserve Connectivity           |                |            |  7⭐️   |
+| 036 | Max Manhattan Distance          | 考察           |    ++++    |  5⭐️   |
+| 037 | Don't Leave the Spice           | 2DDP・セグ木   |    ++++    |  5⭐️   |
+| 038 | Large LCM                       | 考察           |     ++     |  3⭐️   |
+| 039 | Tree Distance                   | 考察           |    +++     |  5⭐️   |
 
-- `NS`(あるいは何もない): まだ解けない
-- `UP`: 解説によって解けた
-- `AC`: ヒントなしで解けた
+`+`の個数で表す:
+
+- ` `(何もない): まだ解けない
+- `+`: 解決法を見ながら解けた
+- `++`: 解説によって解けた
+- `+++`: ヒント（AI、探索、キーワードなど）によって解けた
+- `++++`: ヒントなしで解けた

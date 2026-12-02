@@ -21,6 +21,13 @@ struct segtree {
     if (n > 0)
       build(1, 0, n, v);
   }
+  S operator[](ll pos) {
+    return get(pos);
+  }
+  S get(ll pos) {
+    assert(pos >= 0 && pos < n);
+    return prod(pos, pos + 1);
+  }
   void set(ll pos, S val) {
     assert(pos >= 0 && pos < n);
     __set(1, 0, n, pos, val);

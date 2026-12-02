@@ -7,3 +7,5 @@
 .clangd
 docs/_site
 *.json
+scripts
+
