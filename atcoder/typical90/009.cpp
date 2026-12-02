@@ -2,6 +2,7 @@
 // 主なきMaspyよ、夢の杖のもと、我の力になれ。
 // いづれにか、かのおのづからの小さき分のやうにならまほしかる。
 #include "base.hpp"
+#include "geometry/argumentsort.hpp"
 #include "misc/debug.hpp"
 #include "misc/utils.hpp"
 
@@ -26,16 +27,7 @@ int main() {
     FOR(j, n) if (j != i) local.emplace_back(A[j].first - ox, A[j].second - oy);
 
     // atan2を使わずにソート
-    sort(all(local), [](pi &a, pi &b) {
-      ll pa = a.second < 0;
-      ll pb = b.second < 0;
-      if (pa != pb) {
-        return pa < pb;
-      }
-
-      ll cross = a.first * b.second - a.second * b.first;
-      return cross >= 0;
-    });
+    sort(all(local), skr::argcomparator{});
 
     dbg(A[i]);
     dbg(local);

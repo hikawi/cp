@@ -42,7 +42,6 @@ private:
   }
 
   void __build(const graph<T, true> &G) {
-    comp.reserve(n);
     vi V(G.n), S;
     FOR(i, G.n) __dfs(G, V, S, i);
     fill(all(V), 0);
