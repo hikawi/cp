@@ -5,10 +5,10 @@ namespace skr {
 
 // グラフにおける辺
 template <typename T = ll> struct edge {
-  ll from;
-  ll to;
+  int from;
+  int to;
   T cost;
-  ll id;
+  int id;
 };
 
 // 普通のグラフ
@@ -17,15 +17,15 @@ template <typename T = ll, bool directed = false> struct graph {
     assert(n >= 0);
     indptr.resize(n + 1);
   }
-  void add(ll from, ll to, T cost, ll id = -1) {
+  void add(int from, int to, T cost, int id = -1) {
     assert(!built);
-    ll curid = id == -1 ? m : id;
+    int curid = id == -1 ? m : id;
     raw_edges.push_back({from, to, cost, curid});
     if (!directed)
       raw_edges.push_back({to, from, cost, curid});
     m++;
   }
-  void readunweighted(ll count, ll off = 1) {
+  void readunweighted(int count, int off = 1) {
     assert(!built);
     FOR(count) {
       ll u, v;
@@ -34,7 +34,7 @@ template <typename T = ll, bool directed = false> struct graph {
       add(u, v, 1);
     }
   }
-  void readweighted(ll count, ll off = 1) {
+  void readweighted(int count, int off = 1) {
     assert(!built);
     FOR(count) {
       ll u, v, w;
@@ -56,7 +56,7 @@ template <typename T = ll, bool directed = false> struct graph {
     indptr[0] = 0;
     FOR(i, 1, n + 1) indptr[i] = indptr[i - 1] + count[i - 1];
 
-    vi indptrcp = indptr;
+    vc<int> indptrcp = indptr;
     csr_edges.resize(len(raw_edges));
     for (const edge<T> &e : raw_edges) {
       csr_edges[indptrcp[e.from]] = e;
@@ -67,7 +67,12 @@ template <typename T = ll, bool directed = false> struct graph {
     assert(built && 0 <= v && v < n);
     return span(csr_edges.begin() + indptr[v], csr_edges.begin() + indptr[v + 1]);
   }
+  void freeraw() {
+    freed_raw = 1;
+    raw_edges.clear();
+  }
   auto raw() const {
+    assert(!freed_raw);
     return span(raw_edges);
   }
   auto csr() const {
@@ -79,9 +84,10 @@ template <typename T = ll, bool directed = false> struct graph {
 
 private:
   bool built = 0;
+  bool freed_raw = 0;
   vc<edge<T>> raw_edges;
   vc<edge<T>> csr_edges;
-  vi indptr;
+  vc<int> indptr;
 };
 
 } // namespace skr
