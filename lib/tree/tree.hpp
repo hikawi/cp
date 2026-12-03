@@ -9,7 +9,7 @@ namespace skr {
 // 木構造
 // 構造すると、すぐDFSで探索
 template <typename T = ll> struct tree {
-  tree(const graph<T, false> &G, ll root = 0) : n(G.n), root(root) {
+  tree(const graph<T, false> &G, ll root = 0) : n(G.n), root(root), G(G) {
     assert(G.isbuilt());
     assert(G.n > 0 && G.m == (G.n - 1));
     parent.resize(n, -1);
@@ -25,6 +25,7 @@ template <typename T = ll> struct tree {
   ll root;
   vi parent, depth, sz, tin, tout, order;
   vc<T> edgeweight;
+  const graph<T, false> &G;
 
 private:
   void __dfs(const graph<T, false> &G) {
