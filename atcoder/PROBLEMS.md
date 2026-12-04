@@ -131,6 +131,7 @@
 | abc273a | A Recursive Function                 | 実装                   | AC         | 11     |
 | abc274a | Batting Average                      | 実装                   | AC         | 23     |
 | abc274b | Line Sensor                          | 行列                   | AC         | 48     |
+| abc275b | ABC-DEF                              | 実装                   | AC         | 147    |
 | abc275d | Yet Another Recursive Function       | 再帰                   | AC         | 606    |
 | abc277a | ^{-1}                                | 実装                   | AC         | 11     |
 | abc277b | Playing Cards Validation             | 実装                   | AC         | 60     |
@@ -139,6 +140,7 @@
 | abc278d | All Assign Point Add                 | 考察                   | AC         | 559    |
 | abc279a | wwwvvvvvv                            | 実装                   | AC         | 7      |
 | abc280b | Inverse Prefix Sum                   | 累積和                 | AC         | 22     |
+| abc280c | Extra Character                      | 実装                   | AC         | 64     |
 | abc280d | Factorial and Multiple               | 数学                   |            | 880    |
 | abc282a | Generalized ABC                      | 実装                   | AC         | 7      |
 | abc282b | Let's Get a Perfect Score            | 全探索                 | AC         | 72     |
@@ -163,6 +165,7 @@
 | abc297b | chess 960                            | 文字列・実装           | AC         | 47     |
 | abc297c | PC on the Table                      | 行列・実装             | AC         | 96     |
 | abc298a | Job Interview                        | 実装                   | AC         | 0      |
+| abc298b | Coloring Matrix                      | 実装                   | AC         | 0      |
 | abc298c | Cards Query Problem                  | 連想配列               | AC         | 448    |
 | abc299c | Dango                                | 文字列                 | AC         | 191    |
 | abc300b | Same Map in the RPG World            | 全探索                 | AC         | 353    |
@@ -233,6 +236,7 @@
 | abc349a | Zero Sum Game                        | 考察                   | AC         | 25     |
 | abc349d | Divide Interval                      | 貪欲法                 | AC         | 832    |
 | abc353b | AtCoder Amusement Park               | 貪欲法                 | AC         | 51     |
+| abc353c | Sigma Problem                        | 考察                   | UP         | 795    |
 | abc356c | Keys                                 | ビット全探索           | UP         | 568    |
 | abc358c | Popcorn                              | 全探索                 | AC         | 273    |
 | abc359a | Count Takahashi                      | 実装                   | AC         | 10     |
@@ -240,11 +244,13 @@
 | abc359c | Tile Distance 2                      | 考察                   |            | 828    |
 | abc360a | A Healthy Breakfast                  | 実装                   | UP         | 19     |
 | abc360b | Vertical Reading                     | 実装・文字列           | AC         | 78     |
+| abc361a | Insert                               | 実装                   | AC         | 15     |
 | abc361b | Intersection of Cuboids              | 幾何学                 | AC         | 299    |
 | abc361c | Make Them Narrow                     | 全探索                 | UP         | 342    |
 | abc363a | Piling Up                            | 実装                   | AC         | 11     |
 | abc364b | Grid Walk                            | 実装                   | AC         | 79     |
 | abc364c | Minimum Glutton                      | 貪欲法                 | AC         | 189    |
+| abc364e | Maximum Glutton                      | DP                     |            | 1496   |
 | abc365a | Leap Year                            | 実装                   | AC         | 10     |
 | abc365b | Second Best                          | 実装                   | AC         | 22     |
 | abc365c | Transportation Expenses              | 二分探索               | UP         | 269    |
@@ -302,6 +308,7 @@
 | abc404b | Grid Rotation                        | 行列・考察             | AC         | 181    |
 | abc405b | Not All                              | 実装                   | AC         | 50     |
 | abc405c | Sum of Product                       | 累積和                 | AC         | 102    |
+| abc405d | Escape Route                         | 幅優先探索             | AC         | 471    |
 | abc406b | Product Calculator                   | 数学                   | UP         | 177    |
 | abc406c | ~                                    | 尺取り法               | UP         | 862    |
 | abc407a | Approximation                        | 実装                   | UP         | 587    |
@@ -322,6 +329,7 @@
 | abc416c | Concat (X-th)                        | 全探索                 | AC         | 298    |
 | abc417a | A Substring                          | 実装                   | AC         | 15     |
 | abc417c | Distance Indicators                  | 考察                   | AC         | 246    |
+| abc418a | I'm a teapot                         | 実装                   | AC         | 12     |
 | abc419a | AtCoder Language                     | 実装                   | AC         | 16     |
 | abc420c | Sum of Min Query                     | 実装                   | AC         | 169    |
 | abc421a | Misdelivery                          | 連想配列               | AC         | 14     |
