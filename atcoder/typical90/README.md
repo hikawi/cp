@@ -59,6 +59,9 @@
 | 043 | Maze Challenge with Lack of Sleep | 最短経路       |    ++++    |  4⭐️   |
 | 044 | Shift and Swapping                | 考察           |    ++++    |  3⭐️   |
 | 045 | Simple Grouping                   | 貪欲法・DP     |  ++++(1)   |  6⭐️   |
+| 046 | I Love 46                         | 全探索         |    ++++    |  3⭐️   |
+| 047 | Monochromatic Diagonal            |                |    (2)     |  7⭐️   |
+| 048 | I will not drop out               | 貪欲法         |    ++++    |  3⭐️   |
 
 `+`の個数で表す:
 
@@ -71,3 +74,4 @@
 メモ:
 
 1. 貪欲法でACできましたけど、正確解決方針ではありません。
+2. 部分点の小課題は解きました。

@@ -14,56 +14,46 @@ int main() {
   vc<pi> A(n);
   FOR(i, n) cin >> A[i].first >> A[i].second;
 
-  vi order(n - k);
-  order.resize(n, 1);
+  auto sqr = [&](ll n) { return n * n; };
 
-  auto dist = [&](ll i, ll j) {
-    auto a = A[i], b = A[j];
-    auto a2 = b.first - a.first;
-    auto b2 = b.second - a.second;
-    return a2 * a2 + b2 * b2;
-  };
-
-  auto distamongst = [&](vi &g) {
-    ll d = 0;
-    FOR(i, len(g)) {
-      FOR(j, i + 1, len(g)) {
-        chmax(d, dist(g[i], g[j]));
+  // vの中にあるインデクスを座標に、互いの距離を返す
+  auto distbetween = [&](ll mask) {
+    vi v;
+    ll c = 0;
+    while (mask) {
+      if (mask & 1)
+        v.push_back(c);
+      mask >>= 1;
+      c++;
+    }
+    ll m = len(v);
+    if (m <= 1)
+      return 0ll;
+    ll distsqr = 0;
+    FOR(i, m) {
+      FOR(j, i + 1, m) {
+        auto a = A[v[i]], b = A[v[j]];
+        chmax(distsqr, sqr(a.first - b.first) + sqr(a.second - b.second));
       }
     }
-    return d;
+    return distsqr;
   };
 
-  ll ans = infty<ll>;
+  vi D(1 << n);
+  FOR(i, 1 << n) D[i] = distbetween(i);
 
-  do {
-    vc<vi> groups(k);
-    ll id = 0;
-    FOR(i, n) if (order[i]) groups[id++].push_back(i);
+  // dp[i][j] := ビットマスクiを選んで、jの組を構成する最小距離
+  vc<vi> dp(1 << n, vi(k + 1, infty<ll>));
+  FOR(i, 1 << n) dp[i][1] = D[i]; // 一つの場合？
 
-    FOR(i, n) {
-      if (order[i])
-        continue;
-
-      ll gid = 0, gdist = infty<ll>;
-      FOR(j, k) {
-        vi &g = groups[j];
-        ll curdist = 0;
-        for (auto v : g)
-          chmax(curdist, dist(i, v));
-        if (chmin(gdist, curdist))
-          gid = j;
+  FOR(j, 2, k + 1) {
+    FOR(i, 1, 1 << n) {
+      for (ll sub = i; sub > 0; sub = (sub - 1) & i) {
+        chmin(dp[i][j], max(dp[i ^ sub][j - 1], D[sub]));
       }
-      groups[gid].push_back(i);
     }
-
-    ll curans = 0;
-    for (auto &g : groups)
-      chmax(curans, distamongst(g));
-    chmin(ans, curans);
-  } while (next_permutation(all(order)));
-
-  cout << ans << el;
+  }
+  cout << dp[(1 << n) - 1][k] << el;
 
   return 0;
 }
