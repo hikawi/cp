@@ -50,6 +50,7 @@
 | abc180d | Takahashi Unevolved                  | 数学                   | UP         | 752    |
 | abc181e | Transformable Teacher                | 二分探索               | UP         | 1193   |
 | abc189c | Mandarin Orange                      | 全探索                 | UP         | 565    |
+| abc189d | Logical Expression                   | DP・考察               | UP         | 769    |
 | abc198c | Compass Walking                      | 数学                   | UP         | 413    |
 | abc198d | Send More Money                      | 全探索                 | UP         | 1224   |
 | abc212b | Weak Password                        | 実装                   | AC         | 64     |
@@ -460,7 +461,11 @@
 | abc486b | Player Substitution                  | 実装                   | AC         | 51     |
 | abc486c | Skip Lighting                        | 実装                   | AC         | 214    |
 | abc486d | Monsters                             | 2DDP                   | AC         | 676    |
-| abc486e | Increasing Walk                      | グラフDP               | UP         | 1208   |
+| abc487a | Inch                                 | 実装                   | UP         | 21     |
+| abc487b | D/vided by 2                         | 実装                   | UP         | 117    |
+| abc487c | Melonpan                             | 幅優先探索             | UP         | 511    |
+| abc487d | Two Stamps                           | 考察                   | UP         | 1200   |
+| abc487e | D//v//sible                          | 考察                   | UP         | 1527   |
 
 ## ARC
 
