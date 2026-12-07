@@ -73,6 +73,17 @@
 | 057 | Flip Flap                         |                |            |  6⭐️   |
 | 058 | Original Calculator               | ダブリング     |    ++++    |  4⭐️   |
 | 059 | Many Graph Queries                |                |            |  7⭐️   |
+| 060 | Chimera                           | セグ木         |    ++++    |  5⭐️   |
+| 061 | Deck                              | 実装           |    ++++    |  2⭐️   |
+| 062 | Paint All                         |                |            |  6⭐️   |
+| 063 | Monochromatic Subgrid             | ビット全探索   |    +++     |  4⭐️   |
+| 064 | Uplift                            | 考察・セグ木   |    ++++    |  3⭐️   |
+| 065 | RGB Balls 2                       |                |            |  7⭐️   |
+| 066 | Various Arrays                    |                |            |  5⭐️   |
+| 067 | Base 8 to 9                       | 数学           |    ++++    |  2⭐️   |
+| 068 | Paired Information                | UnionFind      |    ++++    |  5⭐️   |
+| 069 | Colorful Blocks 2                 | 考察           |    ++++    |  3⭐️   |
+| 070 | Plant Planning                    |                |            |  4⭐️   |
 
 `+`の個数で表す:
 

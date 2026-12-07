@@ -2,9 +2,16 @@
 // いづれにか、かのおのづからの小さき分のやうにならまほしかる。
 
 #include "base.hpp"
-#include "ds/fenwicktree.hpp"
-#include "misc/debug.hpp"
+#include "ds/segtree.hpp"
 #include "misc/utils.hpp"
+
+ll op(ll a, ll b) {
+  return max(a, b);
+}
+
+ll e() {
+  return 0;
+}
 
 int main() {
   ios_base::sync_with_stdio(0);
@@ -16,26 +23,20 @@ int main() {
   VEC(ll, A, n);
 
   vi P(n, 1), S(n, 1);
-  skr::fenwicktree<ll> TP(n + 1), TS(n + 1);
-
+  skr::segtree<ll, op, e> TP(n + 1), TS(n + 1);
   FOR(i, n) {
-    auto c = TP.sum(0, A[i]);
-    P[i] = c + 1;
-    TP.add(A[i], 1);
+    ll best = TP.prod(0, A[i]);
+    P[i] = best + 1;
+    TP.set(A[i], best + 1);
   }
   FOR_R(i, n) {
-    auto c = TS.sum(0, A[i]);
-    S[i] = c + 1;
-    TS.add(A[i], 1);
+    ll best = TS.prod(0, A[i]);
+    S[i] = best + 1;
+    TS.set(A[i], best + 1);
   }
 
   ll ans = 1;
-  FOR(i, n) {
-    chmax(ans, P[i] + S[i] - 1);
-  }
-
-  dbg(P);
-  dbg(S);
+  FOR(i, n) chmax(ans, P[i] + S[i] - 1);
   cout << ans << el;
 
   return 0;
