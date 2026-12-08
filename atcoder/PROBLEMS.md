@@ -55,6 +55,7 @@
 | abc198d | Send More Money                      | 全探索               | UP         | 1224   |
 | abc212b | Weak Password                        | 実装                 | AC         | 64     |
 | abc213b | Booby Prize                          | 配列                 | UP         | 26     |
+| abc213c | Reorder Cards                        | 考察                 | AC         | 481    |
 | abc214a | Next Generation ABC                  | 実装                 | AC         | 4      |
 | abc214b | How Many                             | 全探索               | AC         | 53     |
 | abc215b | log2(N)                              | 数学                 | AC         | 68     |
@@ -174,6 +175,7 @@
 | abc302a | Attack                               | 実装                 | AC         | 24     |
 | abc302b | Find snuke                           | 実装                 | AC         | 352    |
 | abc303a | Similar String                       | 実装                 | AC         | 22     |
+| abc303d | Shift vs. CapsLock                   | 2DDP                 | AC         | 778    |
 | abc304a | First Player                         | 配列                 | AC         | -      |
 | abc305c | Snuke the Cookie Picker              | 実装                 | AC         | 159    |
 | abc306a | Echo                                 | 実装                 | AC         | 0      |
@@ -205,6 +207,7 @@
 | abc324d | Square Permutation                   | 全探索               | UP         | 895    |
 | abc325a | Takahashi san                        | 実装                 | AC         | 8      |
 | abc325c | Sensors                              | 深さ優先探索         | AC         | 400    |
+| abc325e | Our clients, please wait a moment    | 最短経路             | AC         | 1093   |
 | abc326b | 326-like Numbers                     | 全探索               | AC         | 42     |
 | abc327c | Number Place                         | 実装                 | AC         | 169    |
 | abc327e | Maximize Writing                     | 2DDP                 |            | 1227   |
@@ -233,11 +236,13 @@
 | abc344d | String Bags                          | 2DDP                 | AC         | 854    |
 | abc345c | One Time Swap                        | 組み合わせ           | AC         | 469    |
 | abc346c | Σ                                    | 連想配列             | AC         | 179    |
+| abc347a | Divisible                            | 実装                 | AC         | 11     |
 | abc347c | Ideal Holidays                       |                      |            | 926    |
 | abc347e | Set Add Query                        | 累積和               | UP         | 1166   |
 | abc348c | Colorful Beans                       | 連想配列             | AC         | 156    |
 | abc349a | Zero Sum Game                        | 考察                 | AC         | 25     |
 | abc349d | Divide Interval                      | 貪欲法               | AC         | 832    |
+| abc352b | Typing                               | 実装                 | AC         | 55     |
 | abc353b | AtCoder Amusement Park               | 貪欲法               | AC         | 51     |
 | abc353c | Sigma Problem                        | 考察                 | UP         | 795    |
 | abc356c | Keys                                 | ビット全探索         | UP         | 568    |
@@ -251,6 +256,7 @@
 | abc361b | Intersection of Cuboids              | 幾何学               | AC         | 299    |
 | abc361c | Make Them Narrow                     | 全探索               | UP         | 342    |
 | abc363a | Piling Up                            | 実装                 | AC         | 11     |
+| abc363c | Avoid K Palindrome 2                 | 全探索               | AC         | 602    |
 | abc364a | Glutton Takahashi                    | 実装                 | AC         | 29     |
 | abc364b | Grid Walk                            | 実装                 | AC         | 79     |
 | abc364c | Minimum Glutton                      | 貪欲法               | AC         | 189    |
@@ -338,6 +344,7 @@
 | abc419a | AtCoder Language                     | 実装                 | AC         | 16     |
 | abc420c | Sum of Min Query                     | 実装                 | AC         | 169    |
 | abc421a | Misdelivery                          | 連想配列             | AC         | 14     |
+| abc422a | Looped Rope                          | 実装                 | AC         | 0      |
 | abc423a | Scary Fee                            | 数学                 | AC         | 22     |
 | abc423c | Lock All Doors                       | 考察                 | UP         | 377    |
 | abc424a | Isosceles                            | 実装                 | AC         | 4      |
