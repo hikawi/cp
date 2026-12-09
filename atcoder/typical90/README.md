@@ -60,7 +60,7 @@
 | 044 | Shift and Swapping                | 考察           |    ++++    |  3⭐️   |
 | 045 | Simple Grouping                   | 貪欲法・DP     |  ++++(1)   |  6⭐️   |
 | 046 | I Love 46                         | 全探索         |    ++++    |  3⭐️   |
-| 047 | Monochromatic Diagonal            |                |    (2)     |  7⭐️   |
+| 047 | Monochromatic Diagonal            | FFT            |    +++     |  7⭐️   |
 | 048 | I will not drop out               | 貪欲法         |    ++++    |  3⭐️   |
 | 049 | Flip Digits 2                     |                |            |  6⭐️   |
 | 050 | Stair Jump                        | 1DDP           |    ++++    |  3⭐️   |
@@ -83,7 +83,9 @@
 | 067 | Base 8 to 9                       | 数学           |    ++++    |  2⭐️   |
 | 068 | Paired Information                | UnionFind      |    ++++    |  5⭐️   |
 | 069 | Colorful Blocks 2                 | 考察           |    ++++    |  3⭐️   |
-| 070 | Plant Planning                    |                |            |  4⭐️   |
+| 070 | Plant Planning                    | 考察           |     ++     |  4⭐️   |
+| 071 | Fuzzy Priority                    | グラフ         |    (2)     |  7⭐️   |
+| 072 | Loop Railway Plan                 |                |            |  4⭐️   |
 
 `+`の個数で表す:
 
@@ -96,4 +98,4 @@
 メモ:
 
 1. 貪欲法でACできましたけど、正確解決方針ではありません。
-2. 部分点の小課題は解きました。FFTというのやつが必要と思って、まだ提出しないので、まだ解説見ません。後でFFTを学び、実装してみます。FFTが駄目なら、解説を読みます。
+2. Subtask2は解けましたが、もうすぐ全部解けそうだと思いますが、DSUのグループ内の並び替えのやつちょっと厄介そうで...(73/88AC, 15WA)

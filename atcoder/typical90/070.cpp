@@ -11,38 +11,24 @@ int main() {
 
   ll n;
   cin >> n;
-  vc<pi> A(n);
-  ll mx = 0, my = 0;
+  vi X, Y;
   FOR(i, n) {
-    cin >> A[i].first >> A[i].second;
-    mx += A[i].first;
-    my += A[i].second;
+    ll x, y;
+    cin >> x >> y;
+    X.push_back(x);
+    Y.push_back(y);
   }
 
-  ll ans = infty<ll>;
-  set<pi> candidates;
+  sort(all(X));
+  sort(all(Y));
 
-  vi dx(61), dy(61);
-  iota(all(dx), -30);
-  iota(all(dy), -30);
-
-  FOR(i, len(dx)) {
-    FOR(j, len(dy)) {
-      candidates.emplace(mx / n + dx[i], my / n + dy[i]);
-    }
-  }
-
-  auto check = [&](ll x, ll y) {
-    ll tot = 0;
-    for (auto [cx, cy] : A) {
-      tot += abs(cx - x) + abs(cy - y);
-    }
-    chmin(ans, tot);
-  };
-
-  for (auto &[x, y] : candidates)
-    check(x, y);
-  cout << ans << el;
+  ll ax = X[n / 2], ay = Y[n / 2];
+  ll tot = 0;
+  for (auto x : X)
+    tot += abs(x - ax);
+  for (auto y : Y)
+    tot += abs(y - ay);
+  cout << tot << el;
 
   return 0;
 }
