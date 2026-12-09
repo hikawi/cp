@@ -66,7 +66,7 @@ constexpr i128 gcd(i128 a, i128 b) {
   }
   return abs(a);
 }
-ll extgcd(ll a, ll b, ll &x, ll &y) {
+template <typename T> T extgcd(T a, T b, T &x, T &y) {
   if (!b) {
     x = 1;
     y = 0;

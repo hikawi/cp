@@ -69,6 +69,7 @@
 | abc220d | FG Operation                         | 2DDP                 | UP         | 664    |
 | abc221b | typo                                 | 全探索               | AC         | 58     |
 | abc224a | Tires                                | 実装・文字列         | AC         | 6      |
+| abc224d | 8 Puzzle on Graph                    | 最短経路             | UP         | 1376   |
 | abc225a | Distinct Strings                     | 全探索               | AC         | 12     |
 | abc225c | Calendar Validator                   | 行列                 | AC         | 326    |
 | abc226a | Round decimals                       | 実装                 | AC         | 14     |
@@ -142,6 +143,7 @@
 | abc278b | Misjudge the Time                    | 実装                 | AC         | 123    |
 | abc278d | All Assign Point Add                 | 考察                 | AC         | 559    |
 | abc279a | wwwvvvvvv                            | 実装                 | AC         | 7      |
+| abc279c | RANDOM                               | 考察                 | AC         | 272    |
 | abc280b | Inverse Prefix Sum                   | 累積和               | AC         | 22     |
 | abc280c | Extra Character                      | 実装                 | AC         | 64     |
 | abc280d | Factorial and Multiple               | 数学                 |            | 880    |
@@ -351,6 +353,7 @@
 | abc424b | Perfect                              | 実装                 | UP         | 31     |
 | abc425b | Find Permutation 2                   | 考察                 | AC         | 82     |
 | abc425d | Ulam-Warburton Automation            | 実装                 | UP         | 882    |
+| abc425e | Count Sequences 2                    | 考察                 | UP         | 1221   |
 | abc426a | OS Versions                          | 実装                 | AC         | 18     |
 | abc426b | The Odd One Out                      | 実装                 | AC         | 25     |
 | abc426f | Clearance                            | セグメント木         |            | 1776   |
@@ -374,6 +377,7 @@
 | abc440b | Trifecta                             | 配列                 | AC         | 27     |
 | abc440c | Striped Horse                        | 考察                 | UP         | 631    |
 | abc440d | Forbidden List 2                     |                      |            | 863    |
+| abc441a | Black Square                         | 実装                 | AC         | 30     |
 | abc441c | Sake or Water                        | 貪欲法               | UP         | 406    |
 | abc444c | AtCoder Riko                         | 考察                 | UP         | 582    |
 | abc444d | Many Repunit Sum                     | 配列・考察           | AC         | 574    |
