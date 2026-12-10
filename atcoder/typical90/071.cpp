@@ -2,9 +2,9 @@
 // いづれにか、かのおのづからの小さき分のやうにならまほしかる。
 
 #include "base.hpp"
+#include "ds/unionfind.hpp"
 #include "graph/basegraph.hpp"
 #include "graph/toposort.hpp"
-#include "misc/debug.hpp"
 #include "misc/utils.hpp"
 
 int main() {
@@ -14,17 +14,14 @@ int main() {
 
   ll n, m, k;
   cin >> n >> m >> k;
-  skr::graph<int, true> G(n + 1);
-  vi ind(n + 1);
+  skr::graph<int, true> G(n);
+  skr::unionfind dsu(n);
   FOR(m) {
     ll a, b;
     cin >> a >> b;
-    G.add(a, b, 1);
-    ind[b]++;
-  }
-  FOR(i, 1, n + 1) {
-    if (ind[i] == 0)
-      G.add(0, i, 1);
+    a--, b--;
+    G.add(b, a, -1);
+    dsu.merge(a, b);
   }
   G.build();
 
@@ -34,52 +31,33 @@ int main() {
     return 0;
   }
 
-  vi D(n + 1, infty<ll>);
-  D[0] = 0;
+  vi D(n, infty<ll>);
+  D[order[0]] = 0;
   for (auto u : order)
     for (auto &e : G[u])
       chmin(D[e.to], D[u] + e.cost);
 
   vc<vi> ans;
-  vc<vi> byd(n + 1);
-  FOR(i, 1, n + 1) byd[D[i]].push_back(i);
 
-  vc<vi> cur;
-  for (auto &v : byd) {
-    sort(all(v));
-    if (!v.empty())
-      cur.push_back(v);
-  }
+  auto groups = dsu.groups();
+  for (auto &g : groups)
+    sort(all(g), [&](auto a, auto b) { return D[a] < D[b]; });
 
-  auto flatten = [&]() {
+  vc<int> perm(len(groups));
+  iota(all(perm), 0);
+  do {
     ans.emplace_back();
-    for (auto &v : cur) {
-      ans.back().append_range(v);
-    }
-  };
-
-  dbg(cur);
-
-  ll i = 0;
-  flatten();
-  while (i < len(cur)) {
-    if (len(ans) >= k)
-      break;
-    if (!next_permutation(all(cur[i]))) {
-      i++;
-      continue;
-    }
-    flatten();
-  }
+    for (auto i : perm)
+      ans.back().append_range(groups[i]);
+  } while (next_permutation(all(perm)) && len(ans) < k);
 
   if (len(ans) < k) {
     cout << -1 << el;
     return 0;
   }
-
-  for (auto &v : ans) {
+  for (auto &v : ans | views::take(k)) {
     for (auto u : v)
-      cout << u << " ";
+      cout << u + 1 << " ";
     cout << el;
   }
 

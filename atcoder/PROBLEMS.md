@@ -83,6 +83,7 @@
 | abc225a | Distinct Strings                     | 全探索               | AC         | 12     |
 | abc232c | Graph Isomorphism                    | 全探索               | AC         | 685    |
 | abc234e | Arithmetic Number                    | 二分探索・構造       | AC         | 899    |
+| abc235b | Climbing Takahashi                   | 実装                 | AC         | 20     |
 | abc235c | The Kth Time Query                   | 連想配列             | AC         | 249    |
 | abc236b | Who is missing?                      | 文字列・実装         | AC         | 29     |
 | abc237b | Matrix Transposition                 | 行列                 | UP         | 48     |
@@ -98,6 +99,7 @@
 | abc243d | Moves on Binary Tree                 | データ構造           | AC         | 758    |
 | abc244b | Go Straight and Turn Right           | 実装                 | AC         | 30     |
 | abc244c | Yamanote Line Game                   | 実装                 | AC         | 165    |
+| abc245c | Choose Elements                      | 2DDP                 | AC         | 403    |
 | abc247a | Move Right                           | 実装                 | AC         | 14     |
 | abc248b | Slimes                               | 実装                 | AC         | 41     |
 | abc248c | Dice Sum                             | 2DDP                 | AC         | 787    |
@@ -120,6 +122,7 @@
 | abc260c | Changing Jewels                      | DP                   | AC         | 413    |
 | abc260d | Draw Your Cards                      | 二分探索・連想配列   | UP         | 1074   |
 | abc261a | Intersection                         | 実装                 | AC         | 51     |
+| abc261d | Flipping and Bonus                   | 2DDP                 | AC         | 801    |
 | abc262b | Triangle (Easier)                    | グラフ               | AC         | 220    |
 | abc264a | "atcoder".substr()                   | 実装                 | AC         | 8      |
 | abc264b | Nice Grid                            | 実装・数学           | AC         | 55     |
@@ -157,6 +160,7 @@
 | abc286c | Rotate and Palindrome                | 文字列               | UP         | 565    |
 | abc287d | Match or Not                         | データ構造           |            | 796    |
 | abc288a | Many A+B Problems                    | 実装                 | AC         | 6      |
+| abc288c | Don't be cycle                       | Unionfind            | AC         | 436    |
 | abc289b | レ                                   | 配列                 | AC         | 225    |
 | abc289d | Step Up Robot                        | 1DDP                 | AC         | 551    |
 | abc290b | Qual B                               | 貪欲法               | AC         | 22     |
@@ -217,6 +221,7 @@
 | abc329a | Spread                               | 実装                 | AC         | 9      |
 | abc329c | Count xxx                            | 文字列・尺取り法     | AC         | 205    |
 | abc329d | Election Quick Report                | 連想配列             | AC         | 263    |
+| abc329f | Colored Ball                         | 考察                 | UP         | 1207   |
 | abc330c | Minimize Abs 2                       | 数学                 | UP         | 519    |
 | abc330e | Mex and Update                       | 考察                 | UP         | 1004   |
 | abc331a | Tomorrow                             | 実装                 | AC         | 25     |
@@ -304,6 +309,7 @@
 | abc388c | Various Kagamimochi                  | 尺取り法・二分探索   | AC         | 211    |
 | abc388e | Simultaneous Kagamimochi             | 考察                 | UP         | 1068   |
 | abc389c | Snake Queue                          | データ構造           | AC         | 255    |
+| abc390a | 12345                                | 実装                 | AC         | 43     |
 | abc392a | Shuffled Equation                    | 実装                 | AC         | 11     |
 | abc392d | Doubles                              | 全探索               | UP         | 579    |
 | abc393c | Make it Simple                       | グラフ               | AC         | 188    |
@@ -360,6 +366,7 @@
 | abc428b | Most Frequent Substrings             | 全探索               | AC         | 118    |
 | abc429a | Too Many Requests                    | 実装                 | AC         | 10     |
 | abc429c | Odd One Subsequence                  | 考察                 | UP         | 201    |
+| abc429e | Hit and Away                         | 幅優先探索           | UP         | 1313   |
 | abc430d | Neighbor Distance                    | 二分探索             | UP         | 982    |
 | abc431a | Robot Balance                        | 実装                 | AC         | 10     |
 | abc432b | Permute to Minimize                  | 全探索               | AC         | 48     |

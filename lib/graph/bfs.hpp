@@ -8,13 +8,15 @@ namespace skr {
 
 // BFS
 // (sから距離、パス復元)を返す
-template <typename T, bool directed> pair<vc<T>, vi> bfs(const graph<T, directed> &G, ll s) {
+template <typename T, bool directed> pair<vc<T>, vi> bfs(const graph<T, directed> &G, vi sources) {
   deque<pi> Q;
 
   vc<T> D(G.n, infty<T>);
   vi P(G.n, -1);
-  D[s] = 0;
-  Q.emplace_back(0, s);
+  for (auto s : sources) {
+    D[s] = 0;
+    Q.emplace_back(0, s);
+  }
 
   while (!Q.empty()) {
     auto [c, u] = POP(Q);
@@ -27,6 +29,10 @@ template <typename T, bool directed> pair<vc<T>, vi> bfs(const graph<T, directed
       }
   }
   return mp(D, P);
+}
+
+template <typename T, bool directed> pair<vc<T>, vi> bfs(const graph<T, directed> &G, int s) {
+  return bfs(G, vi{s});
 }
 
 } // namespace skr
