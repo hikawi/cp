@@ -39,12 +39,25 @@ title: 競プロメモ
 {% endfor %}
 {% endif %}
 
-{%- comment -%} === 2. Codeforces / CSES（グループ無しなので1行ずつでOK）=== {%- endcomment -%}
+{%- comment -%} === Codeforces === {%- endcomment -%}
+{% assign cf_total = 0 %}
+{% assign cf_solved = 0 %}
+{% if site.data.codeforces %}
 {% assign cf_total = site.data.codeforces | size %}
-{% assign cf_solved = site.data.codeforces | where_exp: "p", "p.status == 'AC' or p.status == 'UP'" | size %}
+{% assign cf_ac = site.data.codeforces | where: "status", "AC" | size %}
+{% assign cf_up = site.data.codeforces | where: "status", "UP" | size %}
+{% assign cf_solved = cf_ac | plus: cf_up %}
+{% endif %}
 
+{%- comment -%} === CSES === {%- endcomment -%}
+{% assign cses_total = 0 %}
+{% assign cses_solved = 0 %}
+{% if site.data.cses %}
 {% assign cses_total = site.data.cses | size %}
-{% assign cses_solved = site.data.cses | where_exp: "p", "p.status == 'AC' or p.status == 'UP'" | size %}
+{% assign cses_ac = site.data.cses | where: "status", "AC" | size %}
+{% assign cses_up = site.data.cses | where: "status", "UP" | size %}
+{% assign cses_solved = cses_ac | plus: cses_up %}
+{% endif %}
 
 - **[Codeforces](./codeforces/)** ({{ cf_solved }} / {{ cf_total }}問)
 - **[AtCoder](./atcoder/)** ({{ ac_solved }} / {{ ac_total }}問)
