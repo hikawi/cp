@@ -85,7 +85,8 @@
 | 069 | Colorful Blocks 2                 | 考察           |    ++++    |  3⭐️   |
 | 070 | Plant Planning                    | 考察           |     ++     |  4⭐️   |
 | 071 | Fuzzy Priority                    | グラフ         |    (2)     |  7⭐️   |
-| 072 | Loop Railway Plan                 |                |            |  4⭐️   |
+| 072 | Loop Railway Plan                 | 深さ優先探索   |     ++     |  4⭐️   |
+| 073 | We Need Both a and b              |                |            |  5⭐️   |
 
 `+`の個数で表す:
 

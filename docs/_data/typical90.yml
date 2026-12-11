@@ -1,0 +1,201 @@
+- { id: "001", name: "Yokan Party", tags: ["二分探索"], status: 1, diff: 4 }
+- {
+    id: "002",
+    name: "Encyclopedia of Parentheses",
+    tags: ["構造"],
+    status: 4,
+    diff: 2,
+  }
+- {
+    id: "003",
+    name: "Longest Circular Road",
+    tags: ["木構造"],
+    status: 2,
+    diff: 4,
+  }
+- { id: "004", name: "Cross Sum", tags: ["考察"], status: 4, diff: 2 }
+- { id: "005", name: "Restricted Digits", tags: [], status: 0, diff: 7 }
+- {
+    id: "006",
+    name: "Smallest Subsequence",
+    tags: ["貪欲法", "セグ木"],
+    status: 4,
+    diff: 5,
+  }
+- { id: "007", name: "CP Classes", tags: ["二分探索"], status: 4, diff: 3 }
+- { id: "008", name: "AtCounter", tags: ["2DDP"], status: 4, diff: 4 }
+- {
+    id: "009",
+    name: "Three Point Angle",
+    tags: ["尺取り法"],
+    status: 4,
+    diff: 6,
+  }
+- { id: "010", name: "Score Sum Queries", tags: ["累積和"], status: 4, diff: 2 }
+- { id: "011", name: "Gravy Jobs", tags: [], status: 0, diff: 6 }
+- { id: "012", name: "Red Painting", tags: ["UnionFind"], status: 4, diff: 4 }
+- { id: "013", name: "Passing", tags: ["最短経路"], status: 4, diff: 5 }
+- {
+    id: "014",
+    name: "We Used to Sing a Song Together",
+    tags: ["考察"],
+    status: 4,
+    diff: 3,
+  }
+- { id: "015", name: "Don't be too close", tags: [], status: 0, diff: 6 }
+- { id: "016", name: "Minimum Coins", tags: ["全探索"], status: 4, diff: 3 }
+- {
+    id: "017",
+    name: "Crossing Segments",
+    tags: ["グラフ", "セグ木"],
+    status: 4,
+    diff: 7,
+  }
+- { id: "018", name: "Statue of Chokudai", tags: ["数学"], status: 4, diff: 3 }
+- { id: "019", name: "Pick Two", tags: [], status: 0, diff: 6 }
+- { id: "020", name: "Log Inequality", tags: ["数学"], status: 4, diff: 3 }
+- {
+    id: "021",
+    name: "Come Back in One Piece",
+    tags: ["グラフ", "SCC"],
+    status: 4,
+    diff: 5,
+  }
+- { id: "022", name: "Cubic Cake", tags: ["数学", "考察"], status: 4, diff: 2 }
+- { id: "023", name: "Avoid War", tags: [], status: 0, diff: 7 }
+- { id: "024", name: "Select +/- One", tags: ["考察"], status: 4, diff: 2 }
+- { id: "025", name: "Digit Product Equation", tags: [], status: 0, diff: 7 }
+- {
+    id: "026",
+    name: "Independent Set on a Tree",
+    tags: ["木"],
+    status: 2,
+    diff: 4,
+  }
+- { id: "027", name: "Sign Up Requests", tags: ["実装"], status: 4, diff: 2 }
+- { id: "028", name: "Cluttered Paper", tags: ["いもす"], status: 4, diff: 4 }
+- { id: "029", name: "Long Bricks", tags: ["セグ木"], status: 4, diff: 5 }
+- { id: "030", name: "K Factors", tags: ["数学"], status: 4, diff: 5 }
+- { id: "031", name: "VS AtCoder", tags: [], status: 0, diff: 6 }
+- { id: "032", name: "AtCoder Ekiden", tags: ["全探索"], status: 4, diff: 3 }
+- { id: "033", name: "Not Too Bright", tags: ["考察"], status: 2, diff: 2 }
+- {
+    id: "034",
+    name: "There are few types of elements",
+    tags: ["尺取り法"],
+    status: 4,
+    diff: 4,
+  }
+- { id: "035", name: "Preserve Connectivity", tags: [], status: 0, diff: 7 }
+- {
+    id: "036",
+    name: "Max Manhattan Distance",
+    tags: ["考察"],
+    status: 4,
+    diff: 5,
+  }
+- {
+    id: "037",
+    name: "Don't Leave the Spice",
+    tags: ["2DDP", "セグ木"],
+    status: 4,
+    diff: 5,
+  }
+- { id: "038", name: "Large LCM", tags: ["考察"], status: 2, diff: 3 }
+- { id: "039", name: "Tree Distance", tags: ["考察"], status: 3, diff: 5 }
+- { id: "040", name: "Get More Money", tags: [], status: 0, diff: 7 }
+- { id: "041", name: "Piles in AtCoder Farm", tags: [], status: 0, diff: 7 }
+- { id: "042", name: "Multiple of 9", tags: ["1DDP"], status: 4, diff: 4 }
+- {
+    id: "043",
+    name: "Maze Challenge with Lack of Sleep",
+    tags: ["最短経路"],
+    status: 4,
+    diff: 4,
+  }
+- { id: "044", name: "Shift and Swapping", tags: ["考察"], status: 4, diff: 3 }
+- {
+    id: "045",
+    name: "Simple Grouping",
+    tags: ["貪欲法", "DP"],
+    status: 4,
+    note: "(1)",
+    diff: 6,
+  }
+- { id: "046", name: "I Love 46", tags: ["全探索"], status: 4, diff: 3 }
+- {
+    id: "047",
+    name: "Monochromatic Diagonal",
+    tags: ["FFT"],
+    status: 3,
+    diff: 7,
+  }
+- {
+    id: "048",
+    name: "I will not drop out",
+    tags: ["貪欲法"],
+    status: 4,
+    diff: 3,
+  }
+- { id: "049", name: "Flip Digits 2", tags: [], status: 0, diff: 6 }
+- { id: "050", name: "Stair Jump", tags: ["1DDP"], status: 4, diff: 3 }
+- { id: "051", name: "Typical Shop", tags: ["半分全列挙"], status: 4, diff: 5 }
+- { id: "052", name: "Dice Product", tags: ["考察"], status: 4, diff: 3 }
+- { id: "053", name: "Discrete Dowsing", tags: [], status: 0, diff: 7 }
+- {
+    id: "054",
+    name: "Takahashi Number",
+    tags: ["幅優先探索"],
+    status: 4,
+    diff: 6,
+  }
+- { id: "055", name: "Select 5", tags: ["全探索"], status: 2, diff: 2 }
+- { id: "056", name: "Lucky Bag", tags: ["2DDP"], status: 4, diff: 5 }
+- { id: "057", name: "Flip Flap", tags: [], status: 0, diff: 6 }
+- {
+    id: "058",
+    name: "Original Calculator",
+    tags: ["ダブリング"],
+    status: 4,
+    diff: 4,
+  }
+- { id: "059", name: "Many Graph Queries", tags: [], status: 0, diff: 7 }
+- { id: "060", name: "Chimera", tags: ["セグ木"], status: 4, diff: 5 }
+- { id: "061", name: "Deck", tags: ["実装"], status: 4, diff: 2 }
+- { id: "062", name: "Paint All", tags: [], status: 0, diff: 6 }
+- {
+    id: "063",
+    name: "Monochromatic Subgrid",
+    tags: ["ビット全探索"],
+    status: 3,
+    diff: 4,
+  }
+- { id: "064", name: "Uplift", tags: ["考察", "セグ木"], status: 4, diff: 3 }
+- { id: "065", name: "RGB Balls 2", tags: [], status: 0, diff: 7 }
+- { id: "066", name: "Various Arrays", tags: [], status: 0, diff: 5 }
+- { id: "067", name: "Base 8 to 9", tags: ["数学"], status: 4, diff: 2 }
+- {
+    id: "068",
+    name: "Paired Information",
+    tags: ["UnionFind"],
+    status: 4,
+    diff: 5,
+  }
+- { id: "069", name: "Colorful Blocks 2", tags: ["考察"], status: 4, diff: 3 }
+- { id: "070", name: "Plant Planning", tags: ["考察"], status: 2, diff: 4 }
+- {
+    id: "071",
+    name: "Fuzzy Priority",
+    tags: ["グラフ"],
+    status: 0,
+    note: "(2)",
+    diff: 7,
+  }
+- {
+    id: "072",
+    name: "Loop Railway Plan",
+    tags: ["深さ優先探索"],
+    status: 2,
+    diff: 4,
+  }
+- { id: "073", name: "We Need Both a and b", tags: [], status: 0, diff: 5 }

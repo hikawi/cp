@@ -34,7 +34,9 @@ body {
   padding: 0 1.5rem;
 }
 
-/* Header & Navigation */
+/* =========================================
+   Header & Navigation
+   ========================================= */
 .site-header {
   background: var(--surface);
   border-bottom: 2px dashed var(--secondary);
@@ -92,7 +94,9 @@ body {
   border-color: var(--primary);
 }
 
-/* Main Content Area */
+/* =========================================
+   Main Content & Typography
+   ========================================= */
 main.content {
   background: var(--surface);
   border: 1.5px solid var(--border);
@@ -101,7 +105,6 @@ main.content {
   margin-bottom: 4rem;
 }
 
-/* Typography & Accents */
 .content h1 {
   font-size: 1.6rem;
   color: var(--primary);
@@ -121,7 +124,6 @@ main.content {
   margin-top: 1.6rem;
 }
 
-/* ボルド（太字）を Secondary カラーで強調 */
 strong,
 b {
   font-weight: 700;
@@ -131,7 +133,6 @@ b {
   border-radius: 3px;
 }
 
-/* Links */
 a {
   color: var(--primary);
   text-decoration: underline;
@@ -146,7 +147,6 @@ a:hover {
   background-color: var(--primary-soft);
 }
 
-/* Blockquotes & Code */
 blockquote {
   margin: 1.5rem 0;
   padding: 0.8rem 1.2rem;
@@ -185,7 +185,9 @@ pre code {
   color: inherit;
 }
 
-/* Tables */
+/* =========================================
+   Tables
+   ========================================= */
 table {
   width: 100%;
   border-collapse: separate;
@@ -223,7 +225,63 @@ tbody tr:hover td {
   background: var(--secondary-soft);
 }
 
-/* 難易度バッジ共通スタイル */
+/* =========================================
+   Badges (Status & Difficulty)
+   ========================================= */
+.status-badge {
+  display: inline-block;
+  padding: 0.15em 0.55em;
+  border-radius: 6px;
+  font-size: 0.85em;
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: center;
+  min-width: 2.4em;
+  white-space: nowrap;
+}
+
+/* 共通ステータス (AC / UP) */
+.status-ac {
+  background-color: #5cb85c;
+  color: #ffffff;
+}
+.status-up {
+  background-color: #3b82f6;
+  color: #ffffff;
+}
+.status-none {
+  color: #9ca3af;
+  font-weight: 400;
+}
+
+/* 典型90用ステータス */
+.t90-4 {
+  background-color: #22c55e;
+  color: #ffffff;
+} /* 自力AC */
+.t90-3 {
+  background-color: #3b82f6;
+  color: #ffffff;
+} /* ヒントAC */
+.t90-2 {
+  background-color: #f59e0b;
+  color: #ffffff;
+} /* 解説AC */
+.t90-1 {
+  background-color: #a855f7;
+  color: #ffffff;
+} /* 解答見 */
+.t90-0 {
+  color: #9ca3af;
+  font-weight: 400;
+} /* 未解答 */
+
+.t90-note {
+  margin-left: 0.25em;
+  color: var(--text-muted);
+}
+
+/* 難易度バッジ共通 */
 .diff-badge {
   font-family: "JetBrains Mono", monospace;
   font-weight: 600;
@@ -233,6 +291,8 @@ tbody tr:hover td {
   background: #ffffff;
   border: 1.5px solid currentColor;
   display: inline-block;
+  line-height: 1.3;
+  white-space: nowrap;
 }
 
 /* AtCoder 難易度カラー */
@@ -264,26 +324,29 @@ tbody tr:hover td {
 /* Codeforces 難易度カラー */
 .cf-gray {
   color: #808080;
-} /* < 1200 (Newbie) */
+} /* < 1200 */
 .cf-green {
   color: #008000;
-} /* 1200 - 1399 (Pupil) */
+} /* 1200 - 1399 */
 .cf-cyan {
   color: #03a89e;
-} /* 1400 - 1599 (Specialist) */
+} /* 1400 - 1599 */
 .cf-blue {
   color: #0000ff;
-} /* 1600 - 1899 (Expert) */
+} /* 1600 - 1899 */
 .cf-violet {
   color: #aa00aa;
-} /* 1900 - 2099 (Candidate Master) */
+} /* 1900 - 2099 */
 .cf-orange {
   color: #ff8c00;
-} /* 2100 - 2399 (Master / IM) */
+} /* 2100 - 2399 */
 .cf-red {
   color: #ff0000;
-} /* >= 2400 (GM / IGM / LGM) */
+} /* >= 2400 */
 
+/* =========================================
+   Responsive
+   ========================================= */
 @media (max-width: 600px) {
   main.content {
     padding: 1.4rem 1.1rem;
@@ -296,7 +359,9 @@ tbody tr:hover td {
   }
 }
 
-/* --- Rouge Syntax Highlighting  --- */
+/* =========================================
+   Rouge Syntax Highlighting
+   ========================================= */
 pre code .highlight {
   color: #f8f8f2;
 }
@@ -317,19 +382,30 @@ pre code .highlight {
 .highlight .kn,
 .highlight .kp,
 .highlight .kr,
-.highlight .kv {
-  color: #f92672;
-  font-weight: bold;
-}
+.highlight .kv,
 .highlight .o,
-.highlight .ow {
+.highlight .ow,
+.highlight .nt {
   color: #f92672;
   font-weight: bold;
 }
-.highlight .p {
+.highlight .nt {
+  font-weight: normal;
+}
+.highlight .p,
+.highlight .nl,
+.highlight .nn,
+.highlight .ni,
+.highlight .nv {
   color: #f8f8f2;
 }
-.highlight .gh {
+.highlight .gh,
+.highlight .no,
+.highlight .nd,
+.highlight .vc,
+.highlight .vg,
+.highlight .vi,
+.highlight .vm {
   color: #66d9ef;
 }
 .highlight .gu {
@@ -342,7 +418,8 @@ pre code .highlight {
 .highlight .mi,
 .highlight .il,
 .highlight .mo,
-.highlight .mx {
+.highlight .mx,
+.highlight .ss {
   color: #ae81ff;
 }
 .highlight .s,
@@ -356,57 +433,17 @@ pre code .highlight {
 .highlight .sh,
 .highlight .si,
 .highlight .sx,
-.highlight .s1 {
-  color: #e6db74;
-}
+.highlight .s1,
 .highlight .sr {
   color: #e6db74;
 }
-.highlight .ss {
-  color: #ae81ff;
-}
 .highlight .na,
 .highlight .nc,
-.highlight .ne,
 .highlight .nf,
 .highlight .fm {
   color: #a6e22e;
 }
-.highlight .no {
-  color: #66d9ef;
-}
-.highlight .nd {
-  color: #66d9ef;
-}
-.highlight .ni {
-  color: #f8f8f2;
-}
 .highlight .ne {
   color: #a6e22e;
   font-weight: bold;
-}
-.highlight .nf {
-  color: #a6e22e;
-}
-.highlight .nl {
-  color: #f8f8f2;
-}
-.highlight .nn {
-  color: #f8f8f2;
-}
-.highlight .nt {
-  color: #f92672;
-}
-.highlight .nv,
-.highlight .vc,
-.highlight .vg,
-.highlight .vi,
-.highlight .vm {
-  color: #66d9ef;
-}
-.highlight .nv {
-  color: #f8f8f2;
-}
-.highlight .sb {
-  color: #e6db74;
 }

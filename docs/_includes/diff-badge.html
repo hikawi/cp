@@ -1,0 +1,11 @@
+{% assign d = include.diff %} {% if d and d != "-" and d != "" %} {% assign
+d_num = d | plus: 0 %} {% if d_num < 400 %} {% assign color = "gray" %} {% elsif
+d_num < 800 %} {% assign color = "brown" %} {% elsif d_num < 1200 %} {% assign
+color = "green" %} {% elsif d_num < 1600 %} {% assign color = "cyan" %} {% elsif
+d_num < 2000 %} {% assign color = "blue" %} {% elsif d_num < 2400 %} {% assign
+color = "yellow" %} {% elsif d_num < 2800 %} {% assign color = "orange" %} {%
+else %} {% assign color = "red" %} {% endif %}
+<span class="diff-badge ac-{{ color }}">{{ d_num }}</span>
+{% else %}
+<span class="diff-badge">-</span>
+{% endif %}
