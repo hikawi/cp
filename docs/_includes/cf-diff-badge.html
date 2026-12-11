@@ -1,0 +1,22 @@
+{%- assign d = include.diff -%}
+{%- if d != nil and d != "-" and d != "" -%}
+  {%- assign d_num = d | plus: 0 -%}
+  {%- if d_num < 1200 -%}
+    {%- assign color = "gray" -%}
+  {%- elsif d_num < 1400 -%}
+    {%- assign color = "green" -%}
+  {%- elsif d_num < 1600 -%}
+    {%- assign color = "cyan" -%}
+  {%- elsif d_num < 1900 -%}
+    {%- assign color = "blue" -%}
+  {%- elsif d_num < 2100 -%}
+    {%- assign color = "violet" -%}
+  {%- elsif d_num < 2400 -%}
+    {%- assign color = "orange" -%}
+  {%- else -%}
+    {%- assign color = "red" -%}
+  {%- endif -%}
+  <span class="diff-badge cf-{{ color }}">{{ d_num }}</span>
+{%- else -%}
+  <span class="diff-badge">-</span>
+{%- endif -%}

@@ -19,9 +19,8 @@ int main() {
   vvvc<mint> dp(n + 1, vvc<mint>(1 << 10, vc<mint>(10, 0)));
 
   FOR(i, 1, n + 1) {
-    ll c = s[i] - 'A';
+    ll c = s[i - 1] - 'A';
     ll mask = 1 << c;
-    chmax(dp[i][mask][c], mint(1));
     FOR(j, 1 << 10) {
       FOR(k, 10) {
         dp[i][j][k] += dp[i - 1][j][k];
@@ -29,10 +28,19 @@ int main() {
           dp[i][j][k] += dp[i - 1][j][k];
       }
     }
+
+    FOR(j, 1 << 10) {
+      if (j & mask)
+        continue;
+      FOR(k, 10) {
+        dp[i][j | mask][c] += dp[i - 1][j][k];
+      }
+    }
+    dp[i][mask][c] += 1;
   }
 
   mint ans = 0;
-  FOR(j, 1 << 10) FOR(k, 10) chmax(ans, dp[n][j][k]);
+  FOR(j, 1 << 10) FOR(k, 10) ans += dp[n][j][k];
   cout << ans << el;
 
   return 0;

@@ -30,6 +30,7 @@
     tags: ["尺取り法"],
     status: 4,
     diff: 6,
+    url: "/atcoder/typical90/009",
   }
 - { id: "010", name: "Score Sum Queries", tags: ["累積和"], status: 4, diff: 2 }
 - { id: "011", name: "Gravy Jobs", tags: [], status: 0, diff: 6 }

@@ -1,0 +1,649 @@
+- {
+    id: "932B",
+    name: "Recursive Queries",
+    tags: ["1DDP", "累積和"],
+    status: "UP",
+    diff: 1258,
+  }
+- {
+    id: "1000A",
+    name: "Codehorses T-shirts",
+    tags: ["考察"],
+    status: "UP",
+    diff: 1168,
+  }
+- {
+    id: "1155A",
+    name: "Reverse a Substring",
+    tags: ["考察"],
+    status: "UP",
+    diff: 990,
+  }
+- {
+    id: "1155C",
+    name: "Alarm Clocks Everywhere",
+    tags: ["考察"],
+    status: "UP",
+    diff: 1328,
+  }
+- { id: "1312B", name: "Bogosort", tags: ["考察"], status: "UP", diff: 1001 }
+- {
+    id: "1362A",
+    name: "Johnny and Ancient Computer",
+    tags: ["考察"],
+    status: "UP",
+    diff: 881,
+  }
+- {
+    id: "1365B",
+    name: "Trouble Sort",
+    tags: ["考察"],
+    status: "UP",
+    diff: 1177,
+  }
+- { id: "1373B", name: "01 Game", tags: ["考察"], status: "UP", diff: 759 }
+- {
+    id: "1374B",
+    name: "Multiply by 2, Divide by 6",
+    tags: ["考察"],
+    status: "UP",
+    diff: 799,
+  }
+- {
+    id: "1374C",
+    name: "Move Brackets",
+    tags: ["考察"],
+    status: "UP",
+    diff: 859,
+  }
+- {
+    id: "1380A",
+    name: "Three Indices",
+    tags: ["考察"],
+    status: "UP",
+    diff: 974,
+  }
+- {
+    id: "1418A",
+    name: "Buying Torches",
+    tags: ["考察"],
+    status: "UP",
+    diff: 1014,
+  }
+- {
+    id: "1438B",
+    name: "Valerii Against Everyone",
+    tags: ["考察"],
+    status: "UP",
+    diff: 1074,
+  }
+- {
+    id: "1440B",
+    name: "Sum of Medians",
+    tags: ["考察"],
+    status: "UP",
+    diff: 830,
+  }
+- { id: "1447B", name: "Numbers Box", tags: ["考察"], status: "UP", diff: 911 }
+- {
+    id: "1471A",
+    name: "Strange Partition",
+    tags: ["考察"],
+    status: "UP",
+    diff: 951,
+  }
+- {
+    id: "1474B",
+    name: "Different Divisors",
+    tags: ["数学"],
+    status: "UP",
+    diff: 912,
+  }
+- { id: "1475A", name: "Odd Divisor", tags: ["考察"], status: "UP", diff: 901 }
+- {
+    id: "1485A",
+    name: "Add and Divide",
+    tags: ["考察"],
+    status: "UP",
+    diff: 1007,
+  }
+- {
+    id: "1506C",
+    name: "Double-ended Strings",
+    tags: ["全探索"],
+    status: "UP",
+    diff: 991,
+  }
+- {
+    id: "1511C",
+    name: "Yet Another Card Deck",
+    tags: ["考察"],
+    status: "UP",
+    diff: 1045,
+  }
+- { id: "1537B", name: "Bad Boy", tags: ["考察"], status: "UP", diff: 824 }
+- {
+    id: "1543A",
+    name: "Exciting Bets",
+    tags: ["考察"],
+    status: "UP",
+    diff: 789,
+  }
+- {
+    id: "1559A",
+    name: "Mocha and Math",
+    tags: ["考察"],
+    status: "UP",
+    diff: 856,
+  }
+- { id: "1567B", name: "MEXor Mixup", tags: ["考察"], status: "UP", diff: 959 }
+- {
+    id: "1582B",
+    name: "Lutnik and Subsequences",
+    tags: ["考察"],
+    status: "UP",
+    diff: 838,
+  }
+- {
+    id: "1593B",
+    name: "Make it Divisible by 25",
+    tags: ["考察"],
+    status: "UP",
+    diff: 901,
+  }
+- { id: "1606A", name: "AB Balance", tags: ["貪欲法"], status: "UP", diff: 866 }
+- {
+    id: "1607B",
+    name: "Odd Grasshopper",
+    tags: ["考察"],
+    status: "UP",
+    diff: 886,
+  }
+- {
+    id: "1614B",
+    name: "Divan and a New Project",
+    tags: ["貪欲法"],
+    status: "UP",
+    diff: 931,
+  }
+- {
+    id: "1620B",
+    name: "Triangles on a Rectangle",
+    tags: ["考察"],
+    status: "UP",
+    diff: 878,
+  }
+- { id: "1624B", name: "Make AP", tags: ["考察"], status: "UP", diff: 834 }
+- {
+    id: "1632B",
+    name: "Roof Construction",
+    tags: ["考察"],
+    status: "UP",
+    diff: 1012,
+  }
+- {
+    id: "1659A",
+    name: "Red Versus Blue",
+    tags: ["構造"],
+    status: "UP",
+    diff: 979,
+  }
+- {
+    id: "1665B",
+    name: "Array Cloning Technique",
+    tags: ["貪欲法"],
+    status: "UP",
+    diff: 899,
+  }
+- {
+    id: "1666D",
+    name: "Deletive Editing",
+    tags: ["貪欲法"],
+    status: "UP",
+    diff: 1127,
+  }
+- {
+    id: "1675B",
+    name: "Make It Increasing",
+    tags: ["貪欲法"],
+    status: "UP",
+    diff: 867,
+  }
+- { id: "1679A", name: "AvtoBus", tags: ["考察"], status: "UP", diff: 838 }
+- {
+    id: "1690D",
+    name: "Black and White Stripe",
+    tags: ["尺取り法"],
+    status: "UP",
+    diff: 1011,
+  }
+- {
+    id: "1691B",
+    name: "Shoe Shuffling",
+    tags: ["貪欲法"],
+    status: "UP",
+    diff: 940,
+  }
+- {
+    id: "1696B",
+    name: "NIT Destroys the Universe",
+    tags: ["考察"],
+    status: "UP",
+    diff: 806,
+  }
+- {
+    id: "1704B",
+    name: "Luke is a Foodie",
+    tags: ["貪欲法"],
+    status: "UP",
+    diff: 933,
+  }
+- {
+    id: "1715B",
+    name: "Beautiful Array",
+    tags: ["貪欲法", "構造"],
+    status: "UP",
+    diff: 950,
+  }
+- {
+    id: "1725B",
+    name: "Basketball Together",
+    tags: ["貪欲法"],
+    status: "UP",
+    diff: 1107,
+  }
+- {
+    id: "1726A",
+    name: "Mainak and Array",
+    tags: ["考察"],
+    status: "UP",
+    diff: 931,
+  }
+- {
+    id: "1744C",
+    name: "Traffic Light",
+    tags: ["二分探索"],
+    status: "UP",
+    diff: 965,
+  }
+- {
+    id: "1761A",
+    name: "Two Permutations",
+    tags: ["考察"],
+    status: "UP",
+    diff: 564,
+  }
+- { id: "1765M", name: "Minimum LCM", tags: ["考察"], status: "UP", diff: 1186 }
+- {
+    id: "1766A",
+    name: "Extremely Round",
+    tags: ["考察"],
+    status: "UP",
+    diff: 411,
+  }
+- {
+    id: "1777A",
+    name: "Everyone Likes Good Arrays!",
+    tags: ["考察"],
+    status: "UP",
+    diff: 240,
+  }
+- {
+    id: "1783A",
+    name: "Make it Beautiful",
+    tags: ["実装"],
+    status: "UP",
+    diff: 553,
+  }
+- {
+    id: "1789A",
+    name: "Serval and Mocha's Array",
+    tags: ["考察"],
+    status: "UP",
+    diff: 748,
+  }
+- {
+    id: "1791C",
+    name: "Prepare and Append",
+    tags: ["考察"],
+    status: "UP",
+    diff: 525,
+  }
+- {
+    id: "1791D",
+    name: "Distinct Split",
+    tags: ["累積和"],
+    status: "UP",
+    diff: 1028,
+  }
+- {
+    id: "1794B",
+    name: "Not Dividing",
+    tags: ["貪欲法"],
+    status: "UP",
+    diff: 825,
+  }
+- {
+    id: "1805A",
+    name: "We Need the Zero",
+    tags: ["考察"],
+    status: "UP",
+    diff: 595,
+  }
+- {
+    id: "1807D",
+    name: "Odd Queries",
+    tags: ["累積和"],
+    status: "UP",
+    diff: 865,
+  }
+- {
+    id: "1806A",
+    name: "Walking Master",
+    tags: ["考察"],
+    status: "UP",
+    diff: 326,
+  }
+- { id: "1814A", name: "Coins", tags: ["考察"], status: "UP", diff: 701 }
+- {
+    id: "1828B",
+    name: "Permutation Swap",
+    tags: ["考察"],
+    status: "UP",
+    diff: 836,
+  }
+- { id: "1829B", name: "Blank Space", tags: ["実装"], status: "UP", diff: 262 }
+- {
+    id: "1831A",
+    name: "Twin Permutations",
+    tags: ["考察"],
+    status: "UP",
+    diff: 467,
+  }
+- {
+    id: "1831B",
+    name: "Array merging",
+    tags: ["貪欲法"],
+    status: "UP",
+    diff: 949,
+  }
+- { id: "1834A", name: "Unit Array", tags: ["考察"], status: "UP", diff: 440 }
+- {
+    id: "1837A",
+    name: "Grasshopper on a Line",
+    tags: ["考察"],
+    status: "UP",
+    diff: 376,
+    url: "/codeforces/problem/1837A",
+  }
+- {
+    id: "1837B",
+    name: "Comparison String",
+    tags: ["構造"],
+    status: "UP",
+    diff: 791,
+  }
+- {
+    id: "1840C",
+    name: "Ski Resort",
+    tags: ["尺取り法"],
+    status: "UP",
+    diff: 931,
+  }
+- {
+    id: "1845A",
+    name: "Forbidden Integer",
+    tags: ["考察"],
+    status: "UP",
+    diff: 798,
+  }
+- { id: "1849B", name: "Monsters", tags: ["考察"], status: "UP", diff: 969 }
+- {
+    id: "1850D",
+    name: "Balanced Round",
+    tags: ["貪欲法"],
+    status: "UP",
+    diff: 780,
+  }
+- { id: "1853A", name: "Desorting", tags: ["考察"], status: "UP", diff: 498 }
+- {
+    id: "1855B",
+    name: "Longest Divisors Interval",
+    tags: ["貪欲法"],
+    status: "UP",
+    diff: 886,
+  }
+- {
+    id: "1857A",
+    name: "Array Coloring",
+    tags: ["考察"],
+    status: "UP",
+    diff: 230,
+  }
+- { id: "1858A", name: "Buttons", tags: ["考察"], status: "UP", diff: 342 }
+- {
+    id: "1859A",
+    name: "United We Stand",
+    tags: ["考察"],
+    status: "UP",
+    diff: 483,
+  }
+- {
+    id: "1859B",
+    name: "Olya and Game with Arrays",
+    tags: ["考察"],
+    status: "UP",
+    diff: 913,
+  }
+- {
+    id: "1862B",
+    name: "Sequence Game",
+    tags: ["実装"],
+    status: "UP",
+    diff: 634,
+  }
+- {
+    id: "1866A",
+    name: "Ambitious Kid",
+    tags: ["考察"],
+    status: "UP",
+    diff: 463,
+  }
+- { id: "1869A", name: "Make It Zero", tags: ["考察"], status: "UP", diff: 749 }
+- {
+    id: "1873C",
+    name: "Target Practice",
+    tags: ["実装"],
+    status: "UP",
+    diff: 625,
+  }
+- {
+    id: "1875A",
+    name: "Jellyfish and Undertale",
+    tags: ["貪欲法"],
+    status: "UP",
+    diff: 757,
+  }
+- {
+    id: "1876A",
+    name: "Helmets in Night Light",
+    tags: ["貪欲法"],
+    status: "UP",
+    diff: 963,
+  }
+- {
+    id: "1877A",
+    name: "Goals of Victory",
+    tags: ["考察"],
+    status: "UP",
+    diff: 57,
+  }
+- {
+    id: "1878A",
+    name: "How Much Does Daytona Cost?",
+    tags: ["考察"],
+    status: "UP",
+    diff: 207,
+  }
+- {
+    id: "1878C",
+    name: "Vasilije in Cacak",
+    tags: ["考察"],
+    status: "UP",
+    diff: 849,
+  }
+- {
+    id: "1881A",
+    name: "Don't Try to Count",
+    tags: ["実装"],
+    status: "UP",
+    diff: 697,
+  }
+- { id: "1883B", name: "Chemistry", tags: ["考察"], status: "UP", diff: 769 }
+- { id: "1883C", name: "Raspberries", tags: ["考察"], status: "UP", diff: 895 }
+- {
+    id: "1890A",
+    name: "Doremy's Paint 3",
+    tags: ["考察"],
+    status: "UP",
+    diff: 523,
+  }
+- {
+    id: "1896A",
+    name: "Jagged Swaps",
+    tags: ["貪欲法"],
+    status: "UP",
+    diff: 546,
+  }
+- {
+    id: "1899A",
+    name: "Game with Integers",
+    tags: ["考察"],
+    status: "UP",
+    diff: 68,
+  }
+- {
+    id: "1900A",
+    name: "Cover in Water",
+    tags: ["考察"],
+    status: "UP",
+    diff: 439,
+  }
+- { id: "1901A", name: "Line Trip", tags: ["考察"], status: "UP", diff: 383 }
+- {
+    id: "1903A",
+    name: "Halloumi Boxes",
+    tags: ["考察"],
+    status: "UP",
+    diff: 466,
+  }
+- { id: "1904A", name: "Forked!", tags: ["実装"], status: "UP", diff: 887 }
+- {
+    id: "1913B",
+    name: "Swap and Delete",
+    tags: ["貪欲法"],
+    status: "UP",
+    diff: 920,
+  }
+- {
+    id: "1973B",
+    name: "Cat, Fox and the Lonely Array",
+    tags: ["二分探索"],
+    status: "UP",
+    diff: 1279,
+  }
+- {
+    id: "2280A",
+    name: "Are They the Same?",
+    tags: ["考察"],
+    status: "AC",
+    diff: 436,
+  }
+- {
+    id: "2280B",
+    name: "Secret String Patterns",
+    tags: ["考察"],
+    status: "AC",
+    diff: 855,
+  }
+- {
+    id: "2280C",
+    name: "Reverse and Double",
+    tags: ["考察"],
+    status: "",
+    diff: 1312,
+  }
+- { id: "2280D", name: "Balanced Subsets", tags: [], status: "", diff: 1679 }
+- { id: "2280E", name: "Anti-Productive", tags: [], status: "WA", diff: 1903 }
+- {
+    id: "2284A1",
+    name: "15K4JR3B (Easy Version)",
+    tags: ["考察"],
+    status: "AC",
+    diff: 264,
+  }
+- {
+    id: "2284A2",
+    name: "15K4JR3B (Hard Version)",
+    tags: ["貪欲法"],
+    status: "UP",
+    diff: 799,
+  }
+- {
+    id: "2284B",
+    name: "Introduction to the Niche Internet",
+    tags: ["貪欲法"],
+    status: "",
+    diff: 1016,
+  }
+- {
+    id: "2288A",
+    name: "Youmu Konpaku and the Duel",
+    tags: ["実装"],
+    status: "UP",
+    diff: 631,
+  }
+- {
+    id: "2290F",
+    name: "Value Counters",
+    tags: ["考察"],
+    status: "UP",
+    diff: 1666,
+    url: "/codeforces/problem/2290F",
+  }
+- {
+    id: "2292A",
+    name: "Picnic for Two",
+    tags: ["実装"],
+    status: "AC",
+    diff: 257,
+  }
+- {
+    id: "2292B",
+    name: "Grapefruit Juice",
+    tags: ["貪欲法"],
+    status: "AC",
+    diff: 561,
+  }
+- {
+    id: "2292C",
+    name: "Finding Shapes in the Clouds",
+    tags: ["考察"],
+    status: "AC",
+    diff: 923,
+  }
+- {
+    id: "2292D",
+    name: "Unexpected Precipitation",
+    tags: ["2DDP"],
+    status: "UP",
+    diff: 1246,
+  }
+- { id: "2292E", name: "Blush", tags: [], status: "", diff: 1665 }
+- {
+    id: "2292F",
+    name: "Pink-Black",
+    tags: ["グラフ", "UnionFind"],
+    status: "UP",
+    diff: 2015,
+  }
