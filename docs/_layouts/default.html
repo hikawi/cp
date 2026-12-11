@@ -43,5 +43,17 @@
     </header>
 
     <main class="container content">{{ content }}</main>
+    <script>
+      document.querySelectorAll("main.content table").forEach((table) => {
+        if (!table.parentElement.classList.contains("table-wrap")) {
+          const wrap = document.createElement("div");
+          wrap.className = "table-wrap";
+          table.parentNode.insertBefore(wrap, table);
+          wrap.appendChild(table);
+        }
+      });
+    </script>
+  </body>
+</html>
   </body>
 </html>

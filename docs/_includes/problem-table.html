@@ -6,13 +6,18 @@
       <th>種類</th>
       <th>ステータス</th>
       {% unless include.hide_diff %}<th>難易度</th>{% endunless %}
-      <th>リンク</th>
     </tr>
   </thead>
   <tbody>
     {% for p in include.problems %}
     <tr data-status="{{ p.status }}" data-tags="{{ p.tags | join: ',' }}">
-      <td>{{ p.id }}</td>
+      <td>
+        {% if p.url and p.url != "" %}
+        <a href="{{ p.url | relative_url }}">{{ p.id }}</a>
+        {% else %}
+        <span>{{ p.id }}</span>
+        {% endif %}
+      </td>
       <td>{{ p.name }}</td>
       <td>{{ p.tags | join: "・" }}</td>
       <td>
@@ -26,17 +31,6 @@
       {% unless include.hide_diff %}
       <td>{% include diff-badge.html diff=p.diff %}</td>
       {% endunless %}
-      <td>
-        {% if p.url and p.url != "" %}
-          {% if p.url contains "://" %}
-            <a href="{{ p.url }}" target="_blank" rel="noopener noreferrer">リンク ↗</a>
-          {% else %}
-            <a href="{{ p.url | relative_url }}">リンク</a>
-          {% endif %}
-        {% else %}
-          -
-        {% endif %}
-      </td>
     </tr>
     {% endfor %}
   </tbody>

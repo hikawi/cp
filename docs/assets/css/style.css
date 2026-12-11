@@ -39,6 +39,40 @@ body {
 }
 
 /* =========================================
+   Responsive
+   ========================================= */
+@media (max-width: 640px) {
+  .container {
+    padding: 0 0.75rem;
+  }
+  .site-header {
+    padding: 0.75rem 0;
+    margin-bottom: 1.5rem;
+  }
+  .header-inner {
+    flex-wrap: wrap;
+    gap: 0.6rem;
+  }
+  .site-nav {
+    gap: 0.25rem;
+  }
+  .site-nav a {
+    font-size: 0.85rem;
+    padding: 0.25rem 0.65rem;
+  }
+  main.content {
+    padding: 1.25rem 0.9rem;
+    border-radius: 12px;
+    margin-bottom: 2rem;
+  }
+  th,
+  td {
+    padding: 0.45rem 0.65rem;
+    font-size: 0.86rem;
+  }
+}
+
+/* =========================================
    Header & Navigation
    ========================================= */
 .site-header {
@@ -73,7 +107,7 @@ body {
 .site-nav {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 0.25rem;
 }
 
 .site-nav a {
@@ -192,6 +226,17 @@ pre code {
 /* =========================================
    Tables
    ========================================= */
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  margin: 1.5rem 0;
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
 table {
   width: 100%;
   border-collapse: separate;
@@ -202,6 +247,12 @@ table {
   overflow: hidden;
 }
 
+.table-wrap table {
+  margin: 0;
+  border: none;
+  border-radius: 0;
+}
+
 th {
   background: var(--primary);
   color: #ffffff;
@@ -209,12 +260,20 @@ th {
   text-align: left;
   padding: 0.65rem 0.9rem;
   font-size: 0.92rem;
+  white-space: nowrap;
 }
 
 td {
   padding: 0.6rem 0.9rem;
   border-bottom: 1px solid var(--border);
   font-size: 0.95rem;
+  white-space: nowrap;
+}
+
+/* 2列目（問題名など）だけは長すぎるときに自然な幅で折り返す */
+td:nth-child(2) {
+  white-space: normal;
+  min-width: 150px;
 }
 
 tr:last-child td {
