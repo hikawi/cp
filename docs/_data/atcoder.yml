@@ -163,6 +163,13 @@ abc:
     }
   - { id: "abc215b", name: "log2(N)", tags: ["数学"], status: "AC", diff: 68 }
   - { id: "abc215d", name: "Coprime 2", tags: ["数学"], status: "", diff: 736 }
+  - {
+      id: "abc215e",
+      name: "Chain Contestant",
+      tags: ["3DDP"],
+      status: "",
+      diff: 1413,
+    }
   - { id: "abc216b", name: "Same Name", tags: ["実装"], status: "AC", diff: 38 }
   - {
       id: "abc216c",
@@ -1069,6 +1076,13 @@ abc:
       diff: 1207,
     }
   - {
+      id: "abc330b",
+      name: "Minimize Abs 1",
+      tags: ["考察"],
+      status: "AC",
+      diff: 118,
+    }
+  - {
       id: "abc330c",
       name: "Minimize Abs 2",
       tags: ["数学"],
@@ -1170,6 +1184,7 @@ abc:
       diff: 1370,
     }
   - { id: "abc344b", name: "Delimiter", tags: ["実装"], status: "AC", diff: 47 }
+  - { id: "abc344c", name: "A+B+C", tags: ["全探索"], status: "AC", diff: 204 }
   - {
       id: "abc344d",
       name: "String Bags",
@@ -1579,6 +1594,13 @@ abc:
       diff: 9,
     }
   - {
+      id: "abc400a",
+      name: "ABC400 Party",
+      tags: ["実装"],
+      status: "AC",
+      diff: 7,
+    }
+  - {
       id: "abc401b",
       name: "Unauthorized",
       tags: ["実装"],
@@ -1598,6 +1620,13 @@ abc:
       tags: ["1DDP", "累積和"],
       status: "UP",
       diff: 248,
+    }
+  - {
+      id: "abc402b",
+      name: "Restaurant Queue",
+      tags: ["データ構造"],
+      status: "AC",
+      diff: 27,
     }
   - {
       id: "abc402c",
