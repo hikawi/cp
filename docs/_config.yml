@@ -3,13 +3,6 @@ markdown: kramdown
 permalink: pretty
 url: "https://cp.luny.dev"
 baseurl: ""
-# collections:
-#   codeforces:
-#     output: true
-#     permalink: /codeforces/:name
-#   atcoder:
-#     output: true
-#     permalink: /atcoder/:name
 kramdown:
   input: GFM
   syntax_highlighter: rouge
@@ -19,13 +12,3 @@ defaults:
       path: ""
     values:
       layout: default
-  - scope:
-      path: "codeforces"
-      type: "codeforces"
-    values:
-      platform: "Codeforces"
-  - scope:
-      path: "atcoder"
-      type: "atcoder"
-    values:
-      platform: "AtCoder"
