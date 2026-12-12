@@ -647,3 +647,33 @@
     status: "UP",
     diff: 2015,
   }
+- {
+    id: "2295A",
+    name: "Keys and Lockers",
+    tags: ["実装"],
+    status: "AC",
+    diff: 88,
+  }
+- { id: "2295B", name: "Banana Boxes", tags: ["実装"], status: "AC", diff: 508 }
+- {
+    id: "2295C",
+    name: "Tedious Problem",
+    tags: ["貪欲法"],
+    status: "AC",
+    diff: 736,
+  }
+- { id: "2295D", name: "Big Jumps", tags: ["考察"], status: "AC", diff: 1022 }
+- {
+    id: "2295E",
+    name: "Division Path",
+    tags: ["二分探索"],
+    status: "AC",
+    diff: 1320,
+  }
+- {
+    id: "2295F",
+    name: "Monkey Jumps",
+    tags: ["幅優先探索"],
+    status: "AC",
+    diff: 1818,
+  }
