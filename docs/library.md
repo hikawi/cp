@@ -16,6 +16,7 @@ title: 競プロライブラリ
 - 遅延セグ木 (`ds/lazysegtree.hpp`): 遅延のモノイドを利用して、$O(4n)$空間と$O(\log n)$時間で区間更新区間クエリという問題を解く。
 - 重み付きUnionFind (`ds/potentialunionfind.hpp`): 連結成分の中の、二個の頂点の差を持つUnionFind。
 - セグ木 (`ds/segtree.hpp`): モノイドを利用する$O(4n)$空間と$O(\log n)$時間で点更新区間クエリという問題を解く。
+- セグ木ビーツ (`ds/segtreebeats.hpp`): chmin,chmax,区間足すという問題を解く。
 - スパーステーブル (`ds/sparsetable.hpp`): モノイドを利用して、$O(n \log n)$時間と空間で事前工夫して、それから$O(1)$時間で区間クエリ答える。
 - UnionFind (`ds/unionfind.hpp`): 連結成分。
 

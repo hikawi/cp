@@ -1870,7 +1870,7 @@ abc:
       id: "abc426f",
       name: "Clearance",
       tags: ["セグメント木"],
-      status: "",
+      status: "UP",
       diff: 1776,
     }
   - {
@@ -2575,6 +2575,29 @@ abc:
       tags: ["考察"],
       status: "UP",
       diff: 1527,
+    }
+  - { id: "abc488a", name: "AB", tags: ["実装"], status: "UP", diff: 0 }
+  - { id: "abc488b", name: "Abstract", tags: ["実装"], status: "UP", diff: 0 }
+  - {
+      id: "abc488c",
+      name: "Swap to Gather 2",
+      tags: ["考察"],
+      status: "UP",
+      diff: 0,
+    }
+  - {
+      id: "abc488d",
+      name: "Moving Rooms",
+      tags: ["グラフDP"],
+      status: "UP",
+      diff: 0,
+    }
+  - {
+      id: "abc488e",
+      name: "High Average Segments",
+      tags: ["二分探索"],
+      status: "",
+      diff: 0,
     }
 
 arc:
