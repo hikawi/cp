@@ -12,7 +12,7 @@ title: AtCoder問題一覧
 - [AWC](#awc)
 - [EDPC](#educational-dp-contest)
 - [Tessoku](#鉄則)
-- [Tenkei90](#典型９０)
+- [Tenkei90](#典型90)
 - [他](#others)
 
 自分用にたやすく探索できるように、解けるか解けなかったかの問題を表にします。コンテストで探索もできて、種類でもできるようにしたいです。
@@ -41,7 +41,7 @@ title: AtCoder問題一覧
 
 あとで追加します。
 
-## 典型９０
+## 典型90
 
 [典型90](./typical90)
 

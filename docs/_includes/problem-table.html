@@ -21,15 +21,32 @@
       <td>{{ p.name }}</td>
       <td>{{ p.tags | join: "・" }}</td>
       <td>
-        {%- assign st = p.status | strip -%}
-        {%- if st != "" -%}
-          <span class="status-badge status-{{ st | downcase }}">{{ st }}</span>
-        {%- else -%}
-          <span class="status-badge status-none">-</span>
-        {%- endif -%}
+        {%- assign st = p.status | append: "" | strip -%}
+        {%- case st -%}
+          {%- when "4", "AC" -%}
+            <span class="status-badge t90-4" title="ヒントなしで解けた">自力AC</span>
+          {%- when "3" -%}
+            <span class="status-badge t90-3" title="ヒントによって解けた">ヒントAC</span>
+          {%- when "2" -%}
+            <span class="status-badge t90-2" title="解説によって解けた">解説AC</span>
+          {%- when "1" -%}
+            <span class="status-badge t90-1" title="解決法を見ながら解けた">解答見</span>
+          {%- when "UP" -%}
+            <span class="status-badge status-up" title="コンテスト外でAC（詳細未分類）">UP</span>
+          {%- when "WA" -%}
+            <span class="status-badge status-wa">挑戦中</span>
+          {%- else -%}
+            <span class="status-badge status-none">-</span>
+        {%- endcase -%}
       </td>
       {% unless include.hide_diff %}
-      <td>{% include diff-badge.html diff=p.diff %}</td>
+      <td>
+        {%- if include.diff_type == "cf" -%}
+          {% include cf-diff-badge.html diff=p.diff %}
+        {%- else -%}
+          {% include diff-badge.html diff=p.diff %}
+        {%- endif -%}
+      </td>
       {% endunless %}
     </tr>
     {% endfor %}
