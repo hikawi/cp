@@ -106,11 +106,25 @@
 - { id: "1606A", name: "AB Balance", tags: ["貪欲法"], status: 4, diff: 866 }
 - { id: "1607B", name: "Odd Grasshopper", tags: ["考察"], status: 4, diff: 886 }
 - {
+    id: "1610B",
+    name: "Kalindrome Array",
+    tags: ["考察"],
+    status: 4,
+    diff: 1057,
+  }
+- {
     id: "1614B",
     name: "Divan and a New Project",
     tags: ["貪欲法"],
     status: 4,
     diff: 931,
+  }
+- {
+    id: "1618C",
+    name: "Paint the Array",
+    tags: ["考察"],
+    status: 4,
+    diff: 1052,
   }
 - {
     id: "1620B",
@@ -120,6 +134,13 @@
     diff: 878,
   }
 - { id: "1624B", name: "Make AP", tags: ["考察"], status: 4, diff: 834 }
+- {
+    id: "1631B",
+    name: "Fun with Even Subarrays",
+    tags: ["貪欲法"],
+    status: "WA",
+    diff: 1060,
+  }
 - {
     id: "1632B",
     name: "Roof Construction",

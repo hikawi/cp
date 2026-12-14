@@ -275,6 +275,7 @@ abc:
       status: 4,
       diff: 685,
     }
+  - { id: "abc233c", name: "Product", tags: ["全探索"], status: 4, diff: 604 }
   - {
       id: "abc234e",
       name: "Arithmetic Number",
@@ -1036,6 +1037,13 @@ abc:
     }
   - { id: "abc332c", name: "T-shirts", tags: ["貪欲法"], status: 4, diff: 161 }
   - {
+      id: "abc333d",
+      name: "Erase Leaves",
+      tags: ["木構造"],
+      status: 4,
+      diff: 704,
+    }
+  - {
       id: "abc334a",
       name: "Christmas Present",
       tags: ["実装"],
@@ -1535,6 +1543,13 @@ abc:
       tags: ["実装"],
       status: 4,
       diff: 26,
+    }
+  - {
+      id: "abc407e",
+      name: "Most Valuable Parentheses",
+      tags: [""],
+      status: "",
+      diff: 1531,
     }
   - { id: "abc408b", name: "Compression", tags: ["実装"], status: 4, diff: 35 }
   - { id: "abc409a", name: "Conflict", tags: ["実装"], status: 4, diff: 22 }
@@ -2131,7 +2146,7 @@ abc:
       id: "abc479e",
       name: "Cut and Add",
       tags: ["木構造"],
-      status: "",
+      status: 2,
       diff: 1000,
     }
   - { id: "abc480a", name: "ADjacent", tags: ["実装"], status: 4, diff: 35 }
@@ -2188,9 +2203,16 @@ abc:
   - {
       id: "abc481e",
       name: "Most Brilliant Starry Sky",
-      tags: [],
-      status: "",
+      tags: ["尺取り法"],
+      status: 2,
       diff: 1326,
+    }
+  - {
+      id: "abc481f",
+      name: "Evil Shortest Path",
+      tags: ["最短経路"],
+      status: "",
+      diff: 1621,
     }
   - { id: "abc482a", name: "Nigiri", tags: ["実装"], status: 4, diff: 12 }
   - {
