@@ -551,3 +551,19 @@
     status: 4,
     diff: 1818,
   }
+- {
+    id: "2297A",
+    name: "Insert a Number",
+    tags: ["全探索"],
+    status: 4,
+    diff: 805,
+  }
+- { id: "2297B", name: "Cut by GCD", tags: ["数学"], status: 4, diff: 973 }
+- { id: "2297C", name: "MEX and XOR", tags: ["考察"], status: 4, diff: 1106 }
+- {
+    id: "2297D1",
+    name: "Add and Protect (easy version)",
+    tags: ["考察"],
+    status: 2,
+    diff: 1509,
+  }
