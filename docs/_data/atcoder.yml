@@ -164,6 +164,13 @@ abc:
       status: 2,
       diff: 1413,
     }
+  - {
+      id: "abc216a",
+      name: "Signed Difficulty",
+      tags: ["実装"],
+      status: 4,
+      diff: 17,
+    }
   - { id: "abc216b", name: "Same Name", tags: ["実装"], status: 4, diff: 38 }
   - {
       id: "abc216c",
@@ -455,6 +462,13 @@ abc:
       diff: 788,
     }
   - { id: "abc256a", name: "2^N", tags: ["実装"], status: 4, diff: 7 }
+  - {
+      id: "abc256c",
+      name: "Filling 3x3 array",
+      tags: ["全探索"],
+      status: 4,
+      diff: 541,
+    }
   - { id: "abc257b", name: "1D Pawn", tags: ["連想配列"], status: 4, diff: 91 }
   - {
       id: "abc260a",
@@ -715,6 +729,13 @@ abc:
     }
   - { id: "abc292a", name: "CAPS LOCK", tags: ["実装"], status: 4, diff: 7 }
   - {
+      id: "abc293a",
+      name: "Swap Odd and Even",
+      tags: ["実装"],
+      status: 4,
+      diff: 12,
+    }
+  - {
       id: "abc293e",
       name: "Geometric Progression",
       tags: [],
@@ -850,6 +871,13 @@ abc:
       diff: 67,
     }
   - { id: "abc312a", name: "Chord", tags: ["実装"], status: 4, diff: 12 }
+  - {
+      id: "abc313b",
+      name: "Who is Saikyo?",
+      tags: ["考察"],
+      status: 4,
+      diff: 213,
+    }
   - { id: "abc314a", name: "3.14", tags: ["実装"], status: 4, diff: 30 }
   - {
       id: "abc314c",
@@ -1282,6 +1310,13 @@ abc:
       status: 4,
       diff: 228,
     }
+  - {
+      id: "abc371c",
+      name: "Make Isomorphic",
+      tags: ["全探索"],
+      status: 4,
+      diff: 849,
+    }
   - { id: "abc372a", name: "delete .", tags: ["実装"], status: 4, diff: 12 }
   - { id: "abc372b", name: "3^A", tags: ["貪欲法"], status: 4, diff: 131 }
   - {
@@ -1566,6 +1601,13 @@ abc:
       tags: ["連想配列"],
       status: 4,
       diff: 421,
+    }
+  - {
+      id: "abc409d",
+      name: "String Rotation",
+      tags: ["貪欲法"],
+      status: 3,
+      diff: 772,
     }
   - {
       id: "abc410c",

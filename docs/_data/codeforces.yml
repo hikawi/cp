@@ -512,6 +512,21 @@
     status: 4,
     diff: 2015,
   }
+- { id: "2293A", name: "Sticky Key", tags: ["実装"], status: 4, diff: 397 }
+- {
+    id: "2293B",
+    name: "Divisibility and XOR",
+    tags: ["構造"],
+    status: 4,
+    diff: 936,
+  }
+- {
+    id: "2293C",
+    name: "Suitable Pairs",
+    tags: ["セグ木"],
+    status: 4,
+    diff: 1166,
+  }
 - { id: "2295A", name: "Keys and Lockers", tags: ["実装"], status: 4, diff: 88 }
 - { id: "2295B", name: "Banana Boxes", tags: ["実装"], status: 4, diff: 508 }
 - {
