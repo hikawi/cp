@@ -1,0 +1,381 @@
+- { id: "A01", name: "The First Problem", tags: ["実装"], status: 4, diff: 1 }
+- { id: "A02", name: "Linear Search", tags: ["全探索"], status: 4, diff: 1 }
+- { id: "A03", name: "Two Cards", tags: ["全探索"], status: 4, diff: 1 }
+- {
+    id: "A04",
+    name: "Binary Representation",
+    tags: ["ビット演算"],
+    status: 4,
+    diff: 2,
+  }
+- { id: "A05", name: "Three Cards", tags: ["全探索"], status: 4, diff: 2 }
+- { id: "A06", name: "How Many Guests?", tags: ["累積和"], status: 4, diff: 2 }
+- { id: "A07", name: "Event Attendance", tags: ["累積和"], status: 4, diff: 3 }
+- {
+    id: "A08",
+    name: "Two Dimensional Sum",
+    tags: ["累積和"],
+    status: 4,
+    diff: 4,
+  }
+- {
+    id: "A09",
+    name: "Winter in ALGO Kingdom",
+    tags: ["累積和"],
+    status: 4,
+    diff: 4,
+  }
+- { id: "A10", name: "Resort Hotel", tags: ["累積和"], status: 4, diff: 4 }
+- { id: "A11", name: "Binary Search 1", tags: ["二分探索"], status: 4, diff: 2 }
+- { id: "A12", name: "Printer", tags: ["二分探索"], status: 4, diff: 3 }
+- { id: "A13", name: "Close Pairs", tags: ["尺取り法"], status: 4, diff: 4 }
+- { id: "A14", name: "Four Boxes", tags: ["半分全列挙"], status: 4, diff: 5 }
+- {
+    id: "A15",
+    name: "Compression",
+    tags: ["考察", "二分探索"],
+    status: 4,
+    diff: 3,
+  }
+- { id: "A16", name: "Dungeon 1", tags: ["1DDP"], status: 4, diff: 2 }
+- { id: "A17", name: "Dungeon 2", tags: ["1DDPR"], status: 4, diff: 3 }
+- { id: "A18", name: "Subset Sum", tags: ["2DDP"], status: 4, diff: 3 }
+- { id: "A19", name: "Knapsack 1", tags: ["2DDP"], status: 4, diff: 3 }
+- { id: "A20", name: "LCS", tags: ["2DDP", "文字列"], status: 4, diff: 4 }
+- { id: "A21", name: "Block Game", tags: ["区間DP"], status: 4, diff: 4 }
+- { id: "A22", name: "Sugoroku", tags: ["1DDP"], status: 4, diff: 4 }
+- { id: "A23", name: "All Free", tags: ["ビットDP"], status: 4, diff: 5 }
+- { id: "A24", name: "LIS", tags: ["1DDP"], status: 4, diff: 5 }
+- { id: "A25", name: "Number of Routes", tags: ["1DDP"], status: 4, diff: 3 }
+- { id: "A26", name: "Prime Check", tags: ["数学"], status: 4, diff: 2 }
+- { id: "A27", name: "Calculate GCD", tags: ["数学"], status: 4, diff: 2 }
+- { id: "A28", name: "Blackboard", tags: ["数学"], status: 4, diff: 2 }
+- { id: "A29", name: "Power", tags: ["数学"], status: 4, diff: 3 }
+- { id: "A30", name: "Combination", tags: ["数学"], status: 4, diff: 4 }
+- { id: "A31", name: "Divisors", tags: ["数学"], status: 4, diff: 2 }
+- { id: "A32", name: "Game 1", tags: ["ゲーム"], status: 4, diff: 3 }
+- { id: "A33", name: "Game 2", tags: ["ゲーム"], status: 4, diff: 5 }
+- { id: "A34", name: "Game 3", tags: ["ゲーム"], status: 4, diff: 6 }
+- { id: "A35", name: "Game 4", tags: ["2DDP"], status: 4, diff: 6 }
+- { id: "A36", name: "Travel", tags: ["考察"], status: 4, diff: 2 }
+- { id: "A37", name: "Travel 2", tags: ["考察"], status: 4, diff: 2 }
+- { id: "A38", name: "Black Company 1", tags: ["考察"], status: 4, diff: 3 }
+- {
+    id: "A39",
+    name: "Interval Scheduling",
+    tags: ["貪欲法"],
+    status: 4,
+    diff: 3,
+  }
+- { id: "A40", name: "Triangle", tags: ["組み合わせ"], status: 4, diff: 3 }
+- { id: "A41", name: "Tile Coloring", tags: ["考察"], status: 4, diff: 3 }
+- { id: "A42", name: "Soccer", tags: ["全探索"], status: 4, diff: 4 }
+- { id: "A43", name: "Travel 3", tags: ["考察"], status: 4, diff: 4 }
+- {
+    id: "A44",
+    name: "Change and Reverse",
+    tags: ["クエリ処理", "配列"],
+    status: 4,
+    diff: 3,
+  }
+- { id: "A45", name: "Card Elimination", tags: ["考察"], status: 4, diff: 5 }
+- { id: "A46", name: "Heuristic 1", tags: [], status: 4, diff: 3 }
+- { id: "A49", name: "Heuristic 2", tags: [], status: 0, diff: 6 }
+- { id: "A50", name: "山型足し算", tags: [], status: 0, diff: 6 }
+- { id: "A51", name: "Stack", tags: ["データ構造"], status: 4, diff: 2 }
+- { id: "A52", name: "Queue", tags: ["データ構造"], status: 4, diff: 2 }
+- {
+    id: "A53",
+    name: "Priority Queue",
+    tags: ["データ構造"],
+    status: 4,
+    diff: 2,
+  }
+- { id: "A54", name: "Map", tags: ["連想配列"], status: 4, diff: 2 }
+- { id: "A55", name: "Set", tags: ["データ構造"], status: 4, diff: 4 }
+- { id: "A56", name: "String Hash", tags: ["文字列"], status: 4, diff: 5 }
+- { id: "A57", name: "Doubling", tags: ["2DDP"], status: 4, diff: 5 }
+- { id: "A58", name: "RMQ", tags: ["セグメント木"], status: 4, diff: 5 }
+- { id: "A59", name: "RSQ", tags: ["セグメント木"], status: 4, diff: 5 }
+- { id: "A60", name: "Stock Price", tags: ["データ構造"], status: 4, diff: 4 }
+- { id: "A61", name: "Adjacent Vertices", tags: ["グラフ"], status: 4, diff: 2 }
+- {
+    id: "A62",
+    name: "Depth First Search",
+    tags: ["グラフ"],
+    status: 4,
+    diff: 3,
+  }
+- { id: "A63", name: "Shortest Path 1", tags: ["グラフ"], status: 4, diff: 3 }
+- { id: "A64", name: "Shortest Path 2", tags: ["最短経路"], status: 4, diff: 4 }
+- { id: "A65", name: "Road to Promotion", tags: ["木DP"], status: 4, diff: 4 }
+- { id: "A66", name: "Connect Query", tags: ["Union-Find"], status: 4, diff: 3 }
+- { id: "A67", name: "MST", tags: ["Union-Find", "木構造"], status: 4, diff: 5 }
+- { id: "A68", name: "Maximum Flow", tags: ["フロー"], status: 4, diff: 6 }
+- {
+    id: "A69",
+    name: "Bipartite Matching",
+    tags: ["グラフ", "二部マッチング"],
+    status: 4,
+    diff: 6,
+  }
+- { id: "A70", name: "Lanterns", tags: ["最短経路"], status: 4, diff: 5 }
+- { id: "A71", name: "Homework", tags: ["考察"], status: 4, diff: 3 }
+- {
+    id: "A72",
+    name: "Tile Painting",
+    tags: ["ビット全探索"],
+    status: 4,
+    diff: 4,
+  }
+- { id: "A73", name: "Marathon Route", tags: ["最短経路"], status: 4, diff: 5 }
+- { id: "A74", name: "Board Game", tags: ["考察"], status: 4, diff: 5 }
+- { id: "A75", name: "Examination", tags: ["2DDP"], status: 4, diff: 6 }
+- {
+    id: "A76",
+    name: "River Crossing",
+    tags: ["1DDP", "セグメント木"],
+    status: 4,
+    diff: 6,
+  }
+- {
+    id: "A77",
+    name: "Yokan Party",
+    tags: ["二分探索", "全探索"],
+    status: 4,
+    diff: 4,
+  }
+- { id: "B01", name: "A+B Problem", tags: ["実装"], status: 4, diff: 1 }
+- {
+    id: "B02",
+    name: "Divisor Check",
+    tags: ["数学", "全探索"],
+    status: 4,
+    diff: 1,
+  }
+- { id: "B03", name: "Supermarket", tags: ["全探索"], status: 4, diff: 2 }
+- {
+    id: "B04",
+    name: "Binary Representation 2",
+    tags: ["ビット演算"],
+    status: 4,
+    diff: 2,
+  }
+- { id: "B06", name: "Lottery", tags: ["累積和"], status: 4, diff: 2 }
+- {
+    id: "B07",
+    name: "Convenience Store 2",
+    tags: ["累積和"],
+    status: 4,
+    diff: 3,
+  }
+- { id: "B08", name: "Counting Points", tags: ["累積和"], status: 4, diff: 4 }
+- { id: "B09", name: "Papers", tags: ["累積和"], status: 4, diff: 4 }
+- { id: "B11", name: "Binary Search 2", tags: ["二分探索"], status: 4, diff: 3 }
+- { id: "B12", name: "Equation", tags: ["二分探索"], status: 4, diff: 4 }
+- { id: "B13", name: "Supermarket 2", tags: ["尺取り法"], status: 4, diff: 4 }
+- {
+    id: "B14",
+    name: "Another Subset Sum",
+    tags: ["ビット全探索", "半分全列挙"],
+    status: 4,
+    diff: 5,
+  }
+- { id: "B16", name: "Frog 1", tags: ["1DDP"], status: 4, diff: 2 }
+- {
+    id: "B17",
+    name: "Frog 1 with Restoration",
+    tags: ["1DDPR"],
+    status: 4,
+    diff: 3,
+  }
+- {
+    id: "B18",
+    name: "Subset Sum with Restoration",
+    tags: ["2DDPR"],
+    status: 4,
+    diff: 4,
+  }
+- { id: "B19", name: "Knapsack 2", tags: ["2DDP"], status: 4, diff: 4 }
+- {
+    id: "B20",
+    name: "Edit Distance",
+    tags: ["2DDP", "文字列"],
+    status: 4,
+    diff: 6,
+  }
+- {
+    id: "B21",
+    name: "Longest Palindrome",
+    tags: ["2DDP", "文字列"],
+    status: 4,
+    diff: 6,
+  }
+- { id: "B22", name: "Dungeon 1", tags: ["1DDP"], status: 4, diff: 3 }
+- {
+    id: "B23",
+    name: "Traveling Salesman Problem",
+    tags: ["ビットDP"],
+    status: 4,
+    diff: 5,
+  }
+- { id: "B24", name: "Many Boxes", tags: ["1DDP"], status: 4, diff: 5 }
+- {
+    id: "B26",
+    name: "Output Prime Numbers",
+    tags: ["数学"],
+    status: 4,
+    diff: 2,
+  }
+- { id: "B27", name: "Calculate LCM", tags: ["数学"], status: 4, diff: 2 }
+- { id: "B28", name: "Fibonacci Easy", tags: ["数学"], status: 4, diff: 2 }
+- { id: "B29", name: "Power Hard", tags: ["数学"], status: 4, diff: 3 }
+- { id: "B30", name: "Combination 2", tags: ["組み合わせ"], status: 4, diff: 4 }
+- { id: "B31", name: "Divisors Hard", tags: ["数学"], status: 4, diff: 3 }
+- { id: "B32", name: "Game 5", tags: ["ゲーム"], status: 4, diff: 4 }
+- { id: "B33", name: "Game 6", tags: ["ゲーム"], status: 4, diff: 6 }
+- { id: "B34", name: "Game 7", tags: ["ゲーム"], status: 4, diff: 5 }
+- { id: "B36", name: "Switching Lights", tags: ["考察"], status: 4, diff: 2 }
+- { id: "B37", name: "Sum of Digits", tags: ["考察"], status: 4, diff: 5 }
+- { id: "B38", name: "Heights of Grass", tags: ["考察"], status: 4, diff: 4 }
+- { id: "B39", name: "Taro's Job (Easy)", tags: ["貪欲法"], status: 4, diff: 3 }
+- { id: "B40", name: "Divide by 100", tags: ["組み合わせ"], status: 4, diff: 3 }
+- { id: "B41", name: "Reverse of Euclid", tags: ["考察"], status: 4, diff: 3 }
+- { id: "B42", name: "Two Faced Cards", tags: ["全探索"], status: 4, diff: 5 }
+- { id: "B43", name: "Quiz Contest", tags: ["考察"], status: 4, diff: 2 }
+- {
+    id: "B44",
+    name: "Grid Operations",
+    tags: ["クエリ処理", "行列"],
+    status: 4,
+    diff: 3,
+  }
+- { id: "B45", name: "Blackboard 2", tags: ["考察"], status: 4, diff: 2 }
+- { id: "B51", name: "Bracket", tags: ["データ構造"], status: 4, diff: 4 }
+- {
+    id: "B52",
+    name: "Ball Simulation",
+    tags: ["データ構造"],
+    status: 4,
+    diff: 3,
+  }
+- {
+    id: "B53",
+    name: "Taro's Job (Hard)",
+    tags: ["データ構造"],
+    status: 4,
+    diff: 4,
+  }
+- {
+    id: "B54",
+    name: "Counting Same Values",
+    tags: ["連想配列"],
+    status: 4,
+    diff: 2,
+  }
+- { id: "B55", name: "Difference", tags: ["データ構造"], status: 4, diff: 4 }
+- {
+    id: "B56",
+    name: "Palindrome Queries",
+    tags: ["文字列"],
+    status: 4,
+    diff: 5,
+  }
+- { id: "B57", name: "Calculator", tags: ["2DDP"], status: 4, diff: 5 }
+- {
+    id: "B58",
+    name: "Jumping",
+    tags: ["1DDP", "セグメント木"],
+    status: 4,
+    diff: 6,
+  }
+- {
+    id: "B59",
+    name: "Number of Inversions",
+    tags: ["セグメント木"],
+    status: 4,
+    diff: 5,
+  }
+- { id: "B61", name: "Influencer", tags: ["グラフ"], status: 4, diff: 2 }
+- { id: "B62", name: "Print a Path", tags: ["グラフ"], status: 4, diff: 4 }
+- { id: "B63", name: "幅優先探索", tags: ["グラフ"], status: 4, diff: 4 }
+- {
+    id: "B64",
+    name: "Shortest Path with Restoration",
+    tags: ["最短経路"],
+    status: 4,
+    diff: 4,
+  }
+- {
+    id: "B65",
+    name: "Road to Promotion Hard",
+    tags: ["木DP"],
+    status: 4,
+    diff: 4,
+  }
+- {
+    id: "B66",
+    name: "Typhoon",
+    tags: ["Union-Find", "クエリ処理"],
+    status: 4,
+    diff: 5,
+  }
+- { id: "B67", name: "Max MST", tags: ["Union-Find"], status: 4, diff: 5 }
+- { id: "B68", name: "ALGO Express", tags: [], status: 0, diff: 7 }
+- {
+    id: "B69",
+    name: "Black Company 2",
+    tags: ["二部マッチング"],
+    status: 4,
+    diff: 6,
+  }
+- { id: "C01", name: "Tax Rate", tags: ["実装"], status: 4, diff: 1 }
+- { id: "C02", name: "Two Balls", tags: ["実装"], status: 4, diff: 1 }
+- { id: "C03", name: "Stock Queries", tags: ["累積和"], status: 4, diff: 2 }
+- { id: "C04", name: "Divisor Enumeration", tags: ["実装"], status: 4, diff: 2 }
+- { id: "C05", name: "Lucky Numbers", tags: ["構造的"], status: 4, diff: 2 }
+- { id: "C06", name: "Regular Graph", tags: ["構造的"], status: 4, diff: 2 }
+- {
+    id: "C07",
+    name: "ALGO-MARKET",
+    tags: ["累積和", "二分探索"],
+    status: 4,
+    diff: 3,
+  }
+- { id: "C08", name: "ALGO4", tags: ["全探索"], status: 4, diff: 3 }
+- { id: "C09", name: "Taro's Vacation", tags: ["2DDP"], status: 4, diff: 3 }
+- { id: "C10", name: "A Long Grid", tags: ["組み合わせ"], status: 4, diff: 3 }
+- {
+    id: "C11",
+    name: "Election",
+    tags: ["貪欲法", "二分探索"],
+    status: 3,
+    diff: 4,
+  }
+- { id: "C12", name: "Taro the Novel Writer", tags: [], status: 0, diff: 4 }
+- {
+    id: "C13",
+    name: "Select 2",
+    tags: ["組み合わせ", "数学"],
+    status: 4,
+    diff: 4,
+  }
+- { id: "C14", name: "Commute Route", tags: ["最短経路"], status: 4, diff: 4 }
+- { id: "C15", name: "Many Meetings", tags: [], status: 0, diff: 5 }
+- { id: "C16", name: "Flights", tags: [], status: 0, diff: 5 }
+- {
+    id: "C17",
+    name: "Strange Data Structure",
+    tags: ["データ構造"],
+    status: 4,
+    diff: 5,
+  }
+- { id: "C18", name: "Pick Two", tags: [], status: 0, diff: 6 }
+- {
+    id: "C19",
+    name: "Gasoline Optimization Problem",
+    tags: [],
+    status: 0,
+    diff: 6,
+  }
+- { id: "C20", name: "Mayor's Challenge", tags: [], status: 0, diff: 7 }

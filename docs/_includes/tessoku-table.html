@@ -1,0 +1,52 @@
+<table markdown="0">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>名前</th>
+      <th>種類</th>
+      <th>ステータス</th>
+      <th>難易度</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for p in site.data.tessoku %}
+    <tr
+      data-status="{{ p.status }}"
+      data-tags="{{ p.tags | join: ',' }}"
+      data-diff="{{ p.diff }}"
+    >
+      <td>
+        {% if p.url and p.url != "" %}
+        <a href="{{ p.url | relative_url }}">{{ p.id }}</a>
+        {% else %} {{ p.id }} {% endif %}
+      </td>
+      <td>{{ p.name }}</td>
+      <td>{{ p.tags | join: "・" }}</td>
+      <td>
+        {%- case p.status -%} {%- when 4 -%}
+        <span class="status-badge t90-4" title="ヒントなしで解けた"
+          >自力AC</span
+        >
+        {%- when 3 -%}
+        <span class="status-badge t90-3" title="ヒントによって解けた"
+          >ヒントAC</span
+        >
+        {%- when 2 -%}
+        <span class="status-badge t90-2" title="解説によって解けた"
+          >解説AC</span
+        >
+        {%- when 1 -%}
+        <span class="status-badge t90-1" title="解決法を見ながら解けた"
+          >解答見</span
+        >
+        {%- else -%}
+        <span class="status-badge t90-0" title="まだ解けない">-</span>
+        {%- endcase -%} {%- if p.note -%}
+        <small class="t90-note">{{ p.note }}</small>
+        {%- endif -%}
+      </td>
+      <td><span class="diff-badge star-{{ p.diff }}">★{{ p.diff }}</span></td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>

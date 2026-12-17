@@ -1,130 +1,112 @@
 abc:
-  - { id: "abc023b", name: "手芸王", tags: ["実装"], status: "UP", diff: 570 }
+  - { id: "abc023b", name: "手芸王", tags: ["実装"], status: 2, diff: 570 }
   - { id: "abc029d", name: "1", tags: ["考察"], status: "WA", diff: 1393 }
   - {
       id: "abc038c",
       name: "単調増加",
       tags: ["尺取り法"],
-      status: "UP",
+      status: 2,
       diff: 894,
     }
-  - {
-      id: "abc040c",
-      name: "柱柱柱柱柱",
-      tags: ["1DDP"],
-      status: "UP",
-      diff: 896,
-    }
+  - { id: "abc040c", name: "柱柱柱柱柱", tags: ["1DDP"], status: 2, diff: 896 }
   - {
       id: "abc054b",
       name: "Template Matching",
       tags: ["行列", "実装"],
-      status: "UP",
+      status: 2,
       diff: 893,
     }
-  - {
-      id: "abc055c",
-      name: "Scc Puzzle",
-      tags: ["考察"],
-      status: "UP",
-      diff: 561,
-    }
+  - { id: "abc055c", name: "Scc Puzzle", tags: ["考察"], status: 2, diff: 561 }
   - {
       id: "abc064c",
       name: "Colorful Leaderboard",
       tags: ["考察"],
-      status: "UP",
+      status: 2,
       diff: 559,
     }
   - {
       id: "abc072c",
       name: "Together",
       tags: ["連想配列"],
-      status: "UP",
+      status: 2,
       diff: 407,
     }
   - {
       id: "abc094c",
       name: "Many Medians",
       tags: ["配列", "連想配列"],
-      status: "UP",
+      status: 2,
       diff: 566,
     }
   - {
       id: "abc096c",
       name: "Grid Repainting 2",
       tags: ["行列"],
-      status: "UP",
+      status: 2,
       diff: 407,
     }
   - {
       id: "abc150c",
       name: "Count Order",
       tags: ["全探索"],
-      status: "UP",
+      status: 2,
       diff: 422,
     }
-  - {
-      id: "abc160d",
-      name: "Line++",
-      tags: ["最短経路"],
-      status: "UP",
-      diff: 879,
-    }
+  - { id: "abc160d", name: "Line++", tags: ["最短経路"], status: 2, diff: 879 }
   - {
       id: "abc171c",
       name: "One Quadrillion and One Dalmatians",
       tags: ["数学"],
-      status: "UP",
+      status: 2,
       diff: 560,
     }
   - {
       id: "abc172d",
       name: "Sum of Divisors",
       tags: ["実装"],
-      status: "UP",
+      status: 2,
       diff: 963,
     }
   - {
       id: "abc180d",
       name: "Takahashi Unevolved",
       tags: ["数学"],
-      status: "UP",
+      status: 2,
       diff: 752,
     }
   - {
       id: "abc181e",
       name: "Transformable Teacher",
       tags: ["二分探索"],
-      status: "UP",
+      status: 2,
       diff: 1193,
     }
   - {
       id: "abc189c",
       name: "Mandarin Orange",
       tags: ["全探索"],
-      status: "UP",
+      status: 2,
       diff: 565,
     }
   - {
       id: "abc189d",
       name: "Logical Expression",
       tags: ["DP", "考察"],
-      status: "UP",
+      status: 2,
       diff: 769,
     }
   - {
       id: "abc198c",
       name: "Compass Walking",
       tags: ["数学"],
-      status: "UP",
+      status: 2,
       diff: 413,
     }
   - {
       id: "abc198d",
       name: "Send More Money",
       tags: ["全探索"],
-      status: "UP",
+      status: 2,
       diff: 1224,
     }
   - {
@@ -141,13 +123,7 @@ abc:
       status: 4,
       diff: 775,
     }
-  - {
-      id: "abc213b",
-      name: "Booby Prize",
-      tags: ["配列"],
-      status: "UP",
-      diff: 26,
-    }
+  - { id: "abc213b", name: "Booby Prize", tags: ["配列"], status: 2, diff: 26 }
   - {
       id: "abc213c",
       name: "Reorder Cards",
@@ -188,6 +164,13 @@ abc:
       diff: 145,
     }
   - {
+      id: "abc216e",
+      name: "Amusement Park",
+      tags: ["貪欲法"],
+      status: 4,
+      diff: 1084,
+    }
+  - {
       id: "abc217a",
       name: "Lexicographic Order",
       tags: ["実装"],
@@ -206,7 +189,7 @@ abc:
       id: "abc218c",
       name: "Shapes",
       tags: ["行列", "実装"],
-      status: "UP",
+      status: 2,
       diff: 1012,
     }
   - {
@@ -220,7 +203,7 @@ abc:
       id: "abc220d",
       name: "FG Operation",
       tags: ["2DDP"],
-      status: "UP",
+      status: 2,
       diff: 664,
     }
   - { id: "abc221b", name: "typo", tags: ["全探索"], status: 4, diff: 58 }
@@ -235,7 +218,7 @@ abc:
       id: "abc224d",
       name: "8 Puzzle on Graph",
       tags: ["最短経路"],
-      status: "UP",
+      status: 2,
       diff: 1376,
     }
   - {
@@ -279,7 +262,7 @@ abc:
       id: "abc228d",
       name: "Linear Probing",
       tags: ["二分探索"],
-      status: "UP",
+      status: 2,
       diff: 1035,
     }
   - {
@@ -293,7 +276,7 @@ abc:
       id: "abc230c",
       name: "X drawing",
       tags: ["行列", "数学"],
-      status: "UP",
+      status: 2,
       diff: 566,
     }
   - { id: "abc232a", name: "QQ solver", tags: ["実装"], status: 4, diff: 9 }
@@ -303,6 +286,13 @@ abc:
       tags: ["全探索"],
       status: 4,
       diff: 685,
+    }
+  - {
+      id: "abc232d",
+      name: "Weak Takahashi",
+      tags: ["幅優先探索"],
+      status: 4,
+      diff: 539,
     }
   - { id: "abc233c", name: "Product", tags: ["全探索"], status: 4, diff: 604 }
   - {
@@ -337,7 +327,7 @@ abc:
       id: "abc237b",
       name: "Matrix Transposition",
       tags: ["行列"],
-      status: "UP",
+      status: 2,
       diff: 48,
     }
   - {
@@ -347,7 +337,7 @@ abc:
       status: 4,
       diff: 544,
     }
-  - { id: "abc238b", name: "Pizza", tags: ["実装"], status: "UP", diff: 183 }
+  - { id: "abc238b", name: "Pizza", tags: ["実装"], status: 2, diff: 183 }
   - {
       id: "abc239b",
       name: "Integer Division",
@@ -367,7 +357,7 @@ abc:
       id: "abc240d",
       name: "Strange Balls",
       tags: ["実装"],
-      status: "UP",
+      status: 2,
       diff: 570,
     }
   - { id: "abc241b", name: "Pasta", tags: ["連想配列"], status: 4, diff: 42 }
@@ -377,6 +367,13 @@ abc:
       tags: ["二分探索"],
       status: 4,
       diff: 1177,
+    }
+  - {
+      id: "abc242e",
+      name: "(∀x∀)",
+      tags: ["組み合わせ"],
+      status: 4,
+      diff: 1365,
     }
   - {
       id: "abc243b",
@@ -435,14 +432,14 @@ abc:
       id: "abc249c",
       name: "Just K",
       tags: ["ビット全探索"],
-      status: "UP",
+      status: 2,
       diff: 528,
     }
   - {
       id: "abc249d",
       name: "Index Trio",
       tags: ["組み合わせ", "数学"],
-      status: "UP",
+      status: 2,
       diff: 983,
     }
   - {
@@ -480,7 +477,7 @@ abc:
       id: "abc255c",
       name: "±1 operation 1",
       tags: ["二分探索", "数学"],
-      status: "UP",
+      status: 2,
       diff: 574,
     }
   - {
@@ -517,7 +514,7 @@ abc:
       id: "abc260d",
       name: "Draw Your Cards",
       tags: ["二分探索", "連想配列"],
-      status: "UP",
+      status: 2,
       diff: 1074,
     }
   - { id: "abc261a", name: "Intersection", tags: ["実装"], status: 4, diff: 51 }
@@ -555,7 +552,7 @@ abc:
       id: "abc267d",
       name: "Index x A(Not continuous ver.)",
       tags: ["2DDP"],
-      status: "UP",
+      status: 2,
       diff: 864,
     }
   - { id: "abc268b", name: "Prefix?", tags: ["文字列"], status: 4, diff: 26 }
@@ -585,7 +582,7 @@ abc:
       id: "abc272d",
       name: "Root M Leaper",
       tags: ["行列", "幅優先探索"],
-      status: "UP",
+      status: 2,
       diff: 804,
     }
   - {
@@ -717,7 +714,7 @@ abc:
       id: "abc286c",
       name: "Rotate and Palindrome",
       tags: ["文字列"],
-      status: "UP",
+      status: 2,
       diff: 565,
     }
   - {
@@ -883,7 +880,7 @@ abc:
       id: "abc309d",
       name: "Add One Edge",
       tags: ["グラフ", "最短経路"],
-      status: "UP",
+      status: 2,
       diff: 621,
     }
   - {
@@ -920,7 +917,7 @@ abc:
       id: "abc314d",
       name: "LOWER",
       tags: ["オフライン処理"],
-      status: "UP",
+      status: 2,
       diff: 585,
     }
   - {
@@ -934,7 +931,7 @@ abc:
       id: "abc317c",
       name: "Remembering the Days",
       tags: ["深さ優先探索", "全探索"],
-      status: "UP",
+      status: 2,
       diff: 604,
     }
   - {
@@ -944,13 +941,13 @@ abc:
       status: 4,
       diff: 1085,
     }
-  - { id: "abc318a", name: "Full Moon", tags: ["実装"], status: "UP", diff: 14 }
+  - { id: "abc318a", name: "Full Moon", tags: ["実装"], status: 2, diff: 14 }
   - { id: "abc318e", name: "Sandwiches", tags: [], status: "", diff: 1004 }
   - {
       id: "abc319c",
       name: "False Hope",
       tags: ["全探索"],
-      status: "UP",
+      status: 2,
       diff: 1111,
     }
   - { id: "abc321b", name: "Cutoff", tags: ["配列"], status: 4, diff: 220 }
@@ -995,7 +992,7 @@ abc:
       id: "abc324d",
       name: "Square Permutation",
       tags: ["全探索"],
-      status: "UP",
+      status: 2,
       diff: 895,
     }
   - { id: "abc325a", name: "Takahashi san", tags: ["実装"], status: 4, diff: 8 }
@@ -1054,7 +1051,7 @@ abc:
       id: "abc329f",
       name: "Colored Ball",
       tags: ["考察"],
-      status: "UP",
+      status: 2,
       diff: 1207,
     }
   - {
@@ -1068,14 +1065,14 @@ abc:
       id: "abc330c",
       name: "Minimize Abs 2",
       tags: ["数学"],
-      status: "UP",
+      status: 2,
       diff: 519,
     }
   - {
       id: "abc330e",
       name: "Mex and Update",
       tags: ["考察"],
-      status: "UP",
+      status: 2,
       diff: 1004,
     }
   - { id: "abc331a", name: "Tomorrow", tags: ["実装"], status: 4, diff: 25 }
@@ -1119,18 +1116,12 @@ abc:
       id: "abc334b",
       name: "Christmas Trees",
       tags: ["数学"],
-      status: "UP",
+      status: 2,
       diff: 479,
     }
   - { id: "abc336a", name: "Long Loong", tags: ["実装"], status: 4, diff: 6 }
   - { id: "abc336c", name: "Even Digits", tags: ["数学"], status: 4, diff: 343 }
-  - {
-      id: "abc337e",
-      name: "Bad Juice",
-      tags: ["考察"],
-      status: "UP",
-      diff: 1155,
-    }
+  - { id: "abc337e", name: "Bad Juice", tags: ["考察"], status: 2, diff: 1155 }
   - { id: "abc339c", name: "Perfect Bus", tags: ["考察"], status: 4, diff: 174 }
   - {
       id: "abc340c",
@@ -1171,7 +1162,7 @@ abc:
       id: "abc347e",
       name: "Set Add Query",
       tags: ["累積和"],
-      status: "UP",
+      status: 2,
       diff: 1166,
     }
   - {
@@ -1195,6 +1186,13 @@ abc:
       status: 4,
       diff: 832,
     }
+  - {
+      id: "abc350d",
+      name: "New Friends",
+      tags: ["UnionFind"],
+      status: 4,
+      diff: 773,
+    }
   - { id: "abc352b", name: "Typing", tags: ["実装"], status: 4, diff: 55 }
   - {
       id: "abc353b",
@@ -1207,7 +1205,7 @@ abc:
       id: "abc353c",
       name: "Sigma Problem",
       tags: ["考察"],
-      status: "UP",
+      status: 2,
       diff: 795,
     }
   - {
@@ -1221,7 +1219,7 @@ abc:
       id: "abc356c",
       name: "Keys",
       tags: ["ビット全探索"],
-      status: "UP",
+      status: 2,
       diff: 568,
     }
   - { id: "abc358c", name: "Popcorn", tags: ["全探索"], status: 4, diff: 273 }
@@ -1244,7 +1242,7 @@ abc:
       id: "abc360a",
       name: "A Healthy Breakfast",
       tags: ["実装"],
-      status: "UP",
+      status: 2,
       diff: 19,
     }
   - {
@@ -1273,7 +1271,7 @@ abc:
       id: "abc361c",
       name: "Make Them Narrow",
       tags: ["全探索"],
-      status: "UP",
+      status: 2,
       diff: 342,
     }
   - { id: "abc363a", name: "Piling Up", tags: ["実装"], status: 4, diff: 11 }
@@ -1312,28 +1310,22 @@ abc:
       id: "abc365c",
       name: "Transportation Expenses",
       tags: ["二分探索"],
-      status: "UP",
+      status: 2,
       diff: 269,
     }
-  - {
-      id: "abc366a",
-      name: "Election 2",
-      tags: ["実装"],
-      status: "UP",
-      diff: 20,
-    }
+  - { id: "abc366a", name: "Election 2", tags: ["実装"], status: 2, diff: 20 }
   - {
       id: "abc366c",
       name: "Balls and Bag Query",
       tags: ["連想配列"],
-      status: "UP",
+      status: 2,
       diff: 180,
     }
   - {
       id: "abc366d",
       name: "Cuboid Sum Query",
       tags: ["累積和"],
-      status: "UP",
+      status: 2,
       diff: 586,
     }
   - {
@@ -1348,12 +1340,20 @@ abc:
   - { id: "abc369b", name: "Piano 3", tags: ["実装"], status: 4, diff: 62 }
   - { id: "abc369d", name: "Bonus EXP", tags: ["2DDP"], status: 4, diff: 621 }
   - {
+      id: "abc370b",
+      name: "Binary Alchemy",
+      tags: ["実装"],
+      status: 4,
+      diff: 84,
+    }
+  - {
       id: "abc370c",
       name: "Word Ladder",
       tags: ["最短経路", "文字列"],
       status: 4,
       diff: 228,
     }
+  - { id: "abc371a", name: "Jiro", tags: ["実装"], status: 4, diff: 34 }
   - {
       id: "abc371c",
       name: "Make Isomorphic",
@@ -1367,14 +1367,14 @@ abc:
       id: "abc372c",
       name: "Count ABC Again",
       tags: ["考察"],
-      status: "UP",
+      status: 2,
       diff: 341,
     }
   - {
       id: "abc372e",
       name: "K-th Largest Connected Components",
       tags: ["UnionFind"],
-      status: "UP",
+      status: 2,
       diff: 1042,
     }
   - { id: "abc373a", name: "September", tags: ["実装"], status: 4, diff: 11 }
@@ -1392,7 +1392,7 @@ abc:
       id: "abc376c",
       name: "Prepare Another Box",
       tags: ["二分探索"],
-      status: "UP",
+      status: 2,
       diff: 366,
     }
   - { id: "abc376d", name: "Cycle", tags: ["幅優先探索"], status: 4, diff: 743 }
@@ -1407,7 +1407,7 @@ abc:
       id: "abc378d",
       name: "Count Simple Paths",
       tags: ["深さ優先探索", "全探索"],
-      status: "UP",
+      status: 2,
       diff: 587,
     }
   - { id: "abc380a", name: "123233", tags: ["実装"], status: 4, diff: 16 }
@@ -1429,21 +1429,21 @@ abc:
       id: "abc381b",
       name: "1122 String",
       tags: ["文字列", "実装"],
-      status: "UP",
+      status: 2,
       diff: 52,
     }
   - {
       id: "abc382c",
       name: "Kaiten Sushi",
       tags: ["二分探索"],
-      status: "UP",
+      status: 2,
       diff: 476,
     }
   - {
       id: "abc383c",
       name: "Humidifier 3",
       tags: ["幅優先探索"],
-      status: "UP",
+      status: 2,
       diff: 750,
     }
   - {
@@ -1475,7 +1475,7 @@ abc:
       status: 4,
       diff: 6,
     }
-  - { id: "abc387b", name: "9x9 Sum", tags: ["考察"], status: "UP", diff: 21 }
+  - { id: "abc387b", name: "9x9 Sum", tags: ["考察"], status: 2, diff: 21 }
   - { id: "abc388a", name: "?UPC", tags: ["実装"], status: 4, diff: 8 }
   - {
       id: "abc388c",
@@ -1488,7 +1488,7 @@ abc:
       id: "abc388e",
       name: "Simultaneous Kagamimochi",
       tags: ["考察"],
-      status: "UP",
+      status: 2,
       diff: 1068,
     }
   - {
@@ -1506,13 +1506,7 @@ abc:
       status: 4,
       diff: 11,
     }
-  - {
-      id: "abc392d",
-      name: "Doubles",
-      tags: ["全探索"],
-      status: "UP",
-      diff: 579,
-    }
+  - { id: "abc392d", name: "Doubles", tags: ["全探索"], status: 2, diff: 579 }
   - {
       id: "abc393c",
       name: "Make it Simple",
@@ -1525,7 +1519,7 @@ abc:
       id: "abc394d",
       name: "Colorful Bracket Sequence",
       tags: ["連想配列"],
-      status: "UP",
+      status: 2,
       diff: 253,
     }
   - {
@@ -1754,6 +1748,13 @@ abc:
       tags: ["連想配列"],
       status: 4,
       diff: 14,
+    }
+  - {
+      id: "abc421c",
+      name: "Alternated",
+      tags: ["考察", "尺取り法"],
+      status: 4,
+      diff: 378,
     }
   - { id: "abc422a", name: "Looped Rope", tags: ["実装"], status: 4, diff: 0 }
   - { id: "abc423a", name: "Scary Fee", tags: ["数学"], status: 4, diff: 22 }
@@ -2108,6 +2109,7 @@ abc:
       status: 4,
       diff: 17,
     }
+  - { id: "abc468f", name: "Chmax", tags: [""], status: "", diff: 1693 }
   - { id: "abc469a", name: "Train Car", tags: ["実装"], status: 4, diff: 11 }
   - {
       id: "abc469b",
@@ -2156,6 +2158,14 @@ abc:
     }
   - { id: "abc476a", name: "Appender", tags: ["実装"], status: 4, diff: 14 }
   - { id: "abc476b", name: "Wild Card", tags: ["実装"], status: 4, diff: 28 }
+  - { id: "abc476d", name: "Automat", tags: [""], status: "", diff: 860 }
+  - {
+      id: "abc476e",
+      name: "Min-Max Swap",
+      tags: ["セグ木"],
+      status: 4,
+      diff: 964,
+    }
   - {
       id: "abc477a",
       name: "Traffic Light",
@@ -2254,7 +2264,7 @@ abc:
       id: "abc480c",
       name: "Self-Stopping Shower",
       tags: ["数学"],
-      status: "UP",
+      status: 2,
       diff: 625,
     }
   - {
@@ -2507,7 +2517,7 @@ abc:
     }
 
 arc:
-  - { id: "arc044a", name: "素数判定", tags: ["数学"], status: "UP", diff: 560 }
+  - { id: "arc044a", name: "素数判定", tags: ["数学"], status: 2, diff: 560 }
   - {
       id: "arc061a",
       name: "たくさんの数式",
@@ -2515,7 +2525,7 @@ arc:
       status: 4,
       diff: 1089,
     }
-  - { id: "arc085a", name: "HSI", tags: ["考察"], status: "UP", diff: 752 }
+  - { id: "arc085a", name: "HSI", tags: ["考察"], status: 2, diff: 752 }
   - {
       id: "arc111b",
       name: "Reversible Cards",
@@ -2527,7 +2537,7 @@ arc:
       id: "arc161b",
       name: "Exactly Three Bits",
       tags: ["二分探索"],
-      status: "UP",
+      status: 2,
       diff: 563,
     }
 
