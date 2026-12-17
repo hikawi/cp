@@ -37,6 +37,12 @@ title: 競プロライブラリ
 - トポソート (`graph/toposort.hpp`): 入次数でソート。これを使えば、閉路の存在を判定するのも可能。
 - 転置 (`graph/transpose.hpp`): 普通の行列の転置ではなく、有向グラフの全部の辺を逆向きにする。
 
+## フロー
+
+- 基本的なグラフでもフロー専用 (`flow/flowgraph.hpp`): 同じくCSRで持つ一般的な有効グラフ。
+- Dinic's (`graph/dinic.hpp`): Dinic法で最大流、最小カット。
+- 二部マッチング (`graph/bipartitematch.hpp`): Dinic法で二部マッチング。直接に`dinic.hpp`を使っても大丈夫。
+
 ## 数学理論
 
 - SPF (`nt/spf.hpp`): ある数まで、全部の素数テーブル（配列や集合などではない）。

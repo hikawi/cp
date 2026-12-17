@@ -9,6 +9,6 @@
 
 - [AtCoder](./atcoder)
 - [CodeForces](./codeforces)
-- [LeetCode](./leetcode)
+- [CSES](./cses)
 
 （今はAtCoderを中心にしているので、以上のフォルダには存在しない場合や何も入っていない場合があります。）

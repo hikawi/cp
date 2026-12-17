@@ -1,0 +1,9 @@
+- { id: "A", name: "Frog 1", tags: ["1DDP"], status: 4 }
+- { id: "B", name: "Frog 2", tags: ["1DDP"], status: 4 }
+- { id: "C", name: "Vacation", tags: ["2DDP"], status: 4 }
+- { id: "D", name: "Knapsack 1", tags: ["2DDP"], status: 4 }
+- { id: "E", name: "Knapsack 2", tags: ["2DDP"], status: 4 }
+- { id: "F", name: "LCS", tags: ["2DDP"], status: 4 }
+- { id: "G", name: "Longest Path", tags: ["1DDP"], status: 4 }
+- { id: "H", name: "Grid 1", tags: ["2DDP"], status: 4 }
+- { id: "I", name: "Coins", tags: ["2DDP"], status: 4 }

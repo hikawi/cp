@@ -1,0 +1,12 @@
+- { id: "A", name: "Disjoint Set Union", tags: ["UnionFind"], status: 4 }
+- { id: "B", name: "Fenwick Tree", tags: ["セグ木"], status: 4 }
+- { id: "C", name: "Floor Sum", tags: [], status: "" }
+- { id: "D", name: "Max Flow", tags: [], status: "" }
+- { id: "E", name: "Min Cost Flow", tags: [], status: "" }
+- { id: "F", name: "Convolution", tags: [], status: "" }
+- { id: "G", name: "SCC", tags: [], status: "" }
+- { id: "H", name: "Two SAT", tags: [], status: "" }
+- { id: "I", name: "Number of Substrings", tags: [], status: "" }
+- { id: "J", name: "Segment Tree", tags: [], status: "" }
+- { id: "K", name: "Range Affine Range Sum", tags: [], status: "" }
+- { id: "L", name: "Lazy Segment Tree", tags: [], status: "" }
