@@ -2,10 +2,9 @@
 // いづれにか、かのおのづからの小さき分のやうにならまほしかる。
 
 #include "base.hpp"
-#include "ds/unionfind.hpp"
 #include "graph/basegraph.hpp"
 #include "graph/toposort.hpp"
-#include "misc/utils.hpp"
+#include "misc/debug.hpp"
 
 int main() {
   ios_base::sync_with_stdio(0);
@@ -15,13 +14,14 @@ int main() {
   ll n, m, k;
   cin >> n >> m >> k;
   skr::graph<int, true> G(n);
-  skr::unionfind dsu(n);
+  set<pi> S;
   FOR(m) {
     ll a, b;
     cin >> a >> b;
     a--, b--;
-    G.add(b, a, -1);
-    dsu.merge(a, b);
+    G.add(a, b, 1);
+    S.emplace(a, b);
+    S.emplace(b, a);
   }
   G.build();
 
@@ -31,33 +31,41 @@ int main() {
     return 0;
   }
 
-  vi D(n, infty<ll>);
-  D[order[0]] = 0;
-  for (auto u : order)
-    for (auto &e : G[u])
-      chmin(D[e.to], D[u] + e.cost);
-
   vc<vi> ans;
+  ans.push_back(order);
 
-  auto groups = dsu.groups();
-  for (auto &g : groups)
-    sort(all(g), [&](auto a, auto b) { return D[a] < D[b]; });
+  // swap 1
+  set<vi> seen;
+  seen.insert(order);
+  queue<vi> q;
+  q.push(order);
 
-  vc<int> perm(len(groups));
-  iota(all(perm), 0);
-  do {
-    ans.emplace_back();
-    for (auto i : perm)
-      ans.back().append_range(groups[i]);
-  } while (next_permutation(all(perm)) && len(ans) < k);
+  while (!q.empty() && ans.size() < k) {
+    vi cur = q.front();
+    q.pop();
+    FOR(i, n - 1) {
+      if (!S.count({cur[i], cur[i + 1]})) {
+        vi nxt = cur;
+        swap(nxt[i], nxt[i + 1]);
+        if (!seen.count(nxt)) {
+          seen.insert(nxt);
+          ans.push_back(nxt);
+          q.push(nxt);
+          if (ans.size() == k)
+            break;
+        }
+      }
+    }
+  }
 
   if (len(ans) < k) {
     cout << -1 << el;
     return 0;
   }
-  for (auto &v : ans | views::take(k)) {
-    for (auto u : v)
-      cout << u + 1 << " ";
+
+  for (auto &v : ans) {
+    for (auto a : v)
+      cout << a + 1 << " ";
     cout << el;
   }
 

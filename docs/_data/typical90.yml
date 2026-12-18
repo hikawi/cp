@@ -142,7 +142,14 @@
 - { id: "050", name: "Stair Jump", tags: ["1DDP"], status: 4, diff: 3 }
 - { id: "051", name: "Typical Shop", tags: ["半分全列挙"], status: 4, diff: 5 }
 - { id: "052", name: "Dice Product", tags: ["考察"], status: 4, diff: 3 }
-- { id: "053", name: "Discrete Dowsing", tags: [], status: 0, diff: 7 }
+- {
+    id: "053",
+    name: "Discrete Dowsing",
+    tags: [],
+    status: 4,
+    diff: 7,
+    note: "(3)",
+  }
 - {
     id: "054",
     name: "Takahashi Number",
@@ -184,14 +191,7 @@
   }
 - { id: "069", name: "Colorful Blocks 2", tags: ["考察"], status: 4, diff: 3 }
 - { id: "070", name: "Plant Planning", tags: ["考察"], status: 2, diff: 4 }
-- {
-    id: "071",
-    name: "Fuzzy Priority",
-    tags: ["グラフ"],
-    status: 0,
-    note: "(2)",
-    diff: 7,
-  }
+- { id: "071", name: "Fuzzy Priority", tags: ["グラフ"], status: 3, diff: 7 }
 - {
     id: "072",
     name: "Loop Railway Plan",

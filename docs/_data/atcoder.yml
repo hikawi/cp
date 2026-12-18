@@ -756,6 +756,13 @@ abc:
     }
   - { id: "abc292a", name: "CAPS LOCK", tags: ["実装"], status: 4, diff: 7 }
   - {
+      id: "abc292b",
+      name: "Yellow and Red Card",
+      tags: ["実装"],
+      status: 4,
+      diff: 39,
+    }
+  - {
       id: "abc293a",
       name: "Swap Odd and Even",
       tags: ["実装"],
@@ -1130,6 +1137,7 @@ abc:
       status: 4,
       diff: 528,
     }
+  - { id: "abc341a", name: "Print 341", tags: ["考察"], status: 4, diff: 11 }
   - {
       id: "abc341b",
       name: "Foreign Exchange",
@@ -1172,6 +1180,7 @@ abc:
       status: 4,
       diff: 156,
     }
+  - { id: "abc348f", name: "Oddly Similar", tags: [""], status: "", diff: 1955 }
   - {
       id: "abc349a",
       name: "Zero Sum Game",
@@ -1433,6 +1442,13 @@ abc:
       diff: 52,
     }
   - {
+      id: "abc381e",
+      name: "11/22 Subsequence",
+      tags: ["二分探索"],
+      status: 2,
+      diff: 1396,
+    }
+  - {
       id: "abc382c",
       name: "Kaiten Sushi",
       tags: ["二分探索"],
@@ -1521,6 +1537,13 @@ abc:
       tags: ["連想配列"],
       status: 2,
       diff: 253,
+    }
+  - {
+      id: "abc395c",
+      name: "Shortest Duplicate Array",
+      tags: ["全探索"],
+      status: 4,
+      diff: 161,
     }
   - {
       id: "abc396d",
@@ -1802,6 +1825,13 @@ abc:
       tags: ["セグメント木"],
       status: 3,
       diff: 1776,
+    }
+  - {
+      id: "abc427c",
+      name: "Bipartize",
+      tags: ["ビット全探索"],
+      status: 4,
+      diff: 629,
     }
   - {
       id: "abc428b",
