@@ -46,6 +46,13 @@ abc:
       diff: 407,
     }
   - {
+      id: "abc129c",
+      name: "Typical Stairs",
+      tags: ["1DDP"],
+      status: 4,
+      diff: 796,
+    }
+  - {
       id: "abc150c",
       name: "Count Order",
       tags: ["全探索"],
