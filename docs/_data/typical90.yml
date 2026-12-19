@@ -33,7 +33,7 @@
     url: "/atcoder/typical90/009",
   }
 - { id: "010", name: "Score Sum Queries", tags: ["累積和"], status: 4, diff: 2 }
-- { id: "011", name: "Gravy Jobs", tags: [], status: 0, diff: 6 }
+- { id: "011", name: "Gravy Jobs", tags: ["2DDP"], status: 3, diff: 6 }
 - { id: "012", name: "Red Painting", tags: ["UnionFind"], status: 4, diff: 4 }
 - { id: "013", name: "Passing", tags: ["最短経路"], status: 4, diff: 5 }
 - {
@@ -146,7 +146,7 @@
     id: "053",
     name: "Discrete Dowsing",
     tags: [],
-    status: 4,
+    status: 0,
     diff: 7,
     note: "(2)",
   }
@@ -239,11 +239,17 @@
 - {
     id: "084",
     name: "There are two types of characters",
-    tags: [],
-    status: 0,
+    tags: ["尺取り法"],
+    status: 4,
     diff: 3,
   }
-- { id: "085", name: "Multiplication 085", tags: [], status: 0, diff: 4 }
+- {
+    id: "085",
+    name: "Multiplication 085",
+    tags: ["全探索"],
+    status: 4,
+    diff: 4,
+  }
 - { id: "086", name: "Snuke's Favorite Arrays", tags: [], status: 0, diff: 5 }
 - { id: "087", name: "Chokudai's Demand", tags: [], status: 0, diff: 5 }
 - {

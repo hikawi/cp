@@ -7,3 +7,6 @@
 - { id: "G", name: "Longest Path", tags: ["1DDP"], status: 4 }
 - { id: "H", name: "Grid 1", tags: ["2DDP"], status: 4 }
 - { id: "I", name: "Coins", tags: ["2DDP"], status: 4 }
+- { id: "J", name: "Sushi", tags: ["3DDP"], status: 2 }
+- { id: "K", name: "Stones", tags: ["1DDP"], status: 4 }
+- { id: "L", name: "Deque", tags: ["2DDP"], status: 3, url: "atcoder/edpc/l" }
