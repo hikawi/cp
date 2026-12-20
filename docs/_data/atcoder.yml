@@ -2146,6 +2146,13 @@ abc:
       status: 4,
       diff: 17,
     }
+  - {
+      id: "abc468e",
+      name: "Sum of Average",
+      tags: ["数学"],
+      status: 4,
+      diff: 1038,
+    }
   - { id: "abc468f", name: "Chmax", tags: [""], status: "", diff: 1693 }
   - { id: "abc469a", name: "Train Car", tags: ["実装"], status: 4, diff: 11 }
   - {
@@ -2155,6 +2162,13 @@ abc:
       status: 4,
       diff: 35,
     }
+  - {
+      id: "abc469d",
+      name: "The Big Two",
+      tags: ["考察"],
+      status: 2,
+      diff: 1102,
+    }
   - { id: "abc470a", name: "Fizz", tags: ["実装"], status: 4, diff: 12 }
   - { id: "abc470b", name: "Monocolor", tags: ["考察"], status: 4, diff: 29 }
   - {
@@ -2163,6 +2177,13 @@ abc:
       tags: ["考察"],
       status: 2,
       diff: 1006,
+    }
+  - {
+      id: "abc470d",
+      name: "Inverse and Swap",
+      tags: ["考察"],
+      status: 2,
+      diff: 777,
     }
   - {
       id: "abc471c",
@@ -2180,6 +2201,20 @@ abc:
       diff: 120,
     }
   - {
+      id: "abc473d",
+      name: "Coefficient Stair",
+      tags: ["深さ優先探索"],
+      status: 4,
+      diff: 838,
+    }
+  - {
+      id: "abc473e",
+      name: "K-Divisible Subarrays",
+      tags: ["考察"],
+      status: 2,
+      diff: 969,
+    }
+  - {
       id: "abc474c",
       name: "Remove and Append",
       tags: ["オフライン処理"],
@@ -2195,7 +2230,7 @@ abc:
     }
   - { id: "abc476a", name: "Appender", tags: ["実装"], status: 4, diff: 14 }
   - { id: "abc476b", name: "Wild Card", tags: ["実装"], status: 4, diff: 28 }
-  - { id: "abc476d", name: "Automat", tags: [""], status: "", diff: 860 }
+  - { id: "abc476d", name: "Automat", tags: ["二分探索"], status: 2, diff: 860 }
   - {
       id: "abc476e",
       name: "Min-Max Swap",

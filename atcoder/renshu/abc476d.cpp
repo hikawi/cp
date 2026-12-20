@@ -2,7 +2,6 @@
 // いづれにか、かのおのづからの小さき分のやうにならまほしかる。
 
 #include "base.hpp"
-#include "misc/debug.hpp"
 #include "misc/utils.hpp"
 
 int main() {
@@ -16,32 +15,21 @@ int main() {
   cin >> x >> y;
   VEC(ll, A, n);
   VEC(ll, B, m);
-
-  pq_min<pi> PQB;
-  for (auto b : B)
-    PQB.emplace((b + k - 1) / k, b);
-
-  ll ans = 0;
-  while (!PQB.empty()) {
-    auto [cost, actual] = POP(PQB);
-    if (y >= cost) {
-      y -= cost;
-      x += cost * k - actual;
-      ans++;
-    }
-  }
-
-  x += y * k;
-  y = 0;
   sort(all(A));
-  for (auto a : A) {
-    if (x >= a) {
-      x -= a;
-      ans++;
-    }
-  }
+  sort(all(B));
+  vi K(m);
+  FOR(i, m) K[i] = (B[i] + k - 1) / k;
 
-  dbg(x, y, ans);
+  vi SB = cumsum<ll>(B), SA = cumsum<ll>(A), KB = cumsum<ll>(K);
+  ll ans = 0;
+
+  FOR(i, m + 1) {
+    ll s = (x + y * k) - SB[i];
+    ll sk = y - KB[i];
+    if (s < 0 || sk < 0)
+      break;
+    chmax(ans, i + UB(SA, s) - 1);
+  }
   cout << ans << el;
 
   return 0;
