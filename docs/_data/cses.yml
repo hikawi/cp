@@ -1,3 +1,4 @@
+- { id: "1619", name: "Restaurant Customers", tags: ["ソート"], status: 4 }
 - { id: "1646", name: "Static Range Sum Queries", tags: ["累積和"], status: 4 }
 - {
     id: "1647",
@@ -13,4 +14,5 @@
     status: 4,
   }
 - { id: "1651", name: "Range Update Queries", tags: ["セグ木"], status: 4 }
+- { id: "1734", name: "Distinct Values Queries", tags: ["セグ木"], status: 4 }
 - { id: "2113", name: "Signal Processing", tags: ["FFT"], status: 4 }

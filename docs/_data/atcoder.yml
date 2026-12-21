@@ -554,6 +554,13 @@ abc:
       diff: 55,
     }
   - { id: "abc265b", name: "Explore", tags: ["配列"], status: 4, diff: 152 }
+  - {
+      id: "abc266c",
+      name: "Convex Quadrilateral",
+      tags: ["実装"],
+      status: 4,
+      diff: 516,
+    }
   - { id: "abc267a", name: "Saturday", tags: ["実装"], status: 4, diff: 13 }
   - {
       id: "abc267d",
@@ -1118,6 +1125,13 @@ abc:
       tags: ["木構造"],
       status: 4,
       diff: 704,
+    }
+  - {
+      id: "abc332e",
+      name: "Lucky Bag",
+      tags: ["ビットDP"],
+      status: 0,
+      diff: 1883,
     }
   - {
       id: "abc334a",
@@ -2609,7 +2623,13 @@ abc:
       status: 4,
       diff: 789,
     }
-  - { id: "abc489e", name: "Two Santas", tags: [""], status: 0, diff: 789 }
+  - {
+      id: "abc489e",
+      name: "Two Santas",
+      tags: ["セグ木"],
+      status: 2,
+      diff: 1466,
+    }
 
 arc:
   - { id: "arc044a", name: "素数判定", tags: ["数学"], status: 2, diff: 560 }
