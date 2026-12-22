@@ -1,0 +1,171 @@
+{%- assign uid = include.id | default: "diffSummary" -%}
+<div class="star-summary-wrap">
+  <div class="chart-card">
+    <canvas id="{{ uid }}Chart"></canvas>
+  </div>
+
+  <div class="table-wrap">
+    <table class="summary-table" markdown="0">
+      <thead id="{{ uid }}Head"></thead>
+      <tbody id="{{ uid }}Body"></tbody>
+      <tfoot id="{{ uid }}Foot"></tfoot>
+    </table>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+  (function () {
+    const raw = {{ include.data | jsonify }};
+    const problems = Array.isArray(raw) ? raw : Object.values(raw || {}).flat();
+    const diffType = {{ include.diff_type | default: "ac" | jsonify }};
+    const titleText = {{ include.title | default: "難易度帯別 達成状況" | jsonify }};
+
+    const acBuckets = [
+      { label: "灰 (~399)",  cls: "ac-gray",   min: -Infinity, max: 399 },
+      { label: "茶 (400~)",  cls: "ac-brown",  min: 400,  max: 799 },
+      { label: "緑 (800~)",  cls: "ac-green",  min: 800,  max: 1199 },
+      { label: "水 (1200~)", cls: "ac-cyan",   min: 1200, max: 1599 },
+      { label: "青 (1600~)", cls: "ac-blue",   min: 1600, max: 1999 },
+      { label: "黄 (2000~)", cls: "ac-yellow", min: 2000, max: 2399 },
+      { label: "橙 (2400~)", cls: "ac-orange", min: 2400, max: 2799 },
+      { label: "赤 (2800~)", cls: "ac-red",    min: 2800, max: Infinity }
+    ];
+
+    const cfBuckets = [
+      { label: "灰 (~1199)", cls: "cf-gray",   min: -Infinity, max: 1199 },
+      { label: "緑 (1200~)", cls: "cf-green",  min: 1200, max: 1399 },
+      { label: "水 (1400~)", cls: "cf-cyan",   min: 1400, max: 1599 },
+      { label: "青 (1600~)", cls: "cf-blue",   min: 1600, max: 1899 },
+      { label: "紫 (1900~)", cls: "cf-violet", min: 1900, max: 2099 },
+      { label: "橙 (2100~)", cls: "cf-orange", min: 2100, max: 2399 },
+      { label: "赤 (2400~)", cls: "cf-red",    min: 2400, max: Infinity }
+    ];
+
+    const baseBuckets = diffType === "cf" ? cfBuckets : acBuckets;
+    const buckets = [
+      ...baseBuckets.map((b) => ({ ...b, total: 0, s4: 0, s3: 0, s2: 0, s1: 0, up: 0, s0: 0 })),
+      { label: "不明", cls: "ac-gray", isUnknown: true, total: 0, s4: 0, s3: 0, s2: 0, s1: 0, up: 0, s0: 0 }
+    ];
+
+    const sum = { total: 0, s4: 0, s3: 0, s2: 0, s1: 0, up: 0, s0: 0 };
+
+    problems.forEach((p) => {
+      const d = Number(p.diff);
+      let target;
+      if (p.diff != null && p.diff !== "" && p.diff !== "-" && !Number.isNaN(d)) {
+        target = buckets.find((b) => !b.isUnknown && d >= b.min && d <= b.max);
+      } else {
+        target = buckets[buckets.length - 1];
+      }
+
+      target.total++;
+      sum.total++;
+
+      const st = String(p.status ?? "").trim();
+      if (st === "4" || st === "AC") { target.s4++; sum.s4++; }
+      else if (st === "3")           { target.s3++; sum.s3++; }
+      else if (st === "2")           { target.s2++; sum.s2++; }
+      else if (st === "1")           { target.s1++; sum.s1++; }
+      else if (st === "UP")          { target.up++; sum.up++; }
+      else                           { target.s0++; sum.s0++; }
+    });
+
+    // 1問以上ある難易度帯だけ表示
+    const active = buckets.filter((b) => b.total > 0);
+
+    // 存在するステータス列だけ動的に決める（自力ACは常に表示）
+    const statusCols = [
+      { key: "s4", label: "自力AC", color: "#22c55e", always: true },
+      { key: "s3", label: "ヒント", color: "#3b82f6" },
+      { key: "s2", label: "解説AC", color: "#f59e0b" },
+      { key: "s1", label: "解答見", color: "#a855f7" },
+      { key: "up", label: "UP",     color: "#72d5d4" }
+    ].filter((c) => c.always || sum[c.key] > 0);
+
+    const pct = (n, total) => (total > 0 ? ((n / total) * 100).toFixed(1) : "0.0");
+    const fmtCell = (n, total) =>
+      n === 0
+        ? '<span class="summary-zero">0</span>'
+        : `${n} <small class="summary-pct">(${pct(n, total)}%)</small>`;
+
+    // 1. サマリー表を描画
+    const thead = document.getElementById("{{ uid }}Head");
+    const tbody = document.getElementById("{{ uid }}Body");
+    const tfoot = document.getElementById("{{ uid }}Foot");
+
+    thead.innerHTML = `
+      <tr>
+        <th>難易度</th>
+        <th>総数</th>
+        ${statusCols.map((c) => `<th>${c.label}</th>`).join("")}
+        <th>達成率</th>
+      </tr>
+    `;
+
+    tbody.innerHTML = active.map((b) => {
+      const solved = b.s4 + b.s3 + b.s2 + b.s1 + b.up;
+      return `
+        <tr>
+          <td><span class="diff-badge ${b.cls}">${b.label}</span></td>
+          <td>${b.total}</td>
+          ${statusCols.map((c) => `<td>${fmtCell(b[c.key], b.total)}</td>`).join("")}
+          <td><strong>${solved}/${b.total}</strong> <small class="summary-pct">(${pct(solved, b.total)}%)</small></td>
+        </tr>
+      `;
+    }).join("");
+
+    const totalSolved = sum.s4 + sum.s3 + sum.s2 + sum.s1 + sum.up;
+    tfoot.innerHTML = `
+      <tr class="summary-total">
+        <td>合計</td>
+        <td>${sum.total}</td>
+        ${statusCols.map((c) => `<td>${fmtCell(sum[c.key], sum.total)}</td>`).join("")}
+        <td><strong>${totalSolved}/${sum.total}</strong> <small class="summary-pct">(${pct(totalSolved, sum.total)}%)</small></td>
+      </tr>
+    `;
+
+    // 2. 積み上げ棒グラフを描画
+    const datasets = statusCols.map((c) => ({
+      label: c.label,
+      data: active.map((b) => b[c.key]),
+      backgroundColor: c.color
+    }));
+
+    if (sum.s0 > 0) {
+      datasets.push({
+        label: "未解答 / WA",
+        data: active.map((b) => b.s0),
+        backgroundColor: "#f3dce3"
+      });
+    }
+
+    new Chart(document.getElementById("{{ uid }}Chart"), {
+      type: "bar",
+      data: {
+        labels: active.map((b) => b.label),
+        datasets: datasets
+      },
+      options: {
+        responsive: true,
+        plugins: {
+          title: { display: true, text: titleText },
+          legend: { position: "bottom" },
+          tooltip: {
+            callbacks: {
+              label: (context) => {
+                const total = active[context.dataIndex].total;
+                const val = context.parsed.y;
+                return `${context.dataset.label}: ${val}問 (${pct(val, total)}%)`;
+              }
+            }
+          }
+        },
+        scales: {
+          x: { stacked: true },
+          y: { stacked: true, beginAtZero: true }
+        }
+      }
+    });
+  })();
+</script>

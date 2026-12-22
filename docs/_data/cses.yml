@@ -15,5 +15,8 @@
   }
 - { id: "1651", name: "Range Update Queries", tags: ["セグ木"], status: 4 }
 - { id: "1734", name: "Distinct Values Queries", tags: ["セグ木"], status: 4 }
+- { id: "1694", name: "Download Speed", tags: ["最大流"], status: 4 }
+- { id: "1695", name: "Police Chase", tags: ["最小カット"], status: 4 }
+- { id: "1696", name: "School Dance", tags: ["二部マッチング"], status: 4 }
 - { id: "2113", name: "Signal Processing", tags: ["FFT"], status: 4 }
 - { id: "3163", name: "Range Interval Queries", tags: ["セグ木"], status: 3 }

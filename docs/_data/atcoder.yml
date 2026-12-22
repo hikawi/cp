@@ -427,6 +427,13 @@ abc:
   - { id: "abc247a", name: "Move Right", tags: ["実装"], status: 4, diff: 14 }
   - { id: "abc248b", name: "Slimes", tags: ["実装"], status: 4, diff: 41 }
   - { id: "abc248c", name: "Dice Sum", tags: ["2DDP"], status: 4, diff: 787 }
+  - {
+      id: "abc248d",
+      name: "Range Count Query",
+      tags: ["実装"],
+      status: 4,
+      diff: 793,
+    }
   - { id: "abc249a", name: "Jogging", tags: ["実装"], status: 4, diff: 103 }
   - {
       id: "abc249b",
@@ -1150,7 +1157,21 @@ abc:
   - { id: "abc336a", name: "Long Loong", tags: ["実装"], status: 4, diff: 6 }
   - { id: "abc336c", name: "Even Digits", tags: ["数学"], status: 4, diff: 343 }
   - { id: "abc337e", name: "Bad Juice", tags: ["考察"], status: 2, diff: 1155 }
+  - {
+      id: "abc338f",
+      name: "Negative Traveling Salesman",
+      tags: [""],
+      status: 0,
+      diff: 1835,
+    }
   - { id: "abc339c", name: "Perfect Bus", tags: ["考察"], status: 4, diff: 174 }
+  - {
+      id: "abc339e",
+      name: "Smooth Subsequence",
+      tags: ["セグ木"],
+      status: 4,
+      diff: 1109,
+    }
   - {
       id: "abc340c",
       name: "Divide and Divide",
@@ -1239,6 +1260,13 @@ abc:
       diff: 795,
     }
   - {
+      id: "abc354a",
+      name: "Exponential Plant",
+      tags: ["実装"],
+      status: 4,
+      diff: 21,
+    }
+  - {
       id: "abc355d",
       name: "Intersecting Intervals",
       tags: ["考察"],
@@ -1304,6 +1332,7 @@ abc:
       status: 2,
       diff: 342,
     }
+  - { id: "abc362c", name: "Sum = 0", tags: ["貪欲法"], status: 4, diff: 521 }
   - { id: "abc363a", name: "Piling Up", tags: ["実装"], status: 4, diff: 11 }
   - {
       id: "abc363c",
@@ -1841,6 +1870,13 @@ abc:
       diff: 25,
     }
   - {
+      id: "abc426c",
+      name: "Upgrade Required",
+      tags: ["実装"],
+      status: 458,
+      diff: 25,
+    }
+  - {
       id: "abc426f",
       name: "Clearance",
       tags: ["セグメント木"],
@@ -2069,6 +2105,7 @@ abc:
       status: 4,
       diff: 187,
     }
+  - { id: "abc456a", name: "Dice", tags: ["実装"], status: 4, diff: 14 }
   - { id: "abc456b", name: "456", tags: ["全探索"], status: 4, diff: 96 }
   - {
       id: "abc457c",

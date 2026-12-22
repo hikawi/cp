@@ -16,6 +16,8 @@ title: 典型90
 - 6⭐️: 1600~1999rate (青色、普通のABCにTop1000に出るのが多くなる)
 - 7⭐️: \>2000rate (黄色、ARCに気軽に参加できる)
 
+{% include star-summary.html data=site.data.typical90 title="典型90 難易度別" %}
+
 ## 問題表
 
 {% include typ90-table.html %}

@@ -1,0 +1,139 @@
+{%- assign uid = include.id | default: "starSummary" -%}
+<div class="star-summary-wrap">
+  <div class="chart-card">
+    <canvas id="{{ uid }}Chart"></canvas>
+  </div>
+
+  <div class="table-wrap">
+    <table class="summary-table" markdown="0">
+      <thead>
+        <tr>
+          <th>難易度</th>
+          <th>総数</th>
+          <th>自力AC</th>
+          <th>ヒント</th>
+          <th>解説AC</th>
+          <th>解答見</th>
+          <th>達成率</th>
+        </tr>
+      </thead>
+      <tbody id="{{ uid }}Body"></tbody>
+      <tfoot id="{{ uid }}Foot"></tfoot>
+    </table>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+  (function () {
+    const problems = {{ include.data | jsonify }} || [];
+    const titleText = {{ include.title | default: "難易度別 達成状況" | jsonify }};
+
+    // 星ごとに集計（データに存在する星だけ自動で拾う）
+    const byStar = {};
+    problems.forEach((p) => {
+      const d = Number(p.diff);
+      if (!d || Number.isNaN(d)) return;
+
+      if (!byStar[d]) {
+        byStar[d] = { total: 0, s4: 0, s3: 0, s2: 0, s1: 0, s0: 0 };
+      }
+      const row = byStar[d];
+      row.total++;
+
+      const st = String(p.status ?? "").trim();
+      if (st === "4" || st === "AC") row.s4++;
+      else if (st === "3") row.s3++;
+      else if (st === "2") row.s2++;
+      else if (st === "1") row.s1++;
+      else row.s0++;
+    });
+
+    const stars = Object.keys(byStar).map(Number).sort((a, b) => a - b);
+    const pct = (n, total) => (total > 0 ? ((n / total) * 100).toFixed(1) : "0.0");
+
+    // セル描画用ヘルパー（個数 + 割合）
+    const fmtCell = (n, total) => {
+      if (n === 0) return '<span class="summary-zero">0</span>';
+      return `${n} <small class="summary-pct">(${pct(n, total)}%)</small>`;
+    };
+
+    // 1. サマリー表を描画
+    const tbody = document.getElementById("{{ uid }}Body");
+    const tfoot = document.getElementById("{{ uid }}Foot");
+    const sum = { total: 0, s4: 0, s3: 0, s2: 0, s1: 0, s0: 0 };
+
+    stars.forEach((star) => {
+      const r = byStar[star];
+      const solved = r.s4 + r.s3 + r.s2 + r.s1;
+      sum.total += r.total;
+      sum.s4 += r.s4;
+      sum.s3 += r.s3;
+      sum.s2 += r.s2;
+      sum.s1 += r.s1;
+      sum.s0 += r.s0;
+
+      const tr = document.createElement("tr");
+      tr.innerHTML = `
+        <td><span class="diff-badge star-${star}">★${star}</span></td>
+        <td>${r.total}</td>
+        <td>${fmtCell(r.s4, r.total)}</td>
+        <td>${fmtCell(r.s3, r.total)}</td>
+        <td>${fmtCell(r.s2, r.total)}</td>
+        <td>${fmtCell(r.s1, r.total)}</td>
+        <td><strong>${solved}/${r.total}</strong> <small class="summary-pct">(${pct(solved, r.total)}%)</small></td>
+      `;
+      tbody.appendChild(tr);
+    });
+
+    const totalSolved = sum.s4 + sum.s3 + sum.s2 + sum.s1;
+    tfoot.innerHTML = `
+      <tr class="summary-total">
+        <td>合計</td>
+        <td>${sum.total}</td>
+        <td>${fmtCell(sum.s4, sum.total)}</td>
+        <td>${fmtCell(sum.s3, sum.total)}</td>
+        <td>${fmtCell(sum.s2, sum.total)}</td>
+        <td>${fmtCell(sum.s1, sum.total)}</td>
+        <td><strong>${totalSolved}/${sum.total}</strong> <small class="summary-pct">(${pct(totalSolved, sum.total)}%)</small></td>
+      </tr>
+    `;
+
+    // 2. 積み上げ棒グラフを描画
+    const ctx = document.getElementById("{{ uid }}Chart");
+    new Chart(ctx, {
+      type: "bar",
+      data: {
+        labels: stars.map((s) => `★${s}`),
+        datasets: [
+          { label: "自力AC",   data: stars.map((s) => byStar[s].s4), backgroundColor: "#22c55e" },
+          { label: "ヒントAC", data: stars.map((s) => byStar[s].s3), backgroundColor: "#3b82f6" },
+          { label: "解説AC",   data: stars.map((s) => byStar[s].s2), backgroundColor: "#f59e0b" },
+          { label: "解答見",   data: stars.map((s) => byStar[s].s1), backgroundColor: "#a855f7" },
+          { label: "未解答",   data: stars.map((s) => byStar[s].s0), backgroundColor: "#f3dce3" }
+        ]
+      },
+      options: {
+        responsive: true,
+        plugins: {
+          title: { display: true, text: titleText },
+          legend: { position: "bottom" },
+          tooltip: {
+            callbacks: {
+              label: (context) => {
+                const star = stars[context.dataIndex];
+                const total = byStar[star].total;
+                const val = context.parsed.y;
+                return `${context.dataset.label}: ${val}問 (${pct(val, total)}%)`;
+              }
+            }
+          }
+        },
+        scales: {
+          x: { stacked: true },
+          y: { stacked: true, beginAtZero: true, ticks: { stepSize: 1 } }
+        }
+      }
+    });
+  })();
+</script>

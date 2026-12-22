@@ -18,6 +18,10 @@ title: AtCoder問題一覧
 
 自分用にたやすく探索できるように、解けるか解けなかったかの問題を表にします。コンテストで探索もできて、種類でもできるようにしたいです。
 
+## サマリー
+
+{% include diff-summary.html data=site.data.atcoder title="AtCoder 難易度帯別" %}
+
 ## ABC
 
 {% include problem-table.html problems=site.data.atcoder.abc %}

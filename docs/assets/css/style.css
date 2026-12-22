@@ -537,3 +537,52 @@ pre code .highlight {
   color: #a6e22e;
   font-weight: bold;
 }
+
+.content mjx-container[display="true"],
+.content .MathJax_Display,
+.content .MJXc-display {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  padding: 0.4rem 0; /* 分数や累乗の上下が切れるのを防ぐ */
+}
+
+/* =========================================
+   Star Summary & Chart
+   ========================================= */
+.star-summary-wrap {
+  margin: 1.5rem 0;
+}
+
+.chart-card {
+  background: var(--bg);
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.summary-table {
+  font-variant-numeric: tabular-nums;
+}
+
+.summary-table td:nth-child(2) {
+  white-space: nowrap;
+  min-width: auto;
+}
+
+.summary-pct {
+  color: var(--text-muted);
+  font-size: 0.82em;
+}
+
+.summary-zero {
+  color: #c4bec9;
+}
+
+.summary-total td {
+  background: var(--secondary-soft) !important;
+  font-weight: 700;
+  border-top: 2px solid var(--secondary);
+}
