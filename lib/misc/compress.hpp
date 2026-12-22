@@ -1,7 +1,7 @@
 #pragma once
 
-#include <algorithm>
-#include <vector>
+#include "base.hpp"
+
 namespace skr {
 
 // Coordinates Compression
@@ -20,7 +20,7 @@ struct coordcompress {
   ll id(ll u) {
     if (!built)
       build();
-    return std::lower_bound(v.begin(), v.end(), u) - v.begin();
+    return lower_bound(v.begin(), v.end(), u) - v.begin();
   }
   ll val(ll i) {
     if (!built)
@@ -39,8 +39,7 @@ private:
 
   void build() {
     built = 1;
-    std::sort(v.begin(), v.end());
-    v.erase(std::unique(v.begin(), v.end()), v.end());
+    UNIQUE(v);
   }
 };
 

@@ -16,3 +16,4 @@
 - { id: "1651", name: "Range Update Queries", tags: ["セグ木"], status: 4 }
 - { id: "1734", name: "Distinct Values Queries", tags: ["セグ木"], status: 4 }
 - { id: "2113", name: "Signal Processing", tags: ["FFT"], status: 4 }
+- { id: "3163", name: "Range Interval Queries", tags: ["セグ木"], status: 3 }
