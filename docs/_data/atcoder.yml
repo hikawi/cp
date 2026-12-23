@@ -267,6 +267,13 @@ abc:
   - { id: "abc226e", name: "Just one", tags: [], status: "", diff: 1327 }
   - { id: "abc227a", name: "Last Card", tags: ["実装"], status: 4, diff: 21 }
   - {
+      id: "abc227b",
+      name: "KEYENCE building",
+      tags: ["実装"],
+      status: 4,
+      diff: 123,
+    }
+  - {
       id: "abc227c",
       name: "ABC conjecture",
       tags: ["全探索"],
@@ -383,6 +390,7 @@ abc:
       diff: 570,
     }
   - { id: "abc241b", name: "Pasta", tags: ["連想配列"], status: 4, diff: 42 }
+  - { id: "abc241c", name: "Connect 6", tags: ["全探索"], status: 4, diff: 664 }
   - {
       id: "abc241d",
       name: "Sequence Query",
@@ -941,6 +949,7 @@ abc:
       diff: 67,
     }
   - { id: "abc312a", name: "Chord", tags: ["実装"], status: 4, diff: 12 }
+  - { id: "abc313a", name: "To Be Saikyo", tags: ["実装"], status: 4, diff: 40 }
   - {
       id: "abc313b",
       name: "Who is Saikyo?",
@@ -970,6 +979,7 @@ abc:
       status: 4,
       diff: 12,
     }
+  - { id: "abc315c", name: "Flavors", tags: ["貪欲法"], status: 4, diff: 321 }
   - {
       id: "abc317c",
       name: "Remembering the Days",
@@ -1230,6 +1240,7 @@ abc:
       status: 2,
       diff: 1166,
     }
+  - { id: "abc348a", name: "Penalty Kick", tags: ["実装"], status: 4, diff: 10 }
   - {
       id: "abc348c",
       name: "Colorful Beans",
@@ -1280,6 +1291,13 @@ abc:
       tags: ["実装"],
       status: 4,
       diff: 21,
+    }
+  - {
+      id: "abc354f",
+      name: "Useless for LIS",
+      tags: [""],
+      status: 0,
+      diff: 1639,
     }
   - {
       id: "abc355d",
@@ -1506,6 +1524,7 @@ abc:
       status: 2,
       diff: 52,
     }
+  - { id: "abc381d", name: "1122 Substring", tags: [""], status: 0, diff: 921 }
   - {
       id: "abc381e",
       name: "11/22 Subsequence",
@@ -1816,6 +1835,13 @@ abc:
       diff: 246,
     }
   - { id: "abc418a", name: "I'm a teapot", tags: ["実装"], status: 4, diff: 12 }
+  - {
+      id: "abc418b",
+      name: "You're a teapot",
+      tags: ["実装"],
+      status: 4,
+      diff: 123,
+    }
   - {
       id: "abc419a",
       name: "AtCoder Language",
@@ -2575,7 +2601,7 @@ abc:
       id: "abc485e",
       name: "Colorful Route",
       tags: ["幅優先探索"],
-      status: 3,
+      status: 4,
       diff: 1240,
     }
   - {
