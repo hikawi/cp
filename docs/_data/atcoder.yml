@@ -1,6 +1,6 @@
 abc:
   - { id: "abc023b", name: "手芸王", tags: ["実装"], status: 2, diff: 570 }
-  - { id: "abc029d", name: "1", tags: ["考察"], status: "WA", diff: 1393 }
+  - { id: "abc029d", name: "1", tags: ["考察"], status: "", diff: 1393 }
   - {
       id: "abc038c",
       name: "単調増加",
@@ -44,6 +44,13 @@ abc:
       tags: ["行列"],
       status: 2,
       diff: 407,
+    }
+  - {
+      id: "abc125d",
+      name: "Flipping Signs",
+      tags: ["考察"],
+      status: 4,
+      diff: 833,
     }
   - {
       id: "abc129c",
@@ -116,6 +123,7 @@ abc:
       status: 2,
       diff: 1224,
     }
+  - { id: "abc204d", name: "Cooking", tags: ["ビットDP"], status: 3, diff: 832 }
   - {
       id: "abc212b",
       name: "Weak Password",
@@ -214,6 +222,13 @@ abc:
       diff: 664,
     }
   - { id: "abc221b", name: "typo", tags: ["全探索"], status: 4, diff: 58 }
+  - {
+      id: "abc221d",
+      name: "Online games",
+      tags: ["考察"],
+      status: 4,
+      diff: 832,
+    }
   - {
       id: "abc224a",
       name: "Tires",

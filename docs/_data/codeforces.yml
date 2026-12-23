@@ -567,3 +567,40 @@
     status: 2,
     diff: 1509,
   }
+- { id: "2304A", name: "Tired Knights", tags: ["考察"], status: 4, diff: 317 }
+- {
+    id: "2304B",
+    name: "The Last Piece",
+    tags: ["貪欲法"],
+    status: 4,
+    diff: 482,
+  }
+- {
+    id: "2304C",
+    name: "Minimum Difference",
+    tags: ["貪欲法"],
+    status: 4,
+    diff: 794,
+  }
+- { id: "2304D", name: "Ooowl", tags: ["貪欲法"], status: 4, diff: 1071 }
+- {
+    id: "2304E",
+    name: "One Step Shuffle",
+    tags: ["2DDP"],
+    status: 4,
+    diff: 1330,
+  }
+- {
+    id: "2304F1",
+    name: "Monkey on Trees (Easy Version)",
+    tags: ["セグ木"],
+    status: 3,
+    diff: 1425,
+  }
+- {
+    id: "2304G1",
+    name: "Second Derivative (Permutation, Small Constraints)",
+    tags: ["全探索"],
+    status: 0,
+    diff: 1885,
+  }
