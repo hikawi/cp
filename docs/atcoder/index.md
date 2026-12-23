@@ -10,7 +10,7 @@ title: AtCoder問題一覧
 - [ARC](#arc)
 - [AGC](#agc)
 - [AWC](#awc)
-- [EDPC](#educational-dp-contest)
+- [AtCoder Typical Contest](#atcoder-typical-contest)
 - [Tessoku](#鉄則)
 - [Tenkei90](#典型90)
 - [ACL](#acl)
@@ -38,9 +38,9 @@ title: AtCoder問題一覧
 
 {% include problem-table.html problems=site.data.atcoder.awc hide_diff=true %}
 
-## Educational DP Contest
+## AtCoder Typical Contest
 
-[EDPC](./edpc)
+[ATC](./atc)
 
 ## 鉄則
 

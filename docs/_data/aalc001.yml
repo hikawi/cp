@@ -1,0 +1,25 @@
+- {
+    id: "A",
+    name: "セグメント木",
+    tags: ["セグ木"],
+    status: 4,
+    novisteps: "1Q",
+  }
+- {
+    id: "B",
+    name: "遅延セグメント木",
+    tags: ["遅延セグ木"],
+    status: 4,
+    novisteps: "1D",
+  }
+- {
+    id: "C",
+    name: "セグメント木上の二分探索",
+    tags: ["セグ木"],
+    status: 4,
+    novisteps: "1D",
+  }
+- { id: "D", name: "転倒数", tags: ["セグ木"], status: 4, novisteps: "1D" }
+- { id: "E", name: "RGB", tags: ["セグ木"], status: 4, novisteps: "2D" }
+- { id: "F", name: "連", tags: ["セグ木"], status: 4, novisteps: "2D" }
+- { id: "G", name: "k乗和", tags: ["遅延セグ木"], status: 4, novisteps: "2D" }

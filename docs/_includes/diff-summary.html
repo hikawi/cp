@@ -42,7 +42,34 @@
       { label: "赤 (2400~)", cls: "cf-red",    min: 2400, max: Infinity }
     ];
 
-    const baseBuckets = diffType === "cf" ? cfBuckets : acBuckets;
+    const noviBuckets = [
+      { label: "11Q", cls: "ac-gray" },
+      { label: "10Q", cls: "ac-gray" },
+      { label: "9Q",  cls: "ac-gray" },
+      { label: "8Q",  cls: "ac-gray" },
+      { label: "7Q",  cls: "ac-gray" },
+      { label: "6Q",  cls: "ac-gray" },
+      { label: "5Q",  cls: "ac-gray" },
+      { label: "4Q",  cls: "ac-gray" },
+      { label: "3Q",  cls: "ac-brown" },
+      { label: "2Q",  cls: "ac-green" },
+      { label: "1Q",  cls: "ac-green" },
+      { label: "1D",  cls: "ac-cyan" },
+      { label: "2D",  cls: "ac-blue" },
+      { label: "3D",  cls: "ac-yellow" },
+      { label: "4D",  cls: "ac-orange" },
+      { label: "5D",  cls: "ac-red" },
+      { label: "6D",  cls: "ac-red" },
+      { label: "7D",  cls: "ac-red" }
+    ];
+
+    const baseBuckets =
+      diffType === "cf"
+        ? cfBuckets
+        : diffType === "novisteps"
+          ? noviBuckets
+          : acBuckets;
+
     const buckets = [
       ...baseBuckets.map((b) => ({ ...b, total: 0, s4: 0, s3: 0, s2: 0, s1: 0, up: 0, s0: 0 })),
       { label: "不明", cls: "ac-gray", isUnknown: true, total: 0, s4: 0, s3: 0, s2: 0, s1: 0, up: 0, s0: 0 }
@@ -51,12 +78,17 @@
     const sum = { total: 0, s4: 0, s3: 0, s2: 0, s1: 0, up: 0, s0: 0 };
 
     problems.forEach((p) => {
-      const d = Number(p.diff);
       let target;
-      if (p.diff != null && p.diff !== "" && p.diff !== "-" && !Number.isNaN(d)) {
-        target = buckets.find((b) => !b.isUnknown && d >= b.min && d <= b.max);
+      if (diffType === "novisteps") {
+        const g = String(p.novisteps ?? p.diff ?? "").trim().toUpperCase();
+        target = buckets.find((b) => !b.isUnknown && b.label === g) || buckets[buckets.length - 1];
       } else {
-        target = buckets[buckets.length - 1];
+        const d = Number(p.diff);
+        if (p.diff != null && p.diff !== "" && p.diff !== "-" && !Number.isNaN(d)) {
+          target = buckets.find((b) => !b.isUnknown && d >= b.min && d <= b.max) || buckets[buckets.length - 1];
+        } else {
+          target = buckets[buckets.length - 1];
+        }
       }
 
       target.total++;

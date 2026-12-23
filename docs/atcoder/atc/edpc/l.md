@@ -1,10 +1,9 @@
 ---
 title: "Deque"
-difficulty: 800
 techniques: [DP]
 ---
 
-[< 戻る](../)
+[< 戻る](../../)
 
 # L - Deque (1Q)
 

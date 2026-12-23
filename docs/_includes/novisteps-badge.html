@@ -1,0 +1,12 @@
+{%- assign g = include.grade | append: "" | strip | upcase -%} {%- if g != ""
+and g != "-" -%} {%- case g -%} {%- when "11Q", "10Q", "9Q", "8Q", "7Q", "6Q",
+"5Q", "4Q" -%} {%- assign color = "gray" -%} {%- when "3Q" -%} {%- assign color
+= "brown" -%} {%- when "2Q", "1Q" -%} {%- assign color = "green" -%} {%- when
+"1D" -%} {%- assign color = "cyan" -%} {%- when "2D" -%} {%- assign color =
+"blue" -%} {%- when "3D" -%} {%- assign color = "yellow" -%} {%- when "4D" -%}
+{%- assign color = "orange" -%} {%- when "5D", "6D", "7D" -%} {%- assign color =
+"red" -%} {%- else -%} {%- assign color = "gray" -%} {%- endcase -%}
+<span class="diff-badge ac-{{ color }} ns-badge">{{ g }}</span>
+{%- else -%}
+<span class="diff-badge">-</span>
+{%- endif -%}

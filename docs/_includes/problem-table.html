@@ -43,8 +43,15 @@
       <td>
         {%- if include.diff_type == "cf" -%}
           {% include cf-diff-badge.html diff=p.diff %}
+        {%- elsif include.diff_type == "novisteps" -%}
+          {% include novisteps-badge.html grade=p.diff %}
         {%- else -%}
-          {% include diff-badge.html diff=p.diff %}
+          {%- if p.diff and p.diff != "" -%}
+            {% include diff-badge.html diff=p.diff %}
+          {%- endif -%}
+          {%- if p.novisteps and p.novisteps != "" -%}
+            {% include novisteps-badge.html grade=p.novisteps %}
+          {%- endif -%}
         {%- endif -%}
       </td>
       {% endunless %}

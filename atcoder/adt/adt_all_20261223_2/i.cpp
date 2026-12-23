@@ -4,8 +4,6 @@
 #include "base.hpp"
 #include "ds/segtree.hpp"
 #include "misc/compress.hpp"
-#include "misc/debug.hpp"
-#include "misc/utils.hpp"
 
 void solve() {
   ll n;
@@ -19,50 +17,41 @@ void solve() {
   FOR(i, n) R[i] = cc.id(A[i]);
 
   auto op = [&](ll a, ll b) { return max(a, b); };
-  auto e = [&]() { return 0ll; };
+  auto e = [&]() { return 0; };
+  skr::segtree<ll, op, e> segl(cc.size() + 1), segr(cc.size() + 1);
 
-  vi dp(n);
-  skr::segtree<ll, op, e> seg(cc.size());
-  ll lis = 0;
+  // lis ends at
+  vi left(n);
   FOR(i, n) {
-    ll r = R[i];
-    ll best = r ? seg.prod(0, r) : 0;
-    ll v = seg.get(r);
-    ll nx = max(v, best + 1);
-    seg.set(r, nx);
-    dp[i] = nx;
-    chmax(lis, nx);
+    ll a = 1;
+    if (R[i])
+      a = segl.prod(0, R[i]) + 1;
+    ll v = segl.get(R[i]);
+    segl.set(R[i], max(a, v));
+    left[i] = max(a, v);
   }
 
-  set<int> V;
-  deque<int> Q;
+  // lis starts at
+  vi right(n);
+  FOR_R(i, n) {
+    ll a = segr.prod(R[i] + 1, cc.size() + 1) + 1;
+    ll v = segr.get(R[i]);
+    segr.set(R[i], max(a, v));
+    right[i] = max(a, v);
+  }
 
-  vc<vi> pred(lis + 1);
+  auto lis = MAX(left);
+
+  vi ans;
   FOR(i, n) {
-    pred[dp[i]].push_back(i);
-    if (dp[i] == lis) {
-      V.insert(i);
-      Q.push_back(i);
-    }
+    if (left[i] + right[i] - 1 == lis)
+      ans.push_back(i);
   }
 
-  while (!Q.empty()) {
-    auto idx = POP(Q);
-    for (auto v : pred[dp[idx] - 1]) {
-      if (v < idx && A[v] < A[idx] && !V.count(v)) {
-        V.insert(v);
-        Q.push_back(v);
-      }
-    }
-  }
-
-  cout << len(V) << el;
-  for (auto v : V)
-    cout << v + 1 << " ";
+  cout << len(ans) << el;
+  for (auto a : ans)
+    cout << a + 1 << " ";
   cout << el;
-
-  dbg(pred);
-  dbg(V);
 }
 
 int main() {

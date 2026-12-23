@@ -29,6 +29,26 @@ title: 競プロメモ
 {% endfor %}
 {% endif %}
 
+{% if site.data.edpc %}
+{% assign ac_total = ac_total | plus: site.data.edpc.size %}
+{% for p in site.data.edpc %}
+    {% assign st = p.status | append: "" | strip %}
+    {% if st == "1" or st == "2" or st == "3" or st == "4" %}
+      {% assign ac_solved = ac_solved | plus: 1 %}
+    {% endif %}
+{% endfor %}
+{% endif %}
+
+{% if site.data.aalc001 %}
+{% assign ac_total = ac_total | plus: site.data.aalc001.size %}
+{% for p in site.data.aalc001 %}
+    {% assign st = p.status | append: "" | strip %}
+    {% if st == "1" or st == "2" or st == "3" or st == "4" %}
+      {% assign ac_solved = ac_solved | plus: 1 %}
+    {% endif %}
+{% endfor %}
+{% endif %}
+
 {%- comment -%} === Codeforces === {%- endcomment -%}
 {% assign cf_total = 0 %}
 {% assign cf_solved = 0 %}

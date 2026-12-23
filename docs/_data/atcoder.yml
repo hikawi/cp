@@ -1295,8 +1295,8 @@ abc:
   - {
       id: "abc354f",
       name: "Useless for LIS",
-      tags: [""],
-      status: 0,
+      tags: ["セグ木・1DDP"],
+      status: 3,
       diff: 1639,
     }
   - {
@@ -1524,7 +1524,13 @@ abc:
       status: 2,
       diff: 52,
     }
-  - { id: "abc381d", name: "1122 Substring", tags: [""], status: 0, diff: 921 }
+  - {
+      id: "abc381d",
+      name: "1122 Substring",
+      tags: ["尺取り法"],
+      status: 2,
+      diff: 921,
+    }
   - {
       id: "abc381e",
       name: "11/22 Subsequence",

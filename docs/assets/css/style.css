@@ -586,3 +586,7 @@ pre code .highlight {
   font-weight: 700;
   border-top: 2px solid var(--secondary);
 }
+
+.diff-badge + .ns-badge {
+  margin-left: 0.25rem;
+}
