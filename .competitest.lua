@@ -37,6 +37,7 @@ local atcoder_rules = {
 	{ pat = "^dp$", dir = "atc/dp" },
 	{ pat = "^aalc001$", dir = "atc/aalc001" },
 	{ pat = "^aalc002$", dir = "atc/aalc002" },
+	{ pat = "^xmascon%d+$", dir = "other", nested = true, renshu = true },
 	{ pat = "^tessoku", dir = "tessoku", name = upper },
 	{ pat = "^typical90$", dir = "typical90", name = typical90 },
 }

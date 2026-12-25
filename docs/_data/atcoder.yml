@@ -352,6 +352,7 @@ abc:
       status: 4,
       diff: 29,
     }
+  - { id: "abc236c", name: "Route Map", tags: ["実装"], status: 4, diff: 80 }
   - {
       id: "abc237b",
       name: "Matrix Transposition",
@@ -534,6 +535,13 @@ abc:
     }
   - { id: "abc257b", name: "1D Pawn", tags: ["連想配列"], status: 4, diff: 91 }
   - {
+      id: "abc259a",
+      name: "Growth Record",
+      tags: ["実装"],
+      status: 4,
+      diff: 34,
+    }
+  - {
       id: "abc260a",
       name: "A Unique Letter",
       tags: ["実装"],
@@ -651,6 +659,13 @@ abc:
       tags: ["再帰"],
       status: 4,
       diff: 606,
+    }
+  - {
+      id: "abc276c",
+      name: "Previous Permutation",
+      tags: ["実装"],
+      status: 4,
+      diff: 389,
     }
   - { id: "abc277a", name: "^{-1}", tags: ["実装"], status: 4, diff: 11 }
   - {
@@ -1214,6 +1229,13 @@ abc:
     }
   - { id: "abc342a", name: "Yay!", tags: ["実装"], status: 4, diff: 31 }
   - {
+      id: "abc342e",
+      name: "Last Train",
+      tags: ["最短経路"],
+      status: 4,
+      diff: 1476,
+    }
+  - {
       id: "abc343f",
       name: "Second Largest Query",
       tags: ["セグ木"],
@@ -1629,6 +1651,13 @@ abc:
       diff: 253,
     }
   - {
+      id: "abc395a",
+      name: "Strictly Increasing?",
+      tags: ["実装"],
+      status: 4,
+      diff: 14,
+    }
+  - {
       id: "abc395c",
       name: "Shortest Duplicate Array",
       tags: ["全探索"],
@@ -2031,6 +2060,13 @@ abc:
     }
   - { id: "abc436c", name: "2x2 Placing", tags: ["実装"], status: 4, diff: 248 }
   - {
+      id: "abc437c",
+      name: "Reindeer and Sleigh 2",
+      tags: ["貪欲法"],
+      status: 2,
+      diff: 489,
+    }
+  - {
       id: "abc437f",
       name: "Manhattan Christmas Tree 2",
       tags: ["セグ木"],
@@ -2039,6 +2075,7 @@ abc:
     }
   - { id: "abc438c", name: "1D puyopuyo", tags: ["配列"], status: 4, diff: 368 }
   - { id: "abc438d", name: "Tail of Snake", tags: [], status: "", diff: 652 }
+  - { id: "abc438a", name: "2^n - 2*n", tags: ["実装"], status: 4, diff: 8 }
   - { id: "abc440b", name: "Trifecta", tags: ["配列"], status: 4, diff: 27 }
   - {
       id: "abc440c",
@@ -2083,6 +2120,7 @@ abc:
       status: 4,
       diff: 404,
     }
+  - { id: "abc446b", name: "Greedy Draft", tags: ["実装"], status: 4, diff: 59 }
   - { id: "abc447a", name: "Seats 2", tags: ["実装"], status: 4, diff: 15 }
   - {
       id: "abc447c",
@@ -2162,6 +2200,13 @@ abc:
       diff: 230,
     }
   - { id: "abc458a", name: "Chompers", tags: ["実装"], status: 4, diff: 15 }
+  - {
+      id: "abc458b",
+      name: "Count Adjacent Cells",
+      tags: ["実装"],
+      status: 4,
+      diff: 55,
+    }
   - {
       id: "abc459a",
       name: "Hell, World!",
@@ -2264,7 +2309,7 @@ abc:
       id: "abc469d",
       name: "The Big Two",
       tags: ["考察"],
-      status: 2,
+      status: 4,
       diff: 1102,
     }
   - { id: "abc470a", name: "Fizz", tags: ["実装"], status: 4, diff: 12 }
@@ -2477,7 +2522,7 @@ abc:
       id: "abc481e",
       name: "Most Brilliant Starry Sky",
       tags: ["尺取り法"],
-      status: 2,
+      status: 4,
       diff: 1326,
     }
   - {

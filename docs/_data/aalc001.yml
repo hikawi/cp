@@ -23,3 +23,10 @@
 - { id: "E", name: "RGB", tags: ["セグ木"], status: 4, novisteps: "2D" }
 - { id: "F", name: "連", tags: ["セグ木"], status: 4, novisteps: "2D" }
 - { id: "G", name: "k乗和", tags: ["遅延セグ木"], status: 4, novisteps: "2D" }
+- {
+    id: "H",
+    name: "加算とmodulo演算",
+    tags: ["セグ木"],
+    status: 4,
+    novisteps: "2D",
+  }
