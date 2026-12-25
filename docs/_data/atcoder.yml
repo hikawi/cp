@@ -32,6 +32,13 @@ abc:
       diff: 407,
     }
   - {
+      id: "abc085d",
+      name: "Katana Thrower",
+      tags: ["貪欲法"],
+      status: 4,
+      diff: 954,
+    }
+  - {
       id: "abc094c",
       name: "Many Medians",
       tags: ["配列", "連想配列"],
@@ -46,11 +53,25 @@ abc:
       diff: 407,
     }
   - {
+      id: "abc119d",
+      name: "Lazy Faith",
+      tags: ["考察", "二分探索"],
+      status: 4,
+      diff: 1346,
+    }
+  - {
       id: "abc125d",
       name: "Flipping Signs",
       tags: ["考察"],
       status: 4,
       diff: 833,
+    }
+  - {
+      id: "abc126e",
+      name: "1 or 2",
+      tags: ["UnionFind"],
+      status: 4,
+      diff: 1340,
     }
   - {
       id: "abc129c",
@@ -95,6 +116,7 @@ abc:
       status: 2,
       diff: 1193,
     }
+  - { id: "abc182c", name: "To 3", tags: ["考察"], status: 4, diff: 292 }
   - {
       id: "abc189c",
       name: "Mandarin Orange",
@@ -2433,6 +2455,13 @@ abc:
       diff: 729,
     }
   - {
+      id: "abc478e",
+      name: "lt and le",
+      tags: ["グラフ"],
+      status: 4,
+      diff: 1376,
+    }
+  - {
       id: "abc479a",
       name: "Odd Index Sum",
       tags: ["実装"],
@@ -2769,6 +2798,7 @@ arc:
       status: 4,
       diff: 1089,
     }
+  - { id: "arc073a", name: "Sentou", tags: ["貪欲法"], status: 4, diff: 512 }
   - { id: "arc085a", name: "HSI", tags: ["考察"], status: 2, diff: 752 }
   - {
       id: "arc111b",
@@ -2808,6 +2838,14 @@ others:
       status: 4,
       diff: 568,
     }
+  - {
+      id: "code_festival_2017_qualc_c",
+      name: "Inserting 'x'",
+      tags: ["尺取り法"],
+      status: 4,
+      diff: 975,
+    }
+  - { id: "cf17_final_a", name: "AKIBA", tags: ["実装"], status: 2, diff: 439 }
   - {
       id: "diverta2019_b",
       name: "RGB Boxes",
