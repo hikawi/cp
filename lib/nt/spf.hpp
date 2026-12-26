@@ -23,6 +23,26 @@ struct spf {
     }
     return ans;
   }
+  vi factorizeany(ll v) const {
+    vi ans;
+    for (ll f = 2;; f++) {
+      if (v <= n || f * f > v)
+        break;
+      while (v % f == 0) {
+        ans.push_back(f);
+        v /= f;
+      }
+    }
+    if (v > n) {
+      ans.push_back(v);
+    } else if (v > 1) {
+      while (v > 1) {
+        ans.push_back(sieve[v]);
+        v /= sieve[v];
+      }
+    }
+    return ans;
+  }
   ll countfactors(ll v) const {
     assert(v <= n);
     vi S;

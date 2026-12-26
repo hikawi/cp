@@ -1,5 +1,5 @@
 abc:
-  - { id: "abc023b", name: "手芸王", tags: ["実装"], status: 2, diff: 570 }
+  - { id: "abc023b", name: "手芸王", tags: ["実装"], status: 4, diff: 570 }
   - { id: "abc029d", name: "1", tags: ["考察"], status: "", diff: 1393 }
   - {
       id: "abc038c",
@@ -8,7 +8,7 @@ abc:
       status: 2,
       diff: 894,
     }
-  - { id: "abc040c", name: "柱柱柱柱柱", tags: ["1DDP"], status: 2, diff: 896 }
+  - { id: "abc040c", name: "柱柱柱柱柱", tags: ["1DDP"], status: 4, diff: 896 }
   - {
       id: "abc054b",
       name: "Template Matching",
@@ -21,7 +21,7 @@ abc:
       id: "abc064c",
       name: "Colorful Leaderboard",
       tags: ["考察"],
-      status: 2,
+      status: 4,
       diff: 559,
     }
   - {
@@ -60,6 +60,14 @@ abc:
       diff: 1346,
     }
   - {
+      id: "abc124d",
+      name: "Handstand",
+      tags: ["尺取り法"],
+      status: 3,
+      diff: 1138,
+      url: "/atcoder/abc/124d",
+    }
+  - {
       id: "abc125d",
       name: "Flipping Signs",
       tags: ["考察"],
@@ -79,6 +87,13 @@ abc:
       tags: ["1DDP"],
       status: 4,
       diff: 796,
+    }
+  - {
+      id: "abc146c",
+      name: "Buy an Integer",
+      tags: ["二分探索"],
+      status: 4,
+      diff: 741,
     }
   - {
       id: "abc150c",
@@ -101,6 +116,20 @@ abc:
       tags: ["実装"],
       status: 2,
       diff: 963,
+    }
+  - {
+      id: "abc179d",
+      name: "Leaping Tak",
+      tags: ["セグ木"],
+      status: 4,
+      diff: 1251,
+    }
+  - {
+      id: "abc180b",
+      name: "Various distances",
+      tags: ["実装"],
+      status: 4,
+      diff: 129,
     }
   - {
       id: "abc180d",
@@ -177,7 +206,7 @@ abc:
     }
   - { id: "abc214b", name: "How Many", tags: ["全探索"], status: 4, diff: 53 }
   - { id: "abc215b", name: "log2(N)", tags: ["数学"], status: 4, diff: 68 }
-  - { id: "abc215d", name: "Coprime 2", tags: ["数学"], status: "", diff: 736 }
+  - { id: "abc215d", name: "Coprime 2", tags: ["数学"], status: 4, diff: 736 }
   - {
       id: "abc215e",
       name: "Chain Contestant",
@@ -1862,6 +1891,13 @@ abc:
       diff: 229,
     }
   - {
+      id: "abc413g",
+      name: "Big Banned Grid",
+      tags: [""],
+      status: 0,
+      diff: 1723,
+    }
+  - {
       id: "abc414c",
       name: "Palindromic in Both Bases",
       tags: ["全探索"],
@@ -2587,7 +2623,7 @@ abc:
       id: "abc482e",
       name: "Diameter Endpoint Colors",
       tags: ["木構造", "組み合わせ"],
-      status: "",
+      status: 2,
       diff: 1531,
     }
   - {
@@ -2800,6 +2836,7 @@ arc:
     }
   - { id: "arc073a", name: "Sentou", tags: ["貪欲法"], status: 4, diff: 512 }
   - { id: "arc085a", name: "HSI", tags: ["考察"], status: 2, diff: 752 }
+  - { id: "arc089a", name: "Traveling", tags: ["考察"], status: 4, diff: 397 }
   - {
       id: "arc111b",
       name: "Reversible Cards",
@@ -2808,11 +2845,26 @@ arc:
       diff: 1334,
     }
   - {
+      id: "arc150a",
+      name: "Continuous 1",
+      tags: ["尺取り法"],
+      status: 4,
+      diff: 952,
+    }
+  - {
       id: "arc161b",
       name: "Exactly Three Bits",
       tags: ["二分探索"],
       status: 2,
       diff: 563,
+    }
+  - {
+      id: "arc179a",
+      name: "Partition",
+      tags: ["構造"],
+      status: 2,
+      diff: 504,
+      url: "/atcoder/arc/179a",
     }
 
 awc:
