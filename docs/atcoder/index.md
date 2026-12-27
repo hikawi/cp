@@ -32,7 +32,7 @@ title: AtCoder問題一覧
 
 ## AGC
 
-一生このコンテストに参加できないかもしれません。
+{% include problem-table.html problems=site.data.atcoder.agc %}
 
 ## AWC
 

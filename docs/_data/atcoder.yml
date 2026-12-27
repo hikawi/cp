@@ -82,11 +82,25 @@ abc:
       diff: 1340,
     }
   - {
+      id: "abc127d",
+      name: "Integer Cards",
+      tags: ["貪欲法"],
+      status: 4,
+      diff: 887,
+    }
+  - {
       id: "abc129c",
       name: "Typical Stairs",
       tags: ["1DDP"],
       status: 4,
       diff: 796,
+    }
+  - {
+      id: "abc145e",
+      name: "All-you-can-eat",
+      tags: ["2DDP"],
+      status: 4,
+      diff: 1528,
     }
   - {
       id: "abc146c",
@@ -101,6 +115,13 @@ abc:
       tags: ["全探索"],
       status: 2,
       diff: 422,
+    }
+  - {
+      id: "abc155b",
+      name: "Papers, Please",
+      tags: ["実装"],
+      status: 4,
+      diff: 31,
     }
   - { id: "abc160d", name: "Line++", tags: ["最短経路"], status: 2, diff: 879 }
   - {
@@ -159,6 +180,27 @@ abc:
       tags: ["DP", "考察"],
       status: 2,
       diff: 769,
+    }
+  - {
+      id: "abc190f",
+      name: "Shift and Inversions",
+      tags: ["データ構造", "考察"],
+      status: 4,
+      diff: 1321,
+    }
+  - {
+      id: "abc194e",
+      name: "Mex Min",
+      tags: ["尺取り法"],
+      status: 4,
+      diff: 1088,
+    }
+  - {
+      id: "abc195d",
+      name: "Shipping Center",
+      tags: ["貪欲法"],
+      status: 4,
+      diff: 945,
     }
   - {
       id: "abc198c",
@@ -2422,6 +2464,14 @@ abc:
       status: 4,
       diff: 243,
     }
+  - { id: "abc474d", name: "Outweigh", tags: ["構造"], status: 4, diff: 389 }
+  - {
+      id: "abc475c",
+      name: "Walk the Line",
+      tags: ["全探索"],
+      status: 4,
+      diff: 549,
+    }
   - {
       id: "abc475d",
       name: "Alphametic Prime",
@@ -2431,6 +2481,13 @@ abc:
     }
   - { id: "abc476a", name: "Appender", tags: ["実装"], status: 4, diff: 14 }
   - { id: "abc476b", name: "Wild Card", tags: ["実装"], status: 4, diff: 28 }
+  - {
+      id: "abc476c",
+      name: "Third Largest Number",
+      tags: ["実装"],
+      status: 4,
+      diff: 165,
+    }
   - { id: "abc476d", name: "Automat", tags: ["二分探索"], status: 2, diff: 860 }
   - {
       id: "abc476e",
@@ -2824,9 +2881,51 @@ abc:
       status: 2,
       diff: 1466,
     }
+  - {
+      id: "abc490a",
+      name: "Checkout for Merchandise",
+      tags: ["実装"],
+      status: 4,
+      diff: 20,
+    }
+  - {
+      id: "abc490b",
+      name: "Ring of Can Badges",
+      tags: ["実装"],
+      status: 4,
+      diff: 82,
+    }
+  - {
+      id: "abc490c",
+      name: "Belt's Can Badge",
+      tags: ["2DDP"],
+      status: 4,
+      diff: 582,
+    }
+  - {
+      id: "abc490d",
+      name: "Colored Passage Seals",
+      tags: ["ビット全探索"],
+      status: 4,
+      diff: 828,
+    }
+  - {
+      id: "abc490e",
+      name: "Buying in Bulk, Little by Little",
+      tags: ["貪欲法"],
+      status: 2,
+      diff: 1453,
+    }
 
 arc:
   - { id: "arc044a", name: "素数判定", tags: ["数学"], status: 2, diff: 560 }
+  - {
+      id: "arc058a",
+      name: "こだわり者いろはちゃん",
+      tags: ["構造"],
+      status: 4,
+      diff: 1174,
+    }
   - {
       id: "arc061a",
       name: "たくさんの数式",
@@ -2843,6 +2942,14 @@ arc:
       tags: ["二部マッチング"],
       status: 4,
       diff: 1334,
+    }
+  - { id: "arc129a", name: "Smaller XOR", tags: ["考察"], status: 4, diff: 727 }
+  - {
+      id: "arc147b",
+      name: "Swap to Sort",
+      tags: ["貪欲法"],
+      status: 3,
+      diff: 1167,
     }
   - {
       id: "arc150a",
@@ -2865,6 +2972,23 @@ arc:
       status: 2,
       diff: 504,
       url: "/atcoder/arc/179a",
+    }
+  - {
+      id: "arc195a",
+      name: "Twice Subsequence",
+      tags: [""],
+      status: 0,
+      diff: 538,
+    }
+  - { id: "arc147b", name: "Swap to Sort", tags: [""], status: 0, diff: 1167 }
+
+agc:
+  - {
+      id: "agc003b",
+      name: "Simplified mahjong",
+      tags: ["考察"],
+      status: 4,
+      diff: 1234,
     }
 
 awc:
