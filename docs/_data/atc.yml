@@ -1,0 +1,48 @@
+edpc:
+  - { id: "A", name: "Frog 1", tags: ["1DDP"], status: 4, diff: "4Q" }
+  - { id: "B", name: "Frog 2", tags: ["1DDP"], status: 4, diff: "4Q" }
+  - { id: "C", name: "Vacation", tags: ["2DDP"], status: 4, diff: "3Q" }
+  - { id: "D", name: "Knapsack 1", tags: ["2DDP"], status: 4, diff: "3Q" }
+  - { id: "E", name: "Knapsack 2", tags: ["2DDP"], status: 4, diff: "1Q" }
+  - { id: "F", name: "LCS", tags: ["2DDP"], status: 4, diff: "1Q" }
+  - { id: "G", name: "Longest Path", tags: ["1DDP"], status: 4, diff: "1Q" }
+  - { id: "H", name: "Grid 1", tags: ["2DDP"], status: 4, diff: "2Q" }
+  - { id: "I", name: "Coins", tags: ["2DDP"], status: 4, diff: "2Q" }
+  - { id: "J", name: "Sushi", tags: ["3DDP"], status: 2, diff: "1D" }
+  - { id: "K", name: "Stones", tags: ["1DDP"], status: 4, diff: "2Q" }
+  - {
+      id: "L",
+      name: "Deque",
+      tags: ["2DDP"],
+      status: 3,
+      diff: "1Q",
+      url: "atcoder/atc/edpc/l",
+    }
+
+aalc001:
+  - { id: "A", name: "セグメント木", tags: ["セグ木"], status: 4, diff: "1Q" }
+  - {
+      id: "B",
+      name: "遅延セグメント木",
+      tags: ["遅延セグ木"],
+      status: 4,
+      diff: "1D",
+    }
+  - {
+      id: "C",
+      name: "セグメント木上の二分探索",
+      tags: ["セグ木"],
+      status: 4,
+      diff: "1D",
+    }
+  - { id: "D", name: "転倒数", tags: ["セグ木"], status: 4, diff: "1D" }
+  - { id: "E", name: "RGB", tags: ["セグ木"], status: 4, diff: "2D" }
+  - { id: "F", name: "連", tags: ["セグ木"], status: 4, diff: "2D" }
+  - { id: "G", name: "k乗和", tags: ["遅延セグ木"], status: 4, diff: "2D" }
+  - {
+      id: "H",
+      name: "加算とmodulo演算",
+      tags: ["セグ木"],
+      status: 4,
+      diff: "2D",
+    }

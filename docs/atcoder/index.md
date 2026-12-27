@@ -20,23 +20,23 @@ title: AtCoder問題一覧
 
 ## サマリー
 
-{% include diff-summary.html data=site.data.atcoder title="AtCoder 難易度帯別" %}
+{% include diff-summary.html data=site.data.atcoder title="AtCoder 難易度帯別" diff_type="novisteps" %}
 
 ## ABC
 
-{% include problem-table.html problems=site.data.atcoder.abc %}
+{% include problem-table.html problems=site.data.atcoder.abc diff_type="novisteps" %}
 
 ## ARC
 
-{% include problem-table.html problems=site.data.atcoder.arc %}
+{% include problem-table.html problems=site.data.atcoder.arc diff_type="novisteps" %}
 
 ## AGC
 
-{% include problem-table.html problems=site.data.atcoder.agc %}
+{% include problem-table.html problems=site.data.atcoder.agc diff_type="novisteps" %}
 
 ## AWC
 
-{% include problem-table.html problems=site.data.atcoder.awc hide_diff=true %}
+{% include problem-table.html problems=site.data.atcoder.awc diff_type="novisteps" %}
 
 ## AtCoder Typical Contest
 
@@ -56,4 +56,4 @@ title: AtCoder問題一覧
 
 ## Others
 
-{% include problem-table.html problems=site.data.atcoder.others %}
+{% include problem-table.html problems=site.data.atcoder.others diff_type="novisteps" %}

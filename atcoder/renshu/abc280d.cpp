@@ -2,7 +2,7 @@
 // いづれにか、かのおのづからの小さき分のやうにならまほしかる。
 
 #include "base.hpp"
-#include "misc/debug.hpp"
+#include "misc/utils.hpp"
 #include "nt/spf.hpp"
 
 int main() {
@@ -20,10 +20,25 @@ int main() {
     M[f]++;
 
   ll ans = 1;
-  for (auto &[k, v] : M) {
-  }
+  for (auto &[f, v] : M) {
+    if (v == 1) {
+      chmax(ans, f);
+      continue;
+    }
 
-  dbg(factors);
+    auto check = [&](ll r) {
+      ll cnt = 0;
+      ll e = f;
+      while (e <= r) {
+        cnt += r / e;
+        e *= f;
+      }
+      return cnt >= v;
+    };
+    ll res = binary_search(check, k + 10, 0);
+    chmax(ans, res);
+  }
+  cout << ans << el;
 
   return 0;
 }

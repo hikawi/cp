@@ -291,53 +291,59 @@ tbody tr:hover td {
 /* =========================================
    Badges (Status & Difficulty)
    ========================================= */
-.status-badge {
+.status-badge,
+.diff-badge {
   display: inline-block;
-  padding: 0.15em 0.55em;
   border-radius: 6px;
   font-size: 0.85em;
-  font-weight: 700;
   line-height: 1.3;
-  text-align: center;
-  min-width: 2.4em;
   white-space: nowrap;
 }
 
-/* 共通ステータス (AC / UP) */
-.status-ac {
-  background-color: #5cb85c;
-  color: #ffffff;
-}
-.status-up {
-  background-color: #3b82f6;
-  color: #ffffff;
-}
-.status-wa {
-  background-color: #f0ad4e;
-  color: #ffffff;
-}
-.status-none {
-  color: #9ca3af;
-  font-weight: 400;
+.status-badge {
+  padding: 0.15em 0.55em;
+  font-weight: 700;
+  text-align: center;
+  min-width: 2.4em;
 }
 
-/* 典型90用ステータス */
+.diff-badge {
+  padding: 0.15rem 0.5rem;
+  font-weight: 600;
+  background: #ffffff;
+  border: 1.5px solid currentColor;
+}
+
+/* 共通ステータス (AC / UP / WA) */
+/* ステータス共通 */
+.status-ac,
 .t90-4 {
   background-color: #22c55e;
   color: #ffffff;
-} /* 自力AC */
+} /* 自力AC / AC (Green) */
+
+.status-up,
 .t90-3 {
   background-color: #3b82f6;
   color: #ffffff;
-} /* ヒントAC */
+} /* ヒントAC / UP (Blue) */
+
 .t90-2 {
-  background-color: #f59e0b;
-  color: #ffffff;
-} /* 解説AC */
-.t90-1 {
   background-color: #a855f7;
   color: #ffffff;
-} /* 解答見 */
+} /* 解説AC (Purple) */
+
+.t90-1 {
+  background-color: #ef4444;
+  color: #ffffff;
+} /* 解答見 (Red) */
+
+.status-wa {
+  background-color: #f59e0b;
+  color: #ffffff;
+} /* 挑戦中 / WA (Yellow-Amber; swap to #eab308 if you prefer brighter yellow) */
+
+.status-none,
 .t90-0 {
   color: #9ca3af;
   font-weight: 400;
@@ -349,12 +355,10 @@ tbody tr:hover td {
 }
 
 /* 典型90 難易度カラー（AtCoder公式Diff目安準拠） */
-.star-1 {
-  color: #808080;
-} /* 灰 (～149) */
+.star-1,
 .star-2 {
   color: #808080;
-} /* 灰 (150～399) */
+} /* 灰 (～399) */
 .star-3 {
   color: #804000;
 } /* 茶 (400～799) */
@@ -371,45 +375,83 @@ tbody tr:hover td {
   color: #c0c000;
 } /* 黄 (2000～) */
 
-/* 難易度バッジ共通 */
-.diff-badge {
-  font-family: "JetBrains Mono", monospace;
-  font-weight: 600;
-  font-size: 0.85em;
-  padding: 0.15rem 0.5rem;
-  border-radius: 6px;
-  background: #ffffff;
-  border: 1.5px solid currentColor;
-  display: inline-block;
-  line-height: 1.3;
-  white-space: nowrap;
+/* AtCoder NoviSteps グレードカラー */
+.diff-badge[class*="ns-"] {
+  border: 1px solid rgba(0, 0, 0, 0.12);
 }
 
-/* AtCoder 難易度カラー */
-.ac-gray {
-  color: #808080;
-} /* < 400 */
-.ac-brown {
-  color: #804000;
-} /* 400 - 799 */
-.ac-green {
-  color: #008000;
-} /* 800 - 1199 */
-.ac-cyan {
-  color: #00c0c0;
-} /* 1200 - 1599 */
-.ac-blue {
-  color: #0000ff;
-} /* 1600 - 1999 */
-.ac-yellow {
-  color: #c0c000;
-} /* 2000 - 2399 */
-.ac-orange {
-  color: #ff8000;
-} /* 2400 - 2799 */
-.ac-red {
-  color: #ff0000;
-} /* >= 2800 */
+.ns-pending {
+  background-color: #e5e7eb;
+  color: #1f2937;
+}
+.ns-11q {
+  background-color: #e4e3e3;
+  color: #1f2937;
+}
+.ns-10q {
+  background-color: #e4dfdc;
+  color: #1f2937;
+}
+.ns-9q {
+  background-color: #dde3dc;
+  color: #1f2937;
+}
+.ns-8q {
+  background-color: #dde7e7;
+  color: #1f2937;
+}
+.ns-7q {
+  background-color: #dddceb;
+  color: #1f2937;
+}
+.ns-6q {
+  background-color: #e8e7dc;
+  color: #1f2937;
+}
+.ns-5q {
+  background-color: #dda0dd;
+  color: #1f2937;
+}
+.ns-4q {
+  background-color: #da70d6;
+  color: #ffffff;
+}
+.ns-3q {
+  background-color: #9370db;
+  color: #ffffff;
+}
+.ns-2q {
+  background-color: #7f6000;
+  color: #ffffff;
+}
+.ns-1q {
+  background-color: #01fb02;
+  color: #1f2937;
+}
+.ns-1d {
+  background-color: #72c6ef;
+  color: #1f2937;
+}
+.ns-2d {
+  background-color: #002eff;
+  color: #ffffff;
+}
+.ns-3d {
+  background-color: #ffff02;
+  color: #1f2937;
+}
+.ns-4d {
+  background-color: #ff9900;
+  color: #ffffff;
+}
+.ns-5d {
+  background-color: #ff1000;
+  color: #ffffff;
+}
+.ns-6d {
+  background-color: #432414;
+  color: #ffffff;
+}
 
 /* Codeforces 難易度カラー */
 .cf-gray {
