@@ -202,6 +202,7 @@ abc:
       status: 4,
       diff: "2Q",
     }
+  - { id: "abc196d", name: "Hanjo", tags: ["全探索"], status: 3, diff: "1Q" }
   - {
       id: "abc198c",
       name: "Compass Walking",
@@ -257,6 +258,13 @@ abc:
       tags: ["実装"],
       status: 4,
       diff: "8Q",
+    }
+  - {
+      id: "abc214d",
+      name: "Sum of Maximum Weights",
+      tags: ["UnionFind"],
+      status: 4,
+      diff: "1Q",
     }
   - { id: "abc214b", name: "How Many", tags: ["全探索"], status: 4, diff: "6Q" }
   - { id: "abc215b", name: "log2(N)", tags: ["数学"], status: 4, diff: "6Q" }
@@ -469,6 +477,13 @@ abc:
       tags: ["連想配列"],
       status: 4,
       diff: "4Q",
+    }
+  - {
+      id: "abc235d",
+      name: "Multiply and Rotate",
+      tags: ["最短経路"],
+      status: 4,
+      diff: "2Q",
     }
   - {
       id: "abc236b",
@@ -702,6 +717,13 @@ abc:
       tags: ["実装"],
       status: 4,
       diff: "6Q",
+    }
+  - {
+      id: "abc259c",
+      name: "XX to XXX",
+      tags: ["ランレンズ圧縮"],
+      status: 4,
+      diff: "3Q",
     }
   - {
       id: "abc260a",
@@ -972,6 +994,13 @@ abc:
       diff: "8Q",
     }
   - {
+      id: "abc288b",
+      name: "Qualification Contest",
+      tags: ["実装"],
+      status: 4,
+      diff: "6Q",
+    }
+  - {
       id: "abc288c",
       name: "Don't be cycle",
       tags: ["Unionfind"],
@@ -1091,6 +1120,7 @@ abc:
       status: 4,
       diff: "7Q",
     }
+  - { id: "abc303c", name: "Dash", tags: ["実装"], status: 4, diff: "4Q" }
   - {
       id: "abc303d",
       name: "Shift vs. CapsLock",
@@ -1218,6 +1248,13 @@ abc:
     }
   - { id: "abc318a", name: "Full Moon", tags: ["実装"], status: 2, diff: "7Q" }
   - { id: "abc318e", name: "Sandwiches", tags: [], status: "", diff: "1Q" }
+  - {
+      id: "abc318g",
+      name: "Typical Path Problem",
+      tags: ["グラフ"],
+      status: "",
+      diff: "2D",
+    }
   - {
       id: "abc319c",
       name: "False Hope",
@@ -1535,6 +1572,7 @@ abc:
       status: 4,
       diff: "1Q",
     }
+  - { id: "abc350a", name: "Past ABCs", tags: ["実装"], status: 4, diff: "7Q" }
   - {
       id: "abc350d",
       name: "New Friends",
@@ -2362,6 +2400,13 @@ abc:
       diff: "9Q",
     }
   - {
+      id: "abc431d",
+      name: "Robot Customize",
+      tags: ["2DDP"],
+      status: 4,
+      diff: "2Q",
+    }
+  - {
       id: "abc432b",
       name: "Permute to Minimize",
       tags: ["全探索"],
@@ -2682,6 +2727,13 @@ abc:
       diff: "7Q",
     }
   - {
+      id: "abc468b",
+      name: "Corridor Watch",
+      tags: ["二分探索"],
+      status: 4,
+      diff: "6Q",
+    }
+  - {
       id: "abc468e",
       name: "Sum of Average",
       tags: ["数学"],
@@ -2728,6 +2780,13 @@ abc:
       diff: "2Q",
     }
   - { id: "abc471d", name: "Chargers", tags: ["考察"], status: 4, diff: "2Q" }
+  - {
+      id: "abc471e",
+      name: "Sum of Square of Sum",
+      tags: [""],
+      status: 0,
+      diff: "1D",
+    }
   - {
       id: "abc473c",
       name: "Change Schools",
@@ -3218,6 +3277,13 @@ abc:
 arc:
   - { id: "arc044a", name: "素数判定", tags: ["数学"], status: 2 }
   - {
+      id: "arc045b",
+      name: "ドキドキデート大作戦高橋君",
+      tags: ["セグ木"],
+      status: 4,
+      diff: "1Q",
+    }
+  - {
       id: "arc058a",
       name: "こだわり者いろはちゃん",
       tags: ["構造"],
@@ -3257,6 +3323,13 @@ agc:
   - { id: "agc003b", name: "Simplified mahjong", tags: ["考察"], status: 4 }
 
 awc:
+  - {
+      id: "awc0010d",
+      name: "岩の破壊",
+      tags: ["貪欲法"],
+      status: 4,
+      diff: "2Q",
+    }
   - {
       id: "awc0178a",
       name: "円高と円安",
@@ -3323,4 +3396,11 @@ others:
       status: 4,
     }
   - { id: "cf17_final_a", name: "AKIBA", tags: ["実装"], status: 2 }
+  - {
+      id: "chokudai_s001_i",
+      name: "和がNの区間",
+      tags: ["尺取り法"],
+      status: 4,
+      diff: "2Q",
+    }
   - { id: "diverta2019_b", name: "RGB Boxes", tags: ["全探索"], status: 4 }

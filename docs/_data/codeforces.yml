@@ -567,7 +567,15 @@
     status: 2,
     diff: 1509,
   }
-- { id: "2304A", name: "Tired Knights", tags: ["考察"], status: 4, diff: 317 }
+- { id: "2301A", name: "Deletion Game", tags: ["実装"], status: 4, diff: 152 }
+- { id: "2301B", name: "Eating Contest", tags: ["考察"], status: 4, diff: 588 }
+- {
+    id: "2301C",
+    name: "Learning Bitwise Operations",
+    tags: ["貪欲法"],
+    status: 4,
+    diff: 1209,
+  }
 - {
     id: "2304B",
     name: "The Last Piece",

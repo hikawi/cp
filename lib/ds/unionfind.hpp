@@ -5,8 +5,7 @@ namespace skr {
 
 // DSU
 struct unionfind {
-  unionfind(ll n) : n(n) {
-    leaders.resize(n);
+  unionfind(ll n) : n(n), leaders(n), sz(n, 1) {
     iota(all(leaders), 0);
   }
   ll leader(ll v) {
@@ -22,12 +21,19 @@ struct unionfind {
     u = leader(u), v = leader(v);
     if (u == v)
       return;
-    leaders[u] = v;
+    if (sz[u] < sz[v])
+      swap(u, v);
+    leaders[v] = u;
+    sz[u] += sz[v];
   }
   bool same(ll u, ll v) {
     assert(v >= 0 && v < n);
     assert(u >= 0 && u < n);
     return leader(u) == leader(v);
+  }
+  ll size(ll u) {
+    assert(u >= 0 && u < n);
+    return sz[leader(u)];
   }
   vc<vi> groups() {
     umap<ll, vi> mp;
@@ -40,7 +46,7 @@ struct unionfind {
 
 private:
   ll n;
-  vi leaders;
+  vi leaders, sz;
 };
 
 } // namespace skr
