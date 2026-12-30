@@ -52,6 +52,7 @@ abc:
       status: 2,
       diff: "4Q",
     }
+  - { id: "abc117d", name: "XXOR", tags: ["ビット演算"], status: 4, diff: "1Q" }
   - {
       id: "abc119d",
       name: "Lazy Faith",
@@ -110,6 +111,13 @@ abc:
       diff: "3Q",
     }
   - {
+      id: "abc147d",
+      name: "Xor Sum 4",
+      tags: ["ビット演算"],
+      diff: "1Q",
+      status: 4,
+    }
+  - {
       id: "abc150c",
       name: "Count Order",
       tags: ["全探索"],
@@ -137,6 +145,13 @@ abc:
       tags: ["実装"],
       status: 2,
       diff: "1Q",
+    }
+  - {
+      id: "abc177c",
+      name: "Sum of product of pairs",
+      tags: ["主客転倒"],
+      status: 4,
+      diff: "3Q",
     }
   - {
       id: "abc179d",
@@ -326,6 +341,7 @@ abc:
       status: 2,
       diff: "2Q",
     }
+  - { id: "abc219b", name: "Maritozzo", tags: ["実装"], status: 4, diff: "7Q" }
   - {
       id: "abc219d",
       name: "Strange Lunchbox",
@@ -899,6 +915,7 @@ abc:
       status: 4,
       diff: "2Q",
     }
+  - { id: "abc278f", name: "Shiritori", tags: [""], status: 0, diff: "1D" }
   - { id: "abc279a", name: "wwwvvvvvv", tags: ["実装"], status: 4, diff: "8Q" }
   - { id: "abc279c", name: "RANDOM", tags: ["考察"], status: 4, diff: "4Q" }
   - {
@@ -1458,6 +1475,13 @@ abc:
       status: 4,
       diff: "3Q",
     }
+  - {
+      id: "abc337d",
+      name: "Cheating Gomoku Narabe",
+      tags: ["尺取り法"],
+      status: 4,
+      diff: "2Q",
+    }
   - { id: "abc337e", name: "Bad Juice", tags: ["考察"], status: 2, diff: "1D" }
   - {
       id: "abc338f",
@@ -1807,6 +1831,13 @@ abc:
       diff: "6Q",
     }
   - { id: "abc373c", name: "Max Ai+Bj", tags: ["実装"], status: 4, diff: "5Q" }
+  - {
+      id: "abc374a",
+      name: "Takahashi san 2",
+      tags: ["実装"],
+      status: 4,
+      diff: "7Q",
+    }
   - {
       id: "abc374b",
       name: "Unvarnished Report",
@@ -2628,6 +2659,13 @@ abc:
       tags: ["データ構造"],
       status: 4,
       diff: "3Q",
+    }
+  - {
+      id: "abc457e",
+      name: "Crossing Table Cloth",
+      tags: ["二分探索"],
+      status: 3,
+      diff: "2D",
     }
   - { id: "abc458a", name: "Chompers", tags: ["実装"], status: 4, diff: "7Q" }
   - {
