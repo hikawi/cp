@@ -1,0 +1,26 @@
+<table markdown="0">
+  <thead>
+    <tr>
+      <th>コンテスト</th>
+      <th>順位</th>
+      <th>得点</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for r in site.data.adt %}
+    <tr>
+      <td>{{ r.name }}</td>
+      <td>
+        {% if r.rank and r.total %} {% assign mod100 = r.rank | modulo: 100 %}
+        {% assign mod10 = r.rank | modulo: 10 %} {% if mod100 >= 11 and mod100
+        <= 13 %} {% assign suffix = "th" %} {% elsif mod10 == 1 %} {% assign
+        suffix = "st" %} {% elsif mod10 == 2 %} {% assign suffix = "nd" %} {%
+        elsif mod10 == 3 %} {% assign suffix = "rd" %} {% else %} {% assign
+        suffix = "th" %} {% endif %} {{ r.rank }}{{ suffix }} / {{ r.total }} {%
+        else %} - {% endif %}
+      </td>
+      <td>{{ r.score }}/{{ r.max }}</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>

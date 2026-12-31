@@ -632,3 +632,47 @@ pre code .highlight {
 .diff-badge + .ns-badge {
   margin-left: 0.25rem;
 }
+
+.adt-dashboard {
+  margin: 1.5rem 0;
+}
+
+.adt-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.85rem;
+  margin-bottom: 1.25rem;
+}
+
+.adt-stat-card {
+  background: var(--bg);
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  padding: 0.85rem 1rem;
+  text-align: center;
+}
+
+.adt-stat-label {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  font-weight: 700;
+}
+
+.adt-stat-value {
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--primary);
+  line-height: 1.3;
+  margin-top: 0.2rem;
+}
+
+.adt-stat-value small {
+  font-size: 0.65em;
+  margin-left: 0.1em;
+}
+
+.adt-stat-sub {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-top: 0.15rem;
+}

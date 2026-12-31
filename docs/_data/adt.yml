@@ -1,0 +1,68 @@
+- { name: "ADTA_20261230_2", rank: 12, total: 44, score: 1600, max: 2575 }
+- { name: "ADTA_20261229_1", rank: 11, total: 43, score: 1600, max: 2550 }
+- { name: "ADTA_20261228_1", rank: 9, total: 43, score: 1600, max: 2550 }
+- { name: "ADTA_20261225_1", rank: 8, total: 41, score: 1750, max: 2650 }
+- { name: "ADTA_20261224_1", rank: 7, total: 47, score: 2100, max: 2600 }
+- { name: "ADTA_20261223_2", rank: 9, total: 43, score: 1650, max: 2600 }
+- { name: "ADTA_20261222_1", rank: 12, total: 39, score: 1825, max: 2675 }
+- { name: "ADTA_20261221_1", rank: 4, total: 34, score: 1600, max: 2675 }
+- { name: "ADTA_20261217_2", rank: 9, total: 44, score: 2200, max: 2700 }
+- { name: "ADTA_20261216_2", rank: 14, total: 35, score: 1600, max: 2625 }
+- { name: "ADTA_20261215_1", rank: 12, total: 37, score: 1350, max: 2800 }
+- { name: "ADTA_20261214_1", rank: 9, total: 35, score: 1600, max: 2575 }
+- { name: "ADTA_20261211_1", rank: 14, total: 41, score: 1550, max: 2575 }
+- { name: "ADTA_20261210_1", rank: 16, total: 53, score: 1650, max: 2600 }
+- { name: "ADTA_20261209_2", rank: 11, total: 35, score: 1150, max: 2525 }
+- { name: "ADTA_20261208_1", rank: 7, total: 35, score: 2050, max: 2600 }
+- { name: "ADTA_20261207_2", rank: 14, total: 34, score: 1600, max: 2625 }
+- { name: "ADTA_20261204_1", rank: 16, total: 36, score: 1300, max: 2600 }
+- { name: "ADTA_20261203_1", rank: 24, total: 36, score: 600, max: 2575 }
+- { name: "ADTA_20261202_2", rank: 19, total: 41, score: 1300, max: 2575 }
+- { name: "ADTA_20261201_1", rank: 11, total: 34, score: 1525, max: 2475 }
+- { name: "ADTA_20261130_1", rank: 8, total: 27, score: 1150, max: 2525 }
+- { name: "ADTA_20261127_1", rank: 8, total: 35, score: 2125, max: 2550 }
+- { name: "ADTA_20261126_2", rank: 10, total: 24, score: 1250, max: 2600 }
+- { name: "ADTA_20261125_1", rank: 5, total: 31, score: 1500, max: 2525 }
+- { name: "ADTA_20261124_1", rank: 5, total: 24, score: 1650, max: 2675 }
+- { name: "ADTA_20261123_1", rank: 13, total: 39, score: 1250, max: 2625 }
+- { name: "ADTA_20261120_1", rank: 18, total: 35, score: 1150, max: 2550 }
+- { name: "ADTA_20261119_2", rank: 10, total: 27, score: 1200, max: 2625 }
+- { name: "ADTA_20261118_2", rank: 20, total: 30, score: 950, max: 2700 }
+- { name: "ADTA_20261117_1", score: 1000, max: 2600 }
+- { name: "ADTA_20261116_1", rank: 6, total: 26, score: 1250, max: 2625 }
+- { name: "ADTA_20261113_1", score: 1400, max: 2600 }
+- { name: "ADTA_20261112_1", rank: 19, total: 49, score: 1350, max: 2725 }
+- { name: "ADTA_20261111_2", rank: 14, total: 35, score: 1150, max: 2575 }
+- { name: "ADTA_20261110_1", rank: 5, total: 29, score: 1575, max: 2575 }
+- { name: "ADTA_20261109_1", rank: 12, total: 29, score: 1800, max: 2675 }
+- { name: "ADTA_20261106_2", rank: 7, total: 24, score: 1625, max: 2625 }
+- { name: "ADTA_20261105_1", score: 1550, max: 2500 }
+- { name: "ADTA_20261104_1", score: 1700, max: 2675 }
+- { name: "ADTA_20261103_1", rank: 11, total: 37, score: 1200, max: 2600 }
+- { name: "ADTA_20261102_1", rank: 15, total: 37, score: 1200, max: 2675 }
+- { name: "ADTA_20261030_1", rank: 12, total: 24, score: 1050, max: 2625 }
+- { name: "ADTA_20261029_1", rank: 24, total: 44, score: 1600, max: 2550 }
+- { name: "ADTA_20261028_2", rank: 19, total: 33, score: 600, max: 2675 }
+- { name: "ADTA_20261027_1", rank: 14, total: 33, score: 1300, max: 2575 }
+- { name: "ADTA_20261026_1", rank: 17, total: 34, score: 1250, max: 2700 }
+- { name: "ADTA_20261023_1", rank: 21, total: 33, score: 850, max: 2575 }
+- { name: "ADTA_20261022_1", rank: 23, total: 56, score: 1200, max: 2550 }
+- { name: "ADTA_20261021_2", rank: 17, total: 33, score: 700, max: 2575 }
+- { name: "ADTA_20261020_1", rank: 22, total: 33, score: 1100, max: 2625 }
+- { name: "ADTA_20261019_1", rank: 14, total: 29, score: 1000, max: 2625 }
+- { name: "ADTA_20261016_1", rank: 15, total: 35, score: 1300, max: 2675 }
+- { name: "ADTA_20261014_2", rank: 18, total: 30, score: 950, max: 2700 }
+- { name: "ADTA_20261013_2", rank: 19, total: 30, score: 950, max: 2650 }
+- { name: "ADTA_20261013_1", rank: 16, total: 30, score: 900, max: 2600 }
+- { name: "ADTA_20261012_2", rank: 14, total: 19, score: 550, max: 2550 }
+- { name: "ADTA_20261012_1", rank: 12, total: 33, score: 1250, max: 2500 }
+- { name: "ADTA_20261009_1", rank: 24, total: 35, score: 1150, max: 2550 }
+- { name: "ADTA_20261008_2", rank: 22, total: 41, score: 850, max: 2575 }
+- { name: "ADTA_20261008_1", rank: 37, total: 65, score: 1200, max: 2600 }
+- { name: "ADTA_20261007_2", rank: 19, total: 33, score: 900, max: 2650 }
+- { name: "ADTA_20261006_2", rank: 19, total: 34, score: 700, max: 2625 }
+- { name: "ADTA_20261006_1", rank: 18, total: 43, score: 900, max: 2575 }
+- { name: "ADTA_20261005_2", rank: 18, total: 30, score: 1250, max: 2500 }
+- { name: "ADTA_20261001_2", rank: 16, total: 31, score: 1200, max: 2550 }
+- { name: "ADTA_20261001_1", score: 650, max: 2550 }
+- { name: "ADTA_20260928_1", score: 900, max: 2650 }

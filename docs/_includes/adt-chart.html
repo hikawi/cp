@@ -1,0 +1,240 @@
+<div class="adt-dashboard">
+  <div class="adt-stats-grid" id="adtStats"></div>
+
+  <div class="chart-card">
+    <canvas id="adtScoreChart"></canvas>
+  </div>
+
+  <div class="chart-card">
+    <canvas id="adtRankChart"></canvas>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    // ページ内の「コンテスト・順位・得点」テーブルを自動検出
+    const targetTable = Array.from(
+      document.querySelectorAll("main.content table"),
+    ).find((t) => {
+      const headers = Array.from(t.querySelectorAll("th")).map((th) =>
+        th.textContent.trim(),
+      );
+      return (
+        headers.includes("コンテスト") &&
+        headers.includes("順位") &&
+        headers.includes("得点")
+      );
+    });
+    if (!targetTable) return;
+
+    const rows = [];
+    targetTable.querySelectorAll("tbody tr").forEach((tr) => {
+      const cells = tr.querySelectorAll("td");
+      if (cells.length < 3) return;
+
+      const name = cells[0].textContent.trim();
+      // 満点規模を揃えるため ADTA のみを推移グラフの対象にする
+      if (!name.startsWith("ADTA_")) return;
+
+      const rankText = cells[1].textContent.trim();
+      const scoreText = cells[2].textContent.trim();
+
+      const scoreMatch = scoreText.match(/(\d+)\s*\/\s*(\d+)/);
+      if (!scoreMatch) return;
+
+      const score = Number(scoreMatch[1]);
+      const maxScore = Number(scoreMatch[2]);
+      const rankMatch = rankText.match(/(\d+)\D+\/\s*(\d+)/);
+
+      const rank = rankMatch ? Number(rankMatch[1]) : null;
+      const total = rankMatch ? Number(rankMatch[2]) : null;
+      const topPct =
+        rank && total ? Number(((rank / total) * 100).toFixed(1)) : null;
+
+      // ラベルを "12/30" 形式に整形
+      const dateMatch = name.match(/(\d{4})(\d{2})(\d{2})_(\d+)/);
+      const label = dateMatch
+        ? `${Number(dateMatch[2])}/${Number(dateMatch[3])}`
+        : name;
+
+      rows.push({ name, label, score, maxScore, rank, total, topPct });
+    });
+
+    // テーブルが新しい順なので、古い順（左→右）に反転
+    rows.reverse();
+    if (rows.length === 0) return;
+
+    // 5回移動平均を計算
+    const movingAvg = (arr, windowSize = 5) =>
+      arr.map((_, i) => {
+        const slice = arr
+          .slice(Math.max(0, i - windowSize + 1), i + 1)
+          .filter((v) => v !== null);
+        if (slice.length === 0) return null;
+        return Number(
+          (slice.reduce((a, b) => a + b, 0) / slice.length).toFixed(1),
+        );
+      });
+
+    const scores = rows.map((r) => r.score);
+    const scoreAvg5 = movingAvg(scores, 5);
+    const topPcts = rows.map((r) => r.topPct);
+    const rankAvg5 = movingAvg(topPcts, 5);
+
+    // サマリー統計の計算
+    const avgAll = Math.round(
+      scores.reduce((a, b) => a + b, 0) / scores.length,
+    );
+    const recent10 = scores.slice(-10);
+    const avgRecent10 = Math.round(
+      recent10.reduce((a, b) => a + b, 0) / recent10.length,
+    );
+    const bestScoreRow = rows.reduce(
+      (best, r) => (r.score > best.score ? r : best),
+      rows[0],
+    );
+    const validRanks = rows.filter((r) => r.topPct !== null);
+    const bestRankRow = validRanks.reduce(
+      (best, r) => (r.topPct < best.topPct ? r : best),
+      validRanks[0],
+    );
+
+    document.getElementById("adtStats").innerHTML = `
+    <div class="adt-stat-card">
+      <div class="adt-stat-label">ADTA 参加数</div>
+      <div class="adt-stat-value">${rows.length}<small>回</small></div>
+    </div>
+    <div class="adt-stat-card">
+      <div class="adt-stat-label">直近10回平均</div>
+      <div class="adt-stat-value">${avgRecent10}<small>点</small></div>
+      <div class="adt-stat-sub">全体平均 ${avgAll}点</div>
+    </div>
+    <div class="adt-stat-card">
+      <div class="adt-stat-label">自己ベスト得点</div>
+      <div class="adt-stat-value">${bestScoreRow.score}<small>点</small></div>
+      <div class="adt-stat-sub">${bestScoreRow.label} (${((bestScoreRow.score / bestScoreRow.maxScore) * 100).toFixed(1)}%)</div>
+    </div>
+    <div class="adt-stat-card">
+      <div class="adt-stat-label">最高順位</div>
+      <div class="adt-stat-value">${bestRankRow ? `${bestRankRow.rank}<small>位/${bestRankRow.total}</small>` : "-"}</div>
+      <div class="adt-stat-sub">${bestRankRow ? `上位 ${bestRankRow.topPct}%` : ""}</div>
+    </div>
+  `;
+
+    // 1. 得点＆5回移動平均グラフ
+    new Chart(document.getElementById("adtScoreChart"), {
+      type: "line",
+      data: {
+        labels: rows.map((r) => r.label),
+        datasets: [
+          {
+            label: "5回移動平均",
+            data: scoreAvg5,
+            borderColor: "#ff6b91",
+            backgroundColor: "#ff6b91",
+            borderWidth: 3,
+            pointRadius: 0,
+            tension: 0.3,
+          },
+          {
+            label: "得点",
+            data: scores,
+            borderColor: "#72d5d4",
+            backgroundColor: "rgba(114, 213, 212, 0.25)",
+            borderWidth: 1.5,
+            pointRadius: 2.5,
+            fill: true,
+            tension: 0.15,
+          },
+        ],
+      },
+      options: {
+        responsive: true,
+        plugins: {
+          title: {
+            display: true,
+            text: "ADTA 得点推移と成長トレンド（5回移動平均）",
+          },
+          legend: { position: "bottom" },
+          tooltip: {
+            callbacks: {
+              title: (items) => rows[items[0].dataIndex].name,
+              label: (ctx) => {
+                const r = rows[ctx.dataIndex];
+                if (ctx.datasetIndex === 1) {
+                  const pct = ((r.score / r.maxScore) * 100).toFixed(1);
+                  return `得点: ${r.score} / ${r.maxScore} (${pct}%)`;
+                }
+                return `5回平均: ${ctx.parsed.y}点`;
+              },
+            },
+          },
+        },
+        scales: {
+          y: { beginAtZero: true },
+        },
+      },
+    });
+
+    // 2. 順位（上位%）推移グラフ
+    new Chart(document.getElementById("adtRankChart"), {
+      type: "line",
+      data: {
+        labels: rows.map((r) => r.label),
+        datasets: [
+          {
+            label: "5回移動平均（上位%）",
+            data: rankAvg5,
+            borderColor: "#ff6b91",
+            backgroundColor: "#ff6b91",
+            borderWidth: 3,
+            pointRadius: 0,
+            spanGaps: true,
+            tension: 0.3,
+          },
+          {
+            label: "上位%",
+            data: topPcts,
+            borderColor: "#a855f7",
+            backgroundColor: "rgba(168, 85, 247, 0.15)",
+            borderWidth: 1.5,
+            pointRadius: 2.5,
+            spanGaps: true,
+            tension: 0.15,
+          },
+        ],
+      },
+      options: {
+        responsive: true,
+        plugins: {
+          title: {
+            display: true,
+            text: "ADTA 順位推移（上位% ※上に行くほど好順位）",
+          },
+          legend: { position: "bottom" },
+          tooltip: {
+            callbacks: {
+              title: (items) => rows[items[0].dataIndex].name,
+              label: (ctx) => {
+                const r = rows[ctx.dataIndex];
+                if (ctx.datasetIndex === 1 && r.rank) {
+                  return `${r.rank}位 / ${r.total}人 (上位 ${r.topPct}%)`;
+                }
+                return `5回平均: 上位 ${ctx.parsed.y}%`;
+              },
+            },
+          },
+        },
+        scales: {
+          y: {
+            reverse: true,
+            min: 0,
+            max: 100,
+            ticks: { callback: (v) => v + "%" },
+          },
+        },
+      },
+    });
+  });
+</script>

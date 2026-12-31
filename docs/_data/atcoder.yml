@@ -623,6 +623,13 @@ abc:
       status: 4,
       diff: "3Q",
     }
+  - {
+      id: "abc246e",
+      name: "Bishop 2",
+      tags: ["最短経路"],
+      status: 4,
+      diff: "1D",
+    }
   - { id: "abc247a", name: "Move Right", tags: ["実装"], status: 4, diff: "8Q" }
   - { id: "abc248b", name: "Slimes", tags: ["実装"], status: 4, diff: "6Q" }
   - { id: "abc248c", name: "Dice Sum", tags: ["2DDP"], status: 4, diff: "2Q" }
@@ -879,6 +886,7 @@ abc:
       status: 4,
       diff: "2Q",
     }
+  - { id: "abc276a", name: "Rightmost", tags: ["実装"], status: 4, diff: "7Q" }
   - {
       id: "abc276c",
       name: "Previous Permutation",
@@ -2494,6 +2502,7 @@ abc:
       status: 4,
       diff: "4Q",
     }
+  - { id: "abc437a", name: "Feet", tags: ["実装"], status: 4, diff: "9Q" }
   - {
       id: "abc437c",
       name: "Reindeer and Sleigh 2",
@@ -2516,7 +2525,8 @@ abc:
       diff: "3Q",
     }
   - { id: "abc438d", name: "Tail of Snake", tags: [], status: "", diff: "2Q" }
-  - { id: "abc438a", name: "2^n - 2*n", tags: ["実装"], status: 4, diff: "6Q" }
+  - { id: "abc439a", name: "2^n - 2*n", tags: ["実装"], status: 4, diff: "6Q" }
+  - { id: "abc439c", name: "2026", tags: ["全探索"], status: 4, diff: "2Q" }
   - { id: "abc440b", name: "Trifecta", tags: ["配列"], status: 4, diff: "5Q" }
   - {
       id: "abc440c",
@@ -2637,9 +2647,16 @@ abc:
       diff: "1Q",
     }
   - {
-      id: "abc455d",
+      id: "abc455b",
       name: "Spiral Galaxy",
       tags: ["全探索"],
+      status: 4,
+      diff: "5Q",
+    }
+  - {
+      id: "abc455d",
+      name: "Card Pile Query",
+      tags: ["実装"],
       status: 4,
       diff: "1Q",
     }
@@ -2659,6 +2676,13 @@ abc:
       tags: ["データ構造"],
       status: 4,
       diff: "3Q",
+    }
+  - {
+      id: "abc457d",
+      name: "Raise Minimum",
+      tags: ["二分探索"],
+      status: 4,
+      diff: "2Q",
     }
   - {
       id: "abc457e",
@@ -2691,6 +2715,13 @@ abc:
       diff: "1Q",
     }
   - { id: "abc462b", name: "Gift", tags: ["実装"], status: 4, diff: "5Q" }
+  - {
+      id: "abc462d",
+      name: "Accomplice",
+      tags: ["全探索"],
+      status: 4,
+      diff: "1Q",
+    }
   - {
       id: "abc463c",
       name: "Tallest at the Moment",
@@ -2786,6 +2817,13 @@ abc:
       tags: ["実装"],
       status: 4,
       diff: "6Q",
+    }
+  - {
+      id: "abc469c",
+      name: "Cantrip",
+      tags: ["尺取り法"],
+      status: 4,
+      diff: "2Q",
     }
   - {
       id: "abc469d",

@@ -9,6 +9,7 @@ title: AtCoder問題一覧
 - [ABC](#abc)
 - [ARC](#arc)
 - [AGC](#agc)
+- [ADT](#adt)
 - [AWC](#awc)
 - [AtCoder Typical Contest](#atcoder-typical-contest)
 - [Tessoku](#鉄則)
@@ -33,6 +34,10 @@ title: AtCoder問題一覧
 ## AGC
 
 {% include problem-table.html problems=site.data.atcoder.agc diff_type="novisteps" %}
+
+## ADT
+
+ADTは[こちら](./adt)です。
 
 ## AWC
 
