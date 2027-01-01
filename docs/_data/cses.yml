@@ -1,3 +1,4 @@
+- { id: "1079", name: "Binomial Coefficients", tags: ["実装"], status: 4 }
 - { id: "1619", name: "Restaurant Customers", tags: ["ソート"], status: 4 }
 - { id: "1646", name: "Static Range Sum Queries", tags: ["累積和"], status: 4 }
 - {

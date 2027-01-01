@@ -1,3 +1,5 @@
+- { name: "ADTA_20270101_2", rank: 4, total: 31, score: 2050, max: 2550 }
+- { name: "ADTA_20261231_1", rank: 8, total: 33, score: 1700, max: 2550 }
 - { name: "ADTA_20261230_2", rank: 12, total: 44, score: 1600, max: 2575 }
 - { name: "ADTA_20261229_1", rank: 11, total: 43, score: 1600, max: 2550 }
 - { name: "ADTA_20261228_1", rank: 9, total: 43, score: 1600, max: 2550 }

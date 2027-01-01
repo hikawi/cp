@@ -18,6 +18,7 @@ edpc:
       diff: "1Q",
       url: "atcoder/atc/edpc/l",
     }
+  - { id: "M", name: "Candies", tags: ["2DDP"], status: 4, diff: "1Q" }
 
 aalc001:
   - { id: "A", name: "セグメント木", tags: ["セグ木"], status: 4, diff: "1Q" }
