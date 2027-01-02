@@ -392,6 +392,7 @@ abc:
       status: 4,
       diff: "2Q",
     }
+  - { id: "abc221e", name: "LEQ", tags: ["平面走査"], status: 3, diff: "1D" }
   - {
       id: "abc223f",
       name: "Parenthesis Checking",
@@ -484,6 +485,13 @@ abc:
       tags: ["行列", "数学"],
       status: 4,
       diff: "3Q",
+    }
+  - {
+      id: "abc231f",
+      name: "Jealous Two",
+      tags: ["平面走査"],
+      status: 3,
+      diff: "1D",
     }
   - { id: "abc232a", name: "QQ solver", tags: ["実装"], status: 4, diff: "8Q" }
   - {
@@ -819,6 +827,13 @@ abc:
       diff: "2Q",
     }
   - {
+      id: "abc261e",
+      name: "Many Operations",
+      tags: ["ビット演算"],
+      status: 4,
+      diff: "1D",
+    }
+  - {
       id: "abc262b",
       name: "Triangle (Easier)",
       tags: ["グラフ"],
@@ -991,6 +1006,14 @@ abc:
       diff: "6Q",
     }
   - {
+      id: "abc281f",
+      name: "Xor Minimization",
+      tags: ["ビット演算"],
+      status: 3,
+      diff: "2D",
+      url: "/atcoder/abc/281f",
+    }
+  - {
       id: "abc282a",
       name: "Generalized ABC",
       tags: ["実装"],
@@ -1119,6 +1142,13 @@ abc:
       tags: ["データ構造"],
       status: 4,
       diff: "2Q",
+    }
+  - {
+      id: "abc294g",
+      name: "Distance Queries on a Tree",
+      tags: ["木構造"],
+      status: 4,
+      diff: "2D",
     }
   - { id: "abc296b", name: "Chessboard", tags: ["実装"], status: 4, diff: "7Q" }
   - {
@@ -3430,6 +3460,11 @@ abc:
       status: 2,
       diff: "2D",
     }
+  - { id: "abc491a", name: "Victor", tags: ["実装"], status: 4 }
+  - { id: "abc491b", name: "Unique Auction", tags: ["実装"], status: 4 }
+  - { id: "abc491c", name: "Base Anagrams", tags: ["全探索"], status: 4 }
+  - { id: "abc491d", name: "Zabuton 2027", tags: ["セグ木"], status: 4 }
+  - { id: "abc491e", name: "Counting Sheep", tags: ["セグ木"], status: 4 }
 
 arc:
   - { id: "arc044a", name: "素数判定", tags: ["数学"], status: 2 }

@@ -5,7 +5,7 @@ namespace skr {
 
 // BIT
 // この木には普通の演算にしますから、他のマージ操作であればセグ木
-template <typename S>
+template <typename S = ll>
   requires requires(S a, S b) {
     { a + b } -> convertible_to<S>;
     { a - b } -> convertible_to<S>;
